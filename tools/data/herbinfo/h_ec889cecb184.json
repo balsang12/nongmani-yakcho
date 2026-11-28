@@ -151,6 +151,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Horticulturae",
+        "note": "중국 16개 순채 집단의 유전체를 다시 읽어 자원 분포와 유전적 다양성을 살핀 식물 유전체 연구다.",
+        "title": "Genome-Wide Resequencing Reveals the Distribution Status and Genetic Diversity of Brasenia schreberi Germplasm Resources",
+        "type": "기타",
+        "url": "https://doi.org/10.3390/horticulturae12111342",
+        "year": "2026"
+      },
+      {
         "journal": "Plants",
         "note": "중국 습지 17곳의 야생 순채를 조사해, 깨끗한 물에서 잘 자라고 토양 양분이 많으면 광합성이 떨어진다는 경향을 보고했다.",
         "title": "Functional Trait Responses of Brasenia schreberi to Water and Soil Conditions Reveal Its Endangered Status",
@@ -183,7 +191,7 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 연구는 주로 순채의 생태(수질·토양 조건과 생육의 관계, 멸종위기 원인)와 우무질 다당류의 성질을 다룬다. 다당류의 탄수화물 분해효소 억제 효과는 시험관 실험 단계이며, 사람 대상 연구는 확인되지 않았다."
+    "summary": "최근 연구는 주로 순채의 생태(수질·토양 조건과 생육의 관계, 멸종위기 원인), 유전자원 분포와 유전적 다양성, 우무질 다당류의 성질을 다룬다. 다당류의 탄수화물 분해효소 억제 효과는 시험관 실험 단계이며, 사람 대상 연구는 확인되지 않았다."
   },
   "name": "순채",
   "st": "check",
@@ -200,5 +208,5 @@
     ],
     "text": "순채는 예로부터 나물과 약재로 함께 쓰였으며, 위를 튼튼히 하고 소변을 잘 나오게 하며 지혈·해독·해열 등에 써 왔다고 소개된다. 수채(水菜)·결분초(缺盆草) 같은 옛 이름도 약재 이름에서 왔다고 한다. 『음식디미방』 등 조리서에도 차·무침·국으로 먹는 법이 실려 있다고 전해진다."
   },
-  "updatedAt": 1794257560337
+  "updatedAt": 1795726341272
 }

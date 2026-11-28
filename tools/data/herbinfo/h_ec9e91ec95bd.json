@@ -155,6 +155,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Horticulturae",
+        "note": "작약을 조직배양으로 빠르게 늘려 심는 기술의 연구 흐름과 남은 과제를 정리한 재배 분야 리뷰다.",
+        "title": "Progress in Tissue Culture Techniques of Herbaceous Peony (Paeonia lactiflora Pall.): A Narrative Review",
+        "type": "리뷰",
+        "url": "https://www.mdpi.com/2311-7524/12/5/543",
+        "year": "2026"
+      },
+      {
         "journal": "Medicinal Plant Biology",
         "note": "작약속 식물 전체의 식물학, 전통적 쓰임, 페오니플로린·페오놀 같은 주요 성분과 약리 연구, 신약 개발 가능성을 정리했다.",
         "title": "From traditional materia medica to modern drugs: a review of the chemistry, pharmacology, and exploitation of the genus Paeonia",
@@ -179,9 +187,9 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 작약 연구는 페오니플로린 등 성분의 작용 기전을 정리한 리뷰가 많고, 근거 대부분은 세포·동물 실험이다. 사람 대상으로는 작약에서 뽑은 배당체 제제(TGP)의 임상시험을 묶은 메타분석이 있으나 저자들도 연구의 질이 더 높아져야 한다고 밝힌다."
+    "summary": "최근 작약 연구는 페오니플로린 등 성분의 작용 기전을 정리한 리뷰가 많고, 근거 대부분은 세포·동물 실험이다. 사람 대상으로는 작약에서 뽑은 배당체 제제(TGP)의 임상시험을 묶은 메타분석이 있으나 저자들도 연구의 질이 더 높아져야 한다고 밝힌다. 재배 쪽에서는 조직배양으로 묘를 늘리는 기술을 정리한 리뷰도 나왔다."
   },
   "name": "작약",
   "st": "limit",
-  "updatedAt": 1793782518465
+  "updatedAt": 1795337324834
 }

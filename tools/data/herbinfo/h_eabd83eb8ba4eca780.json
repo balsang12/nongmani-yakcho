@@ -44,10 +44,14 @@
     {
       "a": "씨가 '정력자(葶藶子)'라는 이름으로 동의보감 탕액편 풀 부분에 실려 있습니다. 다만 씨에 대한 약재 기록이고, 정력자의 기원 식물은 꽃다지 외에 다닥냉이 등으로 보기도 해서 나물로 먹는 꽃다지 순과는 구분해야 합니다.",
       "q": "꽃다지가 동의보감에 나오나요?"
+    },
+    {
+      "a": "살짝 데친 뒤 찬물에 헹궈 무치거나 국에 넣으면 된다. 쓴맛이 적어 오래 우릴 필요는 없다.",
+      "q": "꽃다지는 어떻게 손질하나요?"
     }
   ],
   "id": {
-    "eat": "어린순을 나물로 먹는다.",
+    "eat": "데쳐서 나물무침이나 국에 넣고, 생잎은 비빔밥 채소로 쓰거나 김에 싸서 양념장에 찍어 먹기도 한다.",
     "eng": "",
     "family": "십자화과(Brassicaceae)",
     "grade": "",
@@ -59,7 +63,7 @@
       "stem": "키는 20cm 안팎이고 가지가 잘 갈라지며, 줄기와 잎에 잔털이 빽빽하다."
     },
     "parts": "어린순",
-    "prep": "",
+    "prep": "어린순을 다듬어 씻은 뒤 끓는 물에 살짝 데치고 찬물에 한 번 헹궈 나물이나 국거리로 쓴다.",
     "sci": "Draba nemorosa L.",
     "season": {
       "collect": [],
@@ -77,10 +81,14 @@
       {
         "title": "Plants of the World Online (Kew) - Draba nemoralis Ehrh. (Draba nemorosa의 이명)",
         "url": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:282856-1"
+      },
+      {
+        "title": "국립생물자원관, 연구자들이 들려주는 우리생물이야기4 「꽃다지」",
+        "url": "https://www.nibr.go.kr/aiibook/access/ecatalogt.jsp?callmode=admin&eclang=ko&Dir=1280&um=s&start=94"
       }
     ],
     "store": "",
-    "taste": ""
+    "taste": "어린순은 쓴맛이 적고 담백하다."
   },
   "lookSources": [
     {
@@ -119,8 +127,25 @@
     }
   ],
   "modern": {
-    "papers": [],
-    "summary": "2023~2026년 꽃다지(Draba nemorosa)를 직접 다룬 논문은 PubMed와 웹 검색에서 찾지 못했다. 이전에는 씨 추출물에서 항산화 성분을 분리한 시험관 수준 연구(2007년)가 있을 뿐, 사람 대상 근거는 없다."
+    "papers": [
+      {
+        "journal": "Plants",
+        "note": "정력자(약재 씨앗)에 섞여 유통될 수 있는 종으로 꽃다지를 포함하고, 이를 가려내는 유전자 판별법을 개발한 연구다.",
+        "title": "Establishment of ITS-Derived Species-Specific PCR Assay Method for Discriminating Herbal Medicine Descurainiae Semen from Its Commercial Adulterants",
+        "type": "기타",
+        "url": "https://www.mdpi.com/2223-7747/15/1/73",
+        "year": "2026"
+      },
+      {
+        "journal": "Food Analytical Methods",
+        "note": "국내 배추과 식물 31종의 시험관 항산화 지표를 비교했으며, 꽃다지 변종(var. hebecarpa)이 활성이 높은 무리에 들었다.",
+        "title": "Multivariate Analysis of Antioxidant Activity in Korean Brassicaceae Plants Using PCA and Cluster Analysis",
+        "type": "기타",
+        "url": "https://link.springer.com/article/10.1007/s12161-026-03065-0",
+        "year": "2026"
+      }
+    ],
+    "summary": "최근 연구는 약재 씨앗의 종 판별과 시험관 항산화 비교처럼 기초 연구에 머물러 있으며, 사람이나 동물을 대상으로 한 최근 연구는 확인되지 않았다. 나물로서의 건강 효과를 말할 근거는 없다."
   },
   "name": "꽃다지",
   "st": "ok",
@@ -133,5 +158,5 @@
     ],
     "text": "농촌진흥청 농사로 약용식물 자료는 꽃다지의 생약명을 '정력자'로 적고, 약으로 쓰는 부위는 씨라고 소개한다. 여름에 익은 열매를 따서 햇볕에 말려 쓴다고 했고, 민간에서 씨를 볶아 쓰던 사례도 함께 실었다."
   },
-  "updatedAt": 1794041647093
+  "updatedAt": 1795553801241
 }

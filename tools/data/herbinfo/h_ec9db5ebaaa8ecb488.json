@@ -148,6 +148,14 @@
         "year": "2026"
       },
       {
+        "journal": "Frontiers of Medicine",
+        "note": "익모초의 대표 성분 레오누린의 작용 기전 연구를 모아 정리하고 앞으로의 과제를 짚은 리뷰다.",
+        "title": "Research progress on molecular mechanism and future perspectives of leonurine",
+        "type": "리뷰",
+        "url": "https://journal.hep.com.cn/fmd/EN/10.1007/s11684-025-1138-2",
+        "year": "2025"
+      },
+      {
         "journal": "Journal of Inflammation Research",
         "note": "익모초속 식물의 성분이 뇌졸중·퇴행성 뇌질환 실험 모델에서 보인 작용을 모아 정리했다.",
         "title": "Pharmacological Insights and Therapeutic Applications of Leonurus in Neurological Disorders",
@@ -181,5 +189,5 @@
     ],
     "text": "예로부터 꽃 필 무렵의 전초를 말려 약재로 썼으며, 이름처럼 산후 몸조리와 월경 관련 증상에 쓰는 여성 약초로 알려져 왔다. 씨(충울자)는 전초와 쓰임이 비슷하나 눈을 밝게 하는 데 더 썼다고 전한다. 민간에서는 여름 더위에 입맛을 잃었을 때 생즙을 내어 먹기도 했다. 조선시대에는 '암눈비얏'이라 불렀다."
   },
-  "updatedAt": 1793868934020
+  "updatedAt": 1795380561324
 }

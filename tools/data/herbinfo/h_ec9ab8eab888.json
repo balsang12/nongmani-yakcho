@@ -141,6 +141,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Frontiers in Nutrition",
+        "note": "정상 범위 안에서 인지 기능이 다소 약한 건강한 성인에게 울금(강황) 추출물과 위약을 비교한 무작위 이중맹검 시험이다.",
+        "title": "Effects of Curcuma longa extract on cognitive function in healthy participants with subtle cognitive weaknesses within the normal range: a randomized, double-blind, placebo-controlled trial",
+        "type": "사람 대상",
+        "url": "https://doi.org/10.3389/fnut.2026.1866285",
+        "year": "2026"
+      },
+      {
         "journal": "Foods",
         "note": "무작위 대조시험 104편을 모아 대사증후군 지표 변화를 살폈으나 지표별로 결과가 엇갈리고 연구 간 차이가 컸다.",
         "title": "Clinical Potential of Curcuma longa Linn. as Nutraceutical/Dietary Supplement for Metabolic Syndrome: Systematic Review and Meta-Analysis of Randomized Controlled Trials",
@@ -165,7 +173,7 @@
         "year": "2025"
       }
     ],
-    "summary": "사람 대상 임상시험을 모은 메타분석에서 무릎 골관절염 통증, 대사증후군 관련 혈당·지질 지표에 일부 긍정적 결과가 보고됐지만 연구마다 결과 차이가 크고 더 큰 연구가 필요하다고 했다. 동물 실험을 모은 분석도 있으나 이는 전임상 단계 근거다. 한편 영국 식품독성위원회는 커큐민·강황 보충제(식품으로 쓰는 양이 아닌 고용량 제품)에서 드물게 간 손상 사례가 보고되었다고 정리했다."
+    "summary": "사람 대상 임상시험을 모은 메타분석에서 무릎 골관절염 통증, 대사증후군 관련 혈당·지질 지표에 일부 긍정적 결과가 보고됐지만 연구마다 결과 차이가 크고 더 큰 연구가 필요하다고 했다. 동물 실험을 모은 분석도 있으나 이는 전임상 단계 근거다. 한편 영국 식품독성위원회는 커큐민·강황 보충제(식품으로 쓰는 양이 아닌 고용량 제품)에서 드물게 간 손상 사례가 보고되었다고 정리했다. 2026년에는 건강한 성인을 대상으로 추출물의 인지 기능 영향을 본 무작위 시험도 발표되었으나, 추출물 제품에 대한 연구이므로 일반 식품으로 먹는 양에 그대로 적용하기는 어렵다."
   },
   "name": "울금",
   "st": "ok",
@@ -182,5 +190,5 @@
     ],
     "text": "한방에서 울금은 성질이 차고 맛이 맵고 쓴 약재로, 혈을 돌려 통증을 덜고 기를 다스리며 열을 내리고 황달에 써 왔다고 소개된다. 같은 식물의 뿌리줄기인 강황은 성질이 따뜻하다고 보아 서로 구분해 썼다. 『세종실록』에는 곡성·순천·구례의 울금이 왕실에 공납되었다는 기록이 있다고 전해진다."
   },
-  "updatedAt": 1794257629057
+  "updatedAt": 1795726341272
 }

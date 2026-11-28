@@ -39,15 +39,21 @@
     "grade": "",
     "habitat": "한국·일본·중국 북부·몽골·러시아 극동 등 동아시아 온대에 자생한다. 중국 자료에서는 숲속과 풀이 난 비탈(해발 400~2,300m), 시베리아 자료에서는 낙엽수림·덤불·풀밭에서 자란다고 적었다.",
     "look": {
-      "flower": "암그루와 수그루가 따로 있는 암수딴그루 식물이다.",
-      "stem": "곧게 서는 여러해살이풀로, 가지를 친 줄기가 여러 대 모여 나며 높이 40~120cm 정도까지 자란다. 가시는 없다."
+      "flower": "암수딴그루이며 5~6월에 잎겨드랑이에 황록색의 작은 종 모양 꽃이 2~4개씩 모여 핀다.",
+      "fruit": "열매는 지름 약 6mm의 붉은 장과로 씨가 1~2개 들어 있고 8~9월에 익는다.",
+      "leaf": "잎처럼 보이는 것은 가지가 변한 엽상경으로, 길이 1~4cm·폭 약 1mm의 가는 낫 모양이며 보통 3~4개씩 모여 난다.",
+      "root": "뿌리는 굵기 2~3mm 정도로 가늘다.",
+      "stem": "가시 없이 곧게 서서 1m 안팎까지 자라고, 위쪽 줄기와 가지에 모난 줄이나 좁은 날개가 있다."
     },
     "parts": "어린순",
     "prep": "자료에는 어린순을 익혀 먹는다고만 나온다. 날로 먹어도 된다는 근거는 확인되지 않았으니 익혀 먹는다.",
     "sci": "Asparagus schoberioides Kunth",
     "season": {
       "collect": [],
-      "flower": []
+      "flower": [
+        5,
+        6
+      ]
     },
     "sources": [
       {
@@ -57,6 +63,10 @@
       {
         "title": "Temperate Plants Database - Asparagus schoberioides (Flora of China·Flora of the USSR 인용)",
         "url": "https://temperate.theferns.info/plant/Asparagus+schoberioides"
+      },
+      {
+        "title": "Flora of China - Asparagus schoberioides",
+        "url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200027576"
       }
     ],
     "store": "",
@@ -70,6 +80,10 @@
     {
       "title": "Temperate Plants Database - Asparagus schoberioides (Flora of China·Flora of the USSR 인용)",
       "url": "https://temperate.theferns.info/plant/Asparagus+schoberioides"
+    },
+    {
+      "title": "Flora of China - Asparagus schoberioides",
+      "url": "https://efloras.org/florataxon.aspx?flora_id=2&taxon_id=200027576"
     }
   ],
   "lookalikes": [
@@ -94,5 +108,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1794041647093
+  "updatedAt": 1795553801241
 }

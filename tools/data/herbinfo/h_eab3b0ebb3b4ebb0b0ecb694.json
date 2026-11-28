@@ -136,6 +136,14 @@
         "year": "2026"
       },
       {
+        "journal": "Frontiers in Pharmacology",
+        "note": "배암차즈기를 포함해 중국 민족의약에 쓰이는 배암차즈기속 32종의 자라는 고도·성분·약리 보고를 함께 엮어 정리한 문헌 리뷰다.",
+        "title": "The \"habitat-phytochemistry-pharmacological effect\" nexus: a multidimensional review of ethnomedicinal Salvia in China",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3389/fphar.2026.1717261",
+        "year": "2026"
+      },
+      {
         "journal": "International Journal of Molecular Sciences",
         "note": "쥐의 위 손상 모델과 대식세포에서 추출물의 위 점막 보호 가능성을 살폈다.",
         "title": "Gastroprotective Effects of Salvia plebeia via Antioxidant and MAPK/NF-κB-Mediated Anti-Inflammatory Mechanisms in Ethanol/HCl-Induced Gastric Injury",
@@ -160,7 +168,7 @@
         "year": "2023"
       }
     ],
-    "summary": "최근 연구는 대부분 세포·동물 실험 단계로, 위 점막 보호, 피부 광노화, 근위축 모델 등에서 추출물 효과를 살폈다. 2026년 종설은 항염·항산화 등 실험 근거가 쌓였지만 잘 설계된 사람 대상 연구와 독성·체내동태 자료가 부족하다고 정리했다."
+    "summary": "최근 연구는 대부분 세포·동물 실험 단계로, 위 점막 보호, 피부 광노화, 근위축 모델 등에서 추출물 효과를 살폈다. 2026년 종설은 항염·항산화 등 실험 근거가 쌓였지만 잘 설계된 사람 대상 연구와 독성·체내동태 자료가 부족하다고 정리했다. 2026년에 나온 또 다른 리뷰는 배암차즈기속 식물의 자생 환경과 성분 구성의 관계를 정리했으나, 이 역시 기존 실험 연구를 모은 문헌 검토다."
   },
   "name": "곰보배추",
   "st": "ok",
@@ -177,5 +185,5 @@
     ],
     "text": "한방에서는 여지초(荔枝草)라고 부르며, 민간에서 기침·천식·간염·설사·염증 등에 써 왔다고 소개된다. 어린잎은 채소로 먹고 땅 위 부분 전체를 약재로 쓴다. 다만 이런 쓰임이 사람에서 확인된 것은 아니라는 점이 함께 지적된다."
   },
-  "updatedAt": 1794128329143
+  "updatedAt": 1795640083266
 }

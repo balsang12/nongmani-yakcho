@@ -165,6 +165,14 @@
         "year": "2026"
       },
       {
+        "journal": "Biochemical and Biophysical Research Communications",
+        "note": "청미래덩굴 뿌리줄기에서 얻은 엑소좀 비슷한 미세 입자를 간암 모델에 적용해 본 실험실 연구다.",
+        "title": "Natural exosome-like nanovesicles from Smilax China rhizome induce mitophagy-dependent ferroptosis in hepatocellular carcinoma via GPX4/ACSL4 axis",
+        "type": "기타",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41529459/",
+        "year": "2026"
+      },
+      {
         "journal": "Plant Foods for Human Nutrition",
         "note": "고지방 먹이를 먹인 생쥐에서 다당류가 인슐린 저항성 지표와 장내 미생물에 주는 변화를 관찰했다.",
         "title": "Smilax china L. Polysaccharide Alleviates HFD-induced Insulin Resistance via Modulating Gut Microbiota and AMPK/PI3K/AKT Signaling Pathway in Mice.",
@@ -173,7 +181,7 @@
         "year": "2025"
       }
     ],
-    "summary": "2023~2026년 연구는 대부분 생쥐 실험(인슐린 저항성, 건선 모델 등)과 성분·품질 지표 분석이며, 사람을 대상으로 한 임상시험은 이번 검색에서 찾지 못했다. 동물 실험 결과를 사람에게 그대로 적용할 수는 없다."
+    "summary": "2023~2026년 연구는 대부분 생쥐 실험(인슐린 저항성, 건선 모델 등)과 실험실 연구, 성분·품질 지표 분석이며, 사람을 대상으로 한 임상시험은 이번 검색에서 찾지 못했다. 동물·실험실 결과를 사람에게 그대로 적용할 수는 없다."
   },
   "name": "청미래덩굴",
   "st": "ok",
@@ -190,5 +198,5 @@
     ],
     "text": "청미래덩굴의 뿌리는 예부터 토복령(土茯苓)이라는 이름으로 약재로 써 왔고, 성질은 평하고 맛은 달다고 본다. 관절이 아프거나 저릴 때, 부기, 장염·이질, 림프샘 염증, 대하 등에 쓰였다고 백과사전은 소개한다. 녹말이 많은 뿌리는 흉년에 구황 식량으로도 쓰였다고 전한다."
   },
-  "updatedAt": 1794257629057
+  "updatedAt": 1795726341272
 }

@@ -167,12 +167,20 @@
   "modern": {
     "papers": [
       {
-        "journal": "Frontiers in Pharmacology",
-        "note": "당삼의 식물학·성분·가공·약리·독성을 정리했으며, 약리 근거가 주로 세포·동물 실험이고 시중에 저품질·대체품이 섞여 있다고 짚었다.",
-        "title": "A review of the botany, ethnopharmacology, phytochemistry, analysis method and quality control, processing methods, pharmacological effects, pharmacokinetics and toxicity of Codonopsis Radix",
+        "journal": "Frontiers in Chemistry",
+        "note": "당삼 다당류의 구조와 구조-활성 관계, 면역·항종양 관련 기전 연구를 모아 정리한 문헌 리뷰다.",
+        "title": "Codonopsis pilosula polysaccharides: structural characteristics, structure–activity relationships, biological activities, and potential applications",
         "type": "리뷰",
-        "url": "https://doi.org/10.3389/fphar.2023.1162036",
-        "year": "2023"
+        "url": "https://doi.org/10.3389/fchem.2026.1912660",
+        "year": "2026"
+      },
+      {
+        "journal": "International Journal of Biological Macromolecules",
+        "note": "당삼 다당류가 장내 미생물과 그 대사물에 미칠 수 있는 영향을 다룬 연구들을 정리했다.",
+        "title": "Codonopsis pilosula polysaccharides in intestinal flora and intestinal homeostasis: A review",
+        "type": "리뷰",
+        "url": "https://doi.org/10.1016/j.ijbiomac.2025.150034",
+        "year": "2026"
       },
       {
         "journal": "Frontiers in Pharmacology",
@@ -199,7 +207,7 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 연구는 주로 중국 당삼(Codonopsis Radix: C. pilosula와 그 변종·근연종 뿌리)을 대상으로 한 리뷰들이며, 다당류·성분 분석과 면역·소화 관련 작용이 많이 다뤄졌다. 다만 리뷰들이 정리한 약리 근거는 대부분 세포·동물 실험 단계이고, 사람 대상 대조 임상 근거는 부족하다고 지적된다."
+    "summary": "최근 연구는 주로 중국 당삼(Codonopsis Radix: C. pilosula와 그 변종·근연종 뿌리)을 대상으로 한 리뷰들이며, 2026년에도 다당류의 구조와 장내 미생물 관련 작용을 정리한 리뷰가 나왔다. 다만 리뷰들이 정리한 약리 근거는 대부분 세포·동물 실험 단계이고, 사람 대상 대조 임상 근거는 부족하다."
   },
   "name": "만삼",
   "st": "limit",
@@ -216,5 +224,5 @@
     ],
     "text": "산림청 자료에는 만삼 뿌리를 피를 보하고 비장을 돕는 약으로, 또 몸이 허약하거나 입맛이 없고 쉽게 지칠 때 써 왔으며, 열이 많은 사람에게 인삼 대신 쓰기도 했다고 소개된다. 중국에서는 당삼(党参)이라는 이름으로 오래 써 온 약재로, 청나라 때부터 본초서에 실렸고 1963년부터 중국약전에 올라 있다고 한다. 『동의보감』 탕액편에서는 해당 항목을 확인하지 못했다."
   },
-  "updatedAt": 1794128329143
+  "updatedAt": 1795640083266
 }

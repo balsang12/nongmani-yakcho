@@ -131,6 +131,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Pharmaceuticals (Basel)",
+        "note": "초음파로 뽑은 꿀풀 추출물의 항균·항염·항산화 활성과 일반 독성을 실험실 수준에서 살펴본 연구다.",
+        "title": "Antimicrobial, Anti-Inflammatory, General Toxicity and Antioxidant Activities of Ultrasound-Assisted Extracts from Prunella vulgaris L.",
+        "type": "기타",
+        "url": "https://doi.org/10.3390/ph19101646",
+        "year": "2026"
+      },
+      {
         "journal": "Antioxidants",
         "note": "덜 익은 녹색 이삭이 익은 적갈색 이삭보다 페놀산과 시험관 항산화 활성이 높았으나, 한 지역·한 번 수확한 시료의 결과다.",
         "title": "Differences in Chemical Profiles, Phenolic Content, and Antioxidant Activity of Prunella vulgaris L. at Different Ripeness Stages",
@@ -155,7 +163,7 @@
         "year": "2024"
       }
     ],
-    "summary": "사람 대상 근거로는 항갑상선제에 꿀풀 제제를 더한 무작위 시험을 묶은 2025년 메타분석이 있으나, 저자들은 근거의 질이 낮다고 밝혔고 약과 함께 쓴 결과라 식품 섭취에 그대로 적용할 수 없다. 항종양 관련 리뷰의 근거는 주로 실험실 수준이다. 꽃이삭의 익은 정도에 따른 성분 차이 연구도 나왔다."
+    "summary": "사람 대상 근거로는 항갑상선제에 꿀풀 제제를 더한 무작위 시험을 묶은 2025년 메타분석이 있으나, 저자들은 근거의 질이 낮다고 밝혔고 약과 함께 쓴 결과라 식품 섭취에 그대로 적용할 수 없다. 항종양 관련 리뷰의 근거는 주로 실험실 수준이다. 꽃이삭의 익은 정도에 따른 성분 차이 연구도 나왔다. 2026년에는 추출 방법에 따른 항균·항산화 활성과 독성을 본 실험 연구가 나왔지만, 이 역시 사람 대상 근거는 아니다."
   },
   "name": "하고초",
   "st": "ok",
@@ -172,5 +180,5 @@
     ],
     "text": "한방에서는 꽃이삭을 '하고초'라 하여 열을 내리고 눈을 밝히며 뭉친 것을 풀고 부기를 가라앉히는 약재로 분류한다. 민간에서는 눈병·두통·멍울 등에 써 왔다고 백과사전은 적고 있다."
   },
-  "updatedAt": 1793825973240
+  "updatedAt": 1795380561324
 }

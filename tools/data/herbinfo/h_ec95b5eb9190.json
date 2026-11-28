@@ -150,6 +150,14 @@
         "year": "2025"
       },
       {
+        "journal": "Food Chemistry: X",
+        "note": "앵두와 양벚(체리) 열매의 대사체를 비교해 영양 성분과 항산화 성분 차이를 분석한 성분 연구다.",
+        "title": "Comparative metabolomic profiling and biomarker identification reveal nutritional and antioxidant differences between Prunus tomentosa and Prunus avium",
+        "type": "기타",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40290471/",
+        "year": "2025"
+      },
+      {
         "journal": "Technology and Health Care",
         "note": "쥐 실험에서 앵두나무 총 플라보노이드가 요산 수치와 발목 붓기를 낮췄다고 보고했다(사용 부위는 확인 못 함).",
         "title": "Antigout effects and mechanisms of total flavonoids from prunus tomentosa",
@@ -166,9 +174,9 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 연구는 앵두나무 추출물이나 씨를 대상으로 한 동물·세포 실험 수준이며, 사람 대상 연구는 찾지 못했다. 씨 속 알맹이에 시안배당체가 들어 있다는 분석 결과가 있다."
+    "summary": "최근 연구는 앵두 열매의 성분 분석(양벚과의 비교)과 추출물·씨를 대상으로 한 동물·세포 실험 수준이며, 사람 대상 연구는 찾지 못했다. 씨 속 알맹이에 시안배당체가 들어 있다는 분석 결과가 있다."
   },
   "name": "앵두",
   "st": "ok",
-  "updatedAt": 1794387277794
+  "updatedAt": 1795855772988
 }

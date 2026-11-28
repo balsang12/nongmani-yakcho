@@ -162,6 +162,14 @@
     "papers": [
       {
         "journal": "International Journal of Molecular Sciences",
+        "note": "꽃이 아닌 진달래 가지 추출물을 생쥐에게 먹여 약물로 유도한 근육 감소가 덜해지는지 살펴본 실험이다.",
+        "title": "Effects of Rhododendron mucronulatum Branch Extract on Dexamethasone-Induced Muscle Loss and Muscle Atrophy in C57BL/6 Mice",
+        "type": "동물 실험",
+        "url": "https://www.mdpi.com/1422-0067/27/21/9811",
+        "year": "2026"
+      },
+      {
+        "journal": "International Journal of Molecular Sciences",
         "note": "진달래 가지 추출물과 플라보노이드 성분이 생쥐 근육세포의 산화 스트레스·위축 모델에서 보인 반응을 살폈다.",
         "title": "In Vitro Study on the Effects of Rhododendron mucronulatum Branch Extract, Taxifolin-3-O-Arabinopyranoside and Taxifolin on Muscle Loss and Muscle Atrophy in C2C12 Murine Skeletal Muscle Cells",
         "type": "세포 실험",
@@ -177,7 +185,7 @@
         "year": "2025"
       }
     ],
-    "summary": "최근 3년 사이 진달래(Rhododendron mucronulatum)를 다룬 연구는 많지 않고, 확인된 것은 가지 추출물과 그 성분(탁시폴린류)을 쓴 세포 실험, 진달래속 식물 간 성분 비교 연구 정도다. 꽃 자체를 다룬 최근 연구나 사람 대상 연구는 찾지 못해 근거는 실험실 수준에 머문다."
+    "summary": "최근 진달래 연구는 주로 가지 추출물과 그 성분(탁시폴린 배당체)을 세포·생쥐에게 적용해 근육 감소에 미치는 영향을 본 기초 실험이다. 꽃을 대상으로 한 사람 연구는 찾지 못했으므로, 꽃을 먹었을 때의 건강 효과는 근거가 부족하다고 보는 것이 맞다."
   },
   "name": "진달래꽃",
   "st": "caution",
@@ -190,5 +198,5 @@
     ],
     "text": "진달래는 꽃을 먹을 수 있다 하여 '참꽃', 한자로 두견화(杜鵑花)라 불렸고, 삼짇날 화전을 부치고 꽃으로 술을 빚어 봄을 맞았다. 면천 두견주는 국가무형유산으로 지정되어 있다. 한방에서는 꽃잎을 성질이 따뜻하고 맛이 시고 단 약재로 보아 월경불순·기침 등에 썼다고 전하며, 민간에서는 꽃잎을 꿀에 재어 먹기도 했다."
   },
-  "updatedAt": 1793955353150
+  "updatedAt": 1795510263744
 }

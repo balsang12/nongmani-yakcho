@@ -42,6 +42,7 @@
       "flower": "4~5월 줄기 끝에 작은 흰 꽃 10송이 안팎이 송이 모양으로 모여 피며, 꽃잎 4장이 십자 모양이다.",
       "fruit": "털 없는 가늘고 긴 원통형 열매(길이 약 2cm)가 달리고, 익으면 껍질 두 쪽이 말리며 씨가 튀어 나간다.",
       "leaf": "작은잎 여러 장이 깃꼴로 달리는 겹잎으로 어긋나며, 아래쪽 잎은 작은잎이 7~17장이고 맨 끝 작은잎이 가장 크다. 잎에 잔털이 있다.",
+      "smell": "잎을 비비면 냉이·크레스 무리와 비슷한 냄새가 난다.",
       "stem": "키 15~30cm로 밑에서 가지를 많이 치며, 가지는 흔히 짙은 자주색을 띤다."
     },
     "parts": "어린순(어린 잎과 줄기)",
@@ -65,6 +66,10 @@
       {
         "title": "Wikipedia - Cardamine flexuosa",
         "url": "https://en.wikipedia.org/wiki/Cardamine_flexuosa"
+      },
+      {
+        "title": "Kent Ethnobotanical Herbarium - Cardamine flexuosa",
+        "url": "https://research.kent.ac.uk/kent-ethnobotanical-herbarium/?p=42672"
       }
     ],
     "store": "",
@@ -141,5 +146,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1794041647093
+  "updatedAt": 1795553801241
 }

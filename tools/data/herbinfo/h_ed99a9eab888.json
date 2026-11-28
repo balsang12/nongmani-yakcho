@@ -136,6 +136,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "World Journal of Gastroenterology",
+        "note": "궤양성 대장염과 관련해 황금의 작용 기전 연구와 황금이 든 처방의 임상 시험을 정리한 리뷰로, 황금 단독 섭취의 효과를 보여 준 연구는 아니다.",
+        "title": "Scutellaria baicalensis Georgi as a potential therapeutic drug intervention in ulcerative colitis: Mechanisms of action and clinical trials",
+        "type": "리뷰",
+        "url": "https://www.wjgnet.com/1007-9327/abstract/v32/i1/114558.htm",
+        "year": "2026"
+      },
+      {
         "journal": "Nutrients",
         "note": "가벼운 우울 증상이 있는 성인 180명에게 6주간 황금·사프란 보충제를 먹였으나 주요 우울 점수는 위약군과 차이가 없었다.",
         "title": "The Effects of Combined Scutellaria and Saffron Supplementation on Mood Regulation in Participants with Mild-to-Moderate Depressive Symptoms: A Randomized, Double-Blind, Placebo-Controlled Study",
@@ -168,9 +176,9 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 연구는 대부분 성분(바이칼린 등 플라보노이드)과 동물·세포 실험을 정리한 리뷰다. 사람 대상 무작위 대조 시험은 사프란과 함께 쓴 기분 개선 연구가 있으나 주요 지표에서 위약과 차이가 없어, 사람에서의 근거는 아직 제한적이다."
+    "summary": "최근 연구는 대부분 성분(바이칼린 등 플라보노이드)과 동물·세포 실험, 황금이 든 처방의 임상 시험을 정리한 리뷰다. 황금 자체를 쓴 사람 대상 무작위 대조 시험은 사프란과 함께 쓴 기분 개선 연구가 있으나 주요 지표에서 위약과 차이가 없어, 사람에서의 근거는 아직 제한적이다."
   },
   "name": "황금",
   "st": "ok",
-  "updatedAt": 1794300768347
+  "updatedAt": 1795769384360
 }

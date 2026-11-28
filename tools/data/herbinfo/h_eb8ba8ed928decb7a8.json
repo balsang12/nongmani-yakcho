@@ -30,6 +30,10 @@
     {
       "a": "7~9월에 줄기 끝에 흰 꽃이 이삭처럼 핀다. 나물은 꽃대가 올라오기 전 어린순을 쓴다.",
       "q": "꽃은 언제 피나요?"
+    },
+    {
+      "a": "재배 시험 기준으로 4월 하순부터 거둘 수 있다. 노지에서는 4월 초에 싹이 트고, 하우스에서는 3월 중순에 싹이 텄다.",
+      "q": "단풍취는 언제 나오나요?"
     }
   ],
   "id": {
@@ -37,7 +41,7 @@
     "eng": "",
     "family": "국화과",
     "grade": "",
-    "habitat": "숲속 그늘에서 자라는 여러해살이풀이다. 남부 지역 자생지 조사에서는 pH 3.9~5.1의 산성 토양에서 자랐다.",
+    "habitat": "숲속 그늘에서 자라는 여러해살이풀이다. 남부 지역 자생지 조사에서는 pH 3.9~5.1의 산성 토양에서 자랐다. 숲속(임간) 재배에도 잘 맞아 준고랭지 임간 재배 시험에서 수량이 많은 종으로 꼽혔다.",
     "look": {
       "flower": "7~9월에 줄기 끝에 흰 꽃이 이삭처럼 길게 달린다.",
       "fruit": "열매에 갈색 갓털이 있어 바람에 날려 퍼진다.",
@@ -46,10 +50,12 @@
       "stem": "줄기는 35~80cm로 가지를 치지 않으며 긴 갈색 털이 있다."
     },
     "parts": "어린순(어린잎)",
-    "prep": "어린순을 나물로 쓴다.",
+    "prep": "4월 하순 무렵 올라온 어린순과 어린잎을 거두어 나물로 쓴다.",
     "sci": "Ainsliaea acerifolia",
     "season": {
-      "collect": [],
+      "collect": [
+        4
+      ],
       "flower": [
         7,
         8,
@@ -64,6 +70,14 @@
       {
         "title": "남부지역에 자생하는 단풍취의 생육환경 조사 (농업생명과학연구 59(1), 2025)",
         "url": "https://doi.org/10.14397/jals.2025.59.1.19"
+      },
+      {
+        "title": "산채류 재배유형별 수확기간 설정 (전라북도농업기술원, 2019 한국자원식물학회 학술대회)",
+        "url": "https://koreascience.kr/article/CFKO201932468198045.pdf"
+      },
+      {
+        "title": "Selection of Suitable Wild Herbs and Vegetables for Cultivation of Sub-highland (2018 한국자원식물학회 학술대회)",
+        "url": "https://koreascience.or.kr/article/CFKO201825677735019.page?lang=en"
       }
     ],
     "store": "",
@@ -115,6 +129,14 @@
         "year": "2025"
       },
       {
+        "journal": "BioResources",
+        "note": "단풍취 물 추출 조건과 폴리페놀·플라보노이드 함량으로 시험관 항산화 활성을 예측하는 머신러닝 모델을 만든 연구다.",
+        "title": "Extreme Gradient Boosting Model to Predict Antioxidant Activity of Extract from Ainsliaea acerifolia",
+        "type": "기타",
+        "url": "https://scholarworks.gnu.ac.kr/item/39e5088a-eb3f-4875-9b3d-f8cefac1c64f",
+        "year": "2025"
+      },
+      {
         "journal": "Molecules",
         "note": "단풍취속 식물의 세스퀴테르펜 성분을 정리한 리뷰로, 단풍취에서 분리한 성분이 효소 실험에서 리파아제를 억제했다는 보고를 소개한다.",
         "title": "Research Progress on Sesquiterpenes from the Genus Ainsliaea",
@@ -139,5 +161,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1793998434553
+  "updatedAt": 1795553801241
 }

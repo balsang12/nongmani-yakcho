@@ -135,20 +135,36 @@
   "modern": {
     "papers": [
       {
+        "journal": "Pharmaceuticals",
+        "note": "아주까리의 성분, 실험실에서 보고된 약리 활성, 독성, 산업적 쓰임을 함께 정리한 리뷰다.",
+        "title": "Phytochemistry, Pharmacological Potential and Industrial Applications of Ricinus communis L.: A Review",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3390/ph19081258",
+        "year": "2026"
+      },
+      {
+        "journal": "Cureus",
+        "note": "아주까리 씨앗 다섯 알을 씹어 삼킨 어린이의 중독 사례와 지원 치료 후 회복 과정을 보고하고 비슷한 사례를 정리했다.",
+        "title": "Accidental Castor Bean (Ricinus communis) Poisoning in a Pediatric Patient: A Case Report and Literature Review",
+        "type": "기타",
+        "url": "https://doi.org/10.7759/cureus.116930",
+        "year": "2026"
+      },
+      {
+        "journal": "International Journal of Toxicology",
+        "note": "화장품 성분 안전성 전문가 패널이 피마자유와 리시놀레산염의 동물·사람 자료를 다시 검토한 안전성 평가 요약이다.",
+        "title": "Re-Review Summary of Ricinus Communis (Castor) Seed Oil and Ricinoleates as Used in Cosmetics",
+        "type": "리뷰",
+        "url": "https://doi.org/10.1177/10915818251361102",
+        "year": "2025"
+      },
+      {
         "journal": "Molecules",
         "note": "피마자의 식물학적 특징, 전통적 쓰임, 성분, 실험실에서 보고된 약리 활성과 산업적 이용을 정리한 리뷰다.",
         "title": "Phytochemical Composition and Multifunctional Applications of Ricinus communis L.: Insights into Therapeutic, Pharmacological, and Industrial Potential",
         "type": "리뷰",
         "url": "https://doi.org/10.3390/molecules30153214",
         "year": "2025"
-      },
-      {
-        "journal": "Mini-Reviews in Medicinal Chemistry",
-        "note": "피마자 씨앗의 독소 리신에 대한 해독제 연구 현황을 정리했으며, 아직 효과가 입증된 해독제나 백신은 없다고 밝혔다.",
-        "title": "The Search for Antidotes Against Ricin",
-        "type": "리뷰",
-        "url": "https://doi.org/10.2174/0113895575270509231121060105",
-        "year": "2024"
       },
       {
         "journal": "Journal of Medical Case Reports",
@@ -159,7 +175,7 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 연구는 주로 씨앗의 독소 리신과 피마자 식물 전체의 성분·활성을 다룬다. 항산화·항균 등 약리 활성 보고는 대부분 실험실 단계를 정리한 리뷰이며, 리신에 대해서는 아직 효과적인 해독제나 백신이 없다는 점이 강조된다. 사람 자료는 씨앗을 먹고 중독된 증례 보고 수준이다."
+    "summary": "최근 연구는 주로 씨앗의 독소 리신과 아주까리 식물 전체의 성분·활성, 피마자유의 안전성을 다룬다. 약리 활성 보고는 대부분 실험실 단계를 정리한 리뷰이고, 사람 자료는 씨앗을 먹고 중독된 증례 보고 수준이다. 2026년 증례 보고에서도 씨앗을 씹어 삼킨 어린이가 중독 증상을 보여, 씨앗을 날로 먹으면 안 된다는 점이 다시 확인된다."
   },
   "name": "아주까리",
   "st": "caution",
@@ -167,5 +183,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1794257560337
+  "updatedAt": 1795726341272
 }

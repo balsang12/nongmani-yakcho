@@ -144,6 +144,14 @@
         "year": "2025"
       },
       {
+        "journal": "Bioscience, Biotechnology, and Biochemistry",
+        "note": "찔레 열매 추출물이 피부 각질세포의 분화·증식에 미치는 영향을 배양 세포에서 살핀 실험이다.",
+        "title": "Rosae multiflorae fructus extracts regulate the differentiation and vascular endothelial cell-mediated proliferation of keratinocytes",
+        "type": "세포 실험",
+        "url": "https://academic.oup.com/bbb/article/89/5/750/7977014",
+        "year": "2025"
+      },
+      {
         "journal": "BMC Complementary Medicine and Therapies",
         "note": "찔레의 변종(var. platyphylla) 꽃잎 추출물을 과체중 성인 70명에게 12주간 주었을 때 위약군보다 체지방이 줄었다고 보고했다(야생 찔레 열매가 아닌 변종 꽃잎 추출물 연구).",
         "title": "A polyphenol fraction from Rosa multiflora var. platyphylala reduces body fat in overweight humans through appetite suppression – a randomized, double-blind, placebo-controlled trial",
@@ -152,7 +160,7 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 연구는 대부분 동물 실험 단계이며, 사람 대상 연구는 찔레의 변종 꽃잎 추출물로 한 임상시험 1건을 찾았다. 열매 추출물은 개·생쥐 실험에서 피부염·우울 유사 행동 지표 변화가 보고되었으나 사람에게서 확인된 것은 아니다."
+    "summary": "최근 연구는 대부분 동물 실험 단계이며, 사람 대상 연구는 찔레의 변종 꽃잎 추출물로 한 임상시험 1건을 찾았다. 열매 추출물은 개·생쥐 실험에서 피부염·우울 유사 행동 지표 변화가 보고되었으나 사람에게서 확인된 것은 아니다. 열매 추출물을 피부 세포에 처리한 배양 세포 실험도 있다."
   },
   "name": "찔레",
   "st": "ok",
@@ -165,5 +173,5 @@
     ],
     "text": "찔레 열매는 한방에서 약재로 써 왔으며, 성질은 서늘하고 맛은 시고 달다고 정리되어 있다. 소변이 잘 나오지 않을 때, 붓기, 월경 관련 증상, 변비, 종기 등에 썼다고 적혀 있다. 봄의 굵은 새순은 껍질을 벗겨 날로 먹기도 했다."
   },
-  "updatedAt": 1794387277795
+  "updatedAt": 1795855772988
 }

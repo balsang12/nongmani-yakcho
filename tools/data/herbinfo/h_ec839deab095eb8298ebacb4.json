@@ -132,6 +132,14 @@
         "year": "2025"
       },
       {
+        "journal": "Pharmaceutics",
+        "note": "생강나무 추출물과 그 성분이 식중독균의 독소 분비 장치에 미치는 영향을 실험실에서 살핀 연구다.",
+        "title": "Selective Inhibition of Yersinia enterocolitica Type III Secretion by Lindera obtusiloba Extract and Cinnamtannin B1",
+        "type": "기타",
+        "url": "https://www.mdpi.com/1999-4923/17/9/1217",
+        "year": "2025"
+      },
+      {
         "journal": "Molecules",
         "note": "줄기에서 성분 4가지(새 성분 1개 포함)를 분리해 면역세포의 염증 물질 생성에 미치는 영향을 시험했다.",
         "title": "Secobutanolides Isolated from Lindera obtusiloba Stem and Their Anti-Inflammatory Activity",
@@ -154,14 +162,6 @@
         "type": "세포 실험",
         "url": "https://doi.org/10.3839/jabc.2024.010",
         "year": "2024"
-      },
-      {
-        "journal": "Scientia Pharmaceutica",
-        "note": "줄기에서 리그난 7가지를 분리해 간암 세포주에서 염증 관련 신호(STAT3) 억제 여부를 시험했다.",
-        "title": "STAT3 Inhibitory Activities of Lignans Isolated from the Stems of Lindera obtusiloba Blume",
-        "type": "세포 실험",
-        "url": "https://doi.org/10.3390/scipharm91040056",
-        "year": "2023"
       }
     ],
     "summary": "최근 3년 연구는 생강나무 잎·줄기·꽃 추출물이나 분리 성분을 세포와 쥐에 시험한 실험실 연구가 대부분이다. 염증, 지방간, 관절 연골 손상 모델에서 변화를 보고했지만 사람 대상 연구는 확인하지 못해 효과를 말하기에는 근거가 이르다."
@@ -181,5 +181,5 @@
     ],
     "text": "말린 가지를 황매목(黃梅木)이라 하여 오한과 발열, 신경통, 어혈로 인한 통증, 타박상 등에 써 왔다고 한국민족문화대백과사전에 적혀 있다. 열매로 짠 기름은 머리를 희게 세는 것을 늦춘다고 여겨 머릿기름으로 썼고, 어린잎은 부각으로 만들어 먹었다."
   },
-  "updatedAt": 1793825973240
+  "updatedAt": 1795337324834
 }

@@ -159,12 +159,12 @@
         "year": "2025"
       },
       {
-        "journal": "Food Science and Technology",
-        "note": "토란의 전분·점액질·무기질 등 영양 조성과 식품 활용을 정리했으며, 옥살산염 같은 항영양 성분 때문에 날로 먹기 어렵다고 짚었다.",
-        "title": "Taro [Colocasia esculenta (L.) Schott]: a critical review of its nutritional value and potential for food application",
+        "journal": "Frontiers in Nutrition",
+        "note": "토란의 녹말·영양 성분, 가공 특성, 식품 소재로서의 가능성에 관한 최근 연구 흐름을 정리한 리뷰다.",
+        "title": "From starch to bioactives: emerging trends in taro (Colocasia esculenta L.) research on composition, functionality, health benefits, and sustainable food potential",
         "type": "리뷰",
-        "url": "https://doi.org/10.5327/fst.00118",
-        "year": "2023"
+        "url": "https://doi.org/10.3389/fnut.2025.1640156",
+        "year": "2025"
       },
       {
         "journal": "Foods",
@@ -173,6 +173,14 @@
         "type": "기타",
         "url": "https://doi.org/10.3390/foods13233730",
         "year": "2024"
+      },
+      {
+        "journal": "Food Science and Technology",
+        "note": "토란의 전분·점액질·무기질 등 영양 조성과 식품 활용을 정리했으며, 옥살산염 같은 항영양 성분 때문에 날로 먹기 어렵다고 짚었다.",
+        "title": "Taro [Colocasia esculenta (L.) Schott]: a critical review of its nutritional value and potential for food application",
+        "type": "리뷰",
+        "url": "https://doi.org/10.5327/fst.00118",
+        "year": "2023"
       }
     ],
     "summary": "최근 연구는 토란의 영양 성분과 식품 활용, 아린 맛의 원인인 수산칼슘 결정을 줄이는 조리법, 실험실에서 보고된 생리활성을 다룬다. 항산화·항균 등 활성은 대부분 세포·동물 실험 단계이고 사람 대상 근거는 부족하다고 리뷰가 정리한다. 조리 연구에서는 오래 찌면 수산칼슘 바늘 결정이 줄고 무뎌지는 것이 관찰되었다."
@@ -183,5 +191,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1794257560337
+  "updatedAt": 1795726341272
 }

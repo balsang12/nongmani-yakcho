@@ -189,6 +189,22 @@
     "papers": [
       {
         "journal": "Frontiers in Pharmacology",
+        "note": "심부전 환자 대상 무작위 시험 32편(3,077명)을 모은 메타분석으로, 단삼·리구스트라진 주사제를 기존 치료에 더한 경우이며 저자들은 더 크고 긴 시험이 필요하다고 밝혔다.",
+        "title": "Efficacy and safety of Salvia miltiorrhiza and ligustrazine injection for heart failure: a systematic review and meta-analysis",
+        "type": "리뷰",
+        "url": "https://www.frontiersin.org/articles/10.3389/fphar.2026.1692629/full",
+        "year": "2026"
+      },
+      {
+        "journal": "Journal of Ethnopharmacology",
+        "note": "동맥경화 동물 모델 연구 64편을 모은 메타분석으로, 사람에게 그대로 적용할 수 있는 근거는 아니며 저자들도 더 엄밀한 검증이 필요하다고 보았다.",
+        "title": "Therapeutic potential of pharmacological components of Salvia miltiorrhiza against atherosclerosis: A preclinical systematic review and meta-analysis",
+        "type": "리뷰",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41690432/",
+        "year": "2026"
+      },
+      {
+        "journal": "Frontiers in Pharmacology",
         "note": "쥐·생쥐 골다공증 모델 연구 24편을 모은 메타분석으로 골밀도 지표가 나아졌다고 보았지만, 저자들 스스로 확실성이 낮은 동물 근거이며 사람에게 바로 적용하기 어렵다고 밝혔다.",
         "title": "Pharmacological effects of Salvia miltiorrhiza-derived interventions on osteoporosis in animal models: a systematic review and meta-analysis",
         "type": "리뷰",
@@ -204,14 +220,6 @@
         "year": "2026"
       },
       {
-        "journal": "Frontiers in Pharmacology",
-        "note": "급성 뇌경색 환자 3,869명이 참여한 중국 임상 시험 38편을 모은 메타분석으로, 주사제를 기존 치료에 더한 경우이며 편향 가능성이 지적됐다.",
-        "title": "Safety and effectiveness of Salvia miltiorrhiza and ligustrazine injection for acute cerebral infarction",
-        "type": "사람 대상",
-        "url": "https://doi.org/10.3389/fphar.2024.1425053",
-        "year": "2024"
-      },
-      {
         "journal": "Pharmaceuticals",
         "note": "이상지질혈증에서 스타틴에 단삼을 더한 무작위 시험들을 모아 분석했고, 작용 기전 부분은 컴퓨터 예측이다.",
         "title": "Salvia miltiorrhiza and Its Compounds as Complementary Therapy for Dyslipidemia: A Meta-Analysis of Clinical Efficacy and In Silico Mechanistic Insights",
@@ -220,9 +228,9 @@
         "year": "2024"
       }
     ],
-    "summary": "단삼 연구는 매우 많지만, 사람 대상 메타분석은 대부분 중국 임상 시험을 모은 것이고 단삼 주사제나 추출 성분을 기존 치료에 더해 쓴 경우다. 저자들 스스로 지역·출판 편향을 지적하고 질 높은 시험이 더 필요하다고 밝혀, 일반 식품처럼 먹었을 때의 효과를 말하기는 어렵다. 동물 실험 메타분석도 연구 간 차이가 커서 해석에 주의가 필요하다."
+    "summary": "단삼 연구는 매우 많지만, 사람 대상 메타분석은 대부분 중국 임상 시험을 모은 것이고 단삼 주사제나 추출 성분을 기존 치료에 더해 쓴 경우다. 2026년에도 동물 실험과 주사제 임상 시험을 모은 메타분석이 잇따라 나왔으나 저자들 스스로 편향 가능성과 더 질 높은 시험의 필요성을 지적해, 일반 식품처럼 먹었을 때의 효과를 말하기는 어렵다."
   },
   "name": "단삼",
   "st": "ok",
-  "updatedAt": 1794300796356
+  "updatedAt": 1795769384360
 }
