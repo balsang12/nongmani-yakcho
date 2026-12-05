@@ -172,6 +172,14 @@
         "year": "2025"
       },
       {
+        "journal": "International Journal of Preventive Medicine",
+        "note": "과체중인 제2형 당뇨병 성인 48명을 나눠 12주 동안 식사 조언에 말린 대추 하루 30g을 더한 군과 식사 조언만 받은 군을 비교한 소규모 무작위 대조시험이다(40명 완료).",
+        "title": "Effect of dried Ziziphus Jujube Consumption on Plasma Insulin, Blood Pressure, Oxidative Stress, and Advanced Glycation End Products in Diabetic Patients with Excess Weight: A Randomized Controlled Trial",
+        "type": "사람 대상",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12440344",
+        "year": "2025"
+      },
+      {
         "journal": "Complementary Therapies in Medicine",
         "note": "대사증후군 환자 60명에게 말린 대추 가루 30g을 8주간 먹게 한 시험으로 일부 지표만 개선됐으며, 눈가림 등 방법상 한계가 있다.",
         "title": "The effects of jujube (Ziziphus jujube) on metabolic and mental health outcomes in patients with metabolic syndrome: A randomized controlled trial",
@@ -186,17 +194,9 @@
         "type": "리뷰",
         "url": "https://europepmc.org/article/MED/39139963",
         "year": "2024"
-      },
-      {
-        "journal": "Foods",
-        "note": "묏대추(산조인)의 씨·열매·잎 연구 동향을 계량서지학적으로 정리한 리뷰로, 대추와 묏대추의 쓰임 차이를 이해하는 데 참고가 된다.",
-        "title": "Sour Jujube (Ziziphus jujuba var. spinosa): A Bibliometric Review of Its Bioactive Profile, Health Benefits and Trends in Food and Medicine Applications",
-        "type": "리뷰",
-        "url": "https://doi.org/10.3390/foods13050636",
-        "year": "2024"
       }
     ],
-    "summary": "대추는 사람 대상 무작위 대조시험이 일부 있는 편으로, 대사증후군 환자에게 말린 대추 가루를 8주간 먹게 한 소규모 시험에서 허리둘레·중성지방 등 일부 지표가 개선됐지만 혈당·혈압 등은 차이가 없었고 연구 방법의 한계도 지적되었다. 항산화·장내 미생물 등 다른 효과는 대부분 동물·세포 실험이나 성분 연구 수준이다. 묏대추 씨(산조인)는 수면 관련 소규모 사람 대상 시험이 있으나 대추 열매와는 다른 재료다. Europe PMC·PubMed 검색 화면이 접속 제한(429)으로 열리지 않아 웹 검색과 출판사 페이지에서 확인한 논문만 실었다."
+    "summary": "대추는 사람 대상 무작위 대조시험이 일부 있는 편이다. 대사증후군 환자에게 말린 대추 가루를 8주간 먹게 한 소규모 시험에서는 허리둘레·중성지방 등 일부 지표만 개선됐고 방법상 한계도 지적되었으며, 2025년에는 과체중 당뇨병 환자 48명에게 12주간 말린 대추를 먹게 한 소규모 시험도 발표되었다. 두 시험 모두 규모가 작아 근거 수준은 제한적이며, 항산화 등 다른 효과는 대부분 동물·세포 실험이나 성분 연구 수준이다. 묏대추 씨(산조인)의 수면 관련 소규모 시험은 대추 열매와는 다른 재료에 관한 것이다."
   },
   "name": "대추",
   "st": "ok",
@@ -217,5 +217,5 @@
     ],
     "text": "말린 대추는 한약재 대조(大棗)로, 처방에서 여러 약의 성질을 누그러뜨려 조화시키는 용도로 흔히 함께 넣어 왔다(화백약, 和百藥). 동의보감 번역 인용에 따르면 속을 편안하게 하고 비위를 기르는 데 썼다고 전한다. 묏대추의 씨(산조인)는 『고려사』에 송나라에서 보내온 약재로 기록될 만큼 오래전부터 따로 약재로 쓰였다."
   },
-  "updatedAt": 1794948579083
+  "updatedAt": 1796374184923
 }

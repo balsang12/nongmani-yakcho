@@ -122,6 +122,22 @@
   "modern": {
     "papers": [
       {
+        "journal": "Foods",
+        "note": "나물로 먹는 잎·줄기 추출물을 시험관 효소 실험으로 살핀 연구로, 한 분획이 페놀 함량과 효소 억제 활성이 가장 높았으며 세포·동물 검증은 아직 필요하다고 했다.",
+        "title": "In Vitro α-Glucosidase and Dipeptidyl Peptidase-IV Inhibitory Activities of Ethanol Extract and Its Fractions from the Leaves and Stems of Glehnia littoralis",
+        "type": "세포 실험",
+        "url": "https://doi.org/10.3390/foods15213980",
+        "year": "2026"
+      },
+      {
+        "journal": "Molecules",
+        "note": "뿌리(해방풍) 다당류를 당뇨 모델 생쥐에게 먹였을 때 공복 혈당 지표가 낮아졌다는 동물 실험으로, 사람에게 적용된 결과는 아니다.",
+        "title": "Hypoglycemic Effects of Glehniae Radix Polysaccharides in Female db/db Mice via Modulation of the Gut Microbiota-PPAR Signaling Axis",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.3390/molecules31061046",
+        "year": "2026"
+      },
+      {
         "journal": "Molecules",
         "note": "갯방풍 뿌리 다당류의 추출·정제 방법과 보고된 면역·항산화 작용을 정리한 리뷰로, 구조와 작용의 관계는 더 연구가 필요하다고 했다.",
         "title": "Extraction, Purification, Structure, and Bioactivities of Polysaccharides from Glehnia littoralis: A Review",
@@ -146,7 +162,7 @@
         "year": "2024"
       }
     ],
-    "summary": "갯방풍 연구는 주로 뿌리(북사삼)의 다당류·쿠마린류 성분을 대상으로 면역 조절, 항산화, 항염 작용을 살폈고, 최근에는 나물로 먹는 잎·줄기의 페놀 성분 분석과 잎 추출물 실험도 나온다. 대부분 세포·동물 실험이거나 문헌 리뷰 수준이며, 사람에게서 효과가 확인된 것은 아니다."
+    "summary": "갯방풍 연구는 주로 뿌리(해방풍·북사삼)의 다당류·쿠마린류 성분을 대상으로 면역 조절, 항산화, 항염, 혈당 관련 작용을 살폈고, 최근에는 나물로 먹는 잎·줄기의 페놀 성분 분석과 시험관 효소 실험도 나온다. 모두 시험관·세포·동물 실험이거나 문헌 리뷰 수준이며, 사람에게서 효과가 확인된 것은 아니다."
   },
   "name": "갯방풍",
   "st": "ok",
@@ -167,5 +183,5 @@
     ],
     "text": "갯방풍의 뿌리는 북사삼(北沙參)·해방풍·빈방풍이라는 이름의 약재로 쓰이며, 한의학 문헌에서는 음(陰)을 보하고 폐를 맑게 하며 가래와 기침을 다스리는 데 써 왔다고 소개된다. 우리나라에서는 해방풍이 이름과 쓰임이 비슷해 한약재 방풍 대신 섞여 쓰이기도 했다. 『동의보감』의 防風은 다른 기원식물(Saposhnikovia)에 해당하므로 갯방풍의 옛 기록으로 볼 수 없고, 갯방풍에 해당하는 고서 원문은 이번 조사에서 확인하지 못했다."
   },
-  "updatedAt": 1794516746714
+  "updatedAt": 1795942204353
 }

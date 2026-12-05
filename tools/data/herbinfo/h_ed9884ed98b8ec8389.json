@@ -10,7 +10,7 @@
       "식초에 삶아서 쓴다고 적었다."
     ],
     "han": "玄胡索",
-    "has": true,
+    "has": false,
     "ki": "性溫, 味辛一云苦, 無毒",
     "kiKo": "성질이 따뜻하고 맛이 매우며(쓰다고도 한다) 독이 없다.",
     "old": "",
@@ -144,35 +144,6 @@
       ]
     }
   ],
-  "modern": {
-    "papers": [
-      {
-        "journal": "Biomedicine & Pharmacotherapy",
-        "note": "연호색(C. yanhusuo)에서 보고된 알칼로이드 84종의 신경계·심혈관계 등에 대한 실험 결과와 약물 전달 연구를 정리했다.",
-        "title": "The composition, pharmacological effects, related mechanisms and drug delivery of alkaloids from Corydalis yanhusuo",
-        "type": "리뷰",
-        "url": "https://doaj.org/article/6e6c941ce37546ccaddee57d3f0253b6",
-        "year": "2023"
-      },
-      {
-        "journal": "Frontiers in Pharmacology",
-        "note": "미국 온라인에서 산 연호색 보충제 14개의 알칼로이드 19종을 분석해 제품마다 함량 차이가 매우 크고 일부는 섞음이 의심된다고 보고했다.",
-        "title": "Large variability in the alkaloid content of Corydalis yanhusuo dietary supplements",
-        "type": "기타",
-        "url": "https://doi.org/10.3389/fphar.2024.1518750",
-        "year": "2025"
-      },
-      {
-        "journal": "Horticulturae",
-        "note": "현호색 무리(C. turtschaninovii) 덩이줄기 조직을 배양할 때 LED 빛과 생장조절제가 알칼로이드 축적에 주는 영향을 살핀 재배 연구다.",
-        "title": "LED Light and Plant Growth Regulators Affect Callus Induction, Shoot Organogenesis, dl-Tetrahydropalmatine Accumulation, and Activities of Antioxidant Enzymes in Corydalis turtschaninovii Besser",
-        "type": "기타",
-        "url": "https://doi.org/10.3390/horticulturae11121420",
-        "year": "2025"
-      }
-    ],
-    "summary": "최근 연구는 대부분 중국산 연호색(Corydalis yanhusuo)의 알칼로이드를 다룬 것으로, 성분과 약리 작용을 정리한 리뷰와 유통 보충제의 품질 편차를 분석한 연구가 있다. 국내 현호색 무리(예: Corydalis turtschaninovii) 연구는 조직배양 같은 재배·생산 연구가 중심이며, 사람 대상 근거는 찾지 못했다."
-  },
   "name": "현호색",
   "st": "ban",
   "toxic": {
@@ -193,22 +164,5 @@
     ],
     "text": "현호색 무리의 덩이줄기에는 테트라하이드로팔마틴(THP)·코리달린 같은 이소퀴놀린 알칼로이드가 들어 있다. 미국 질병통제예방센터(CDC) 보고에 따르면 THP가 주성분인 생약 제품을 먹은 성인에게 급성 간염이 생겼고, 이 제품을 실수로 많이 삼킨 어린이들은 의식 저하·호흡 억제와 함께 맥박이 위험하게 느려졌다. 같은 현호색속인 산괴불주머니를 반복해 먹고 급성 담즙정체성 간염이 생긴 국내 사례도 보고되었다. 한약재로 쓰이지만 식품원료로 쓸 수 없으므로 나물·차·술로 먹지 않으며, 임신 중에는 특히 피한다. 잘못 먹었다면 병원에 가거나 119에 연락하고 남은 식물을 가져간다."
   },
-  "traditional": {
-    "sources": [
-      {
-        "title": "경기일보 [아름다운 한국의 자생식물] 봄을 대표하는 꽃 '현호색' (국립수목원 김혁진 연구관, 2023)",
-        "url": "https://www.kyeonggi.com/article/20230309580260"
-      },
-      {
-        "title": "브라보마이라이프 - 현호색 (김인철 야생화 칼럼)",
-        "url": "https://bravo.etoday.co.kr/view/atc_view/10261"
-      },
-      {
-        "title": "제주일보 [송상열의 한의학 이야기] 현호색 (2019)",
-        "url": "https://www.jejunews.com/news/articleView.html?idxno=2137292"
-      }
-    ],
-    "text": "현호색 덩이줄기는 통증을 가라앉히는 약재로 한방에서 널리 쓰여 왔고, 국산 소화제 활명수에도 다른 생약과 함께 들어간다. 한의학에서는 어혈을 푸는 처방에 들어가는 약재로 보아 임산부에게는 쓰지 않고, 몸이 허약한 사람에게도 주의해서 쓴다."
-  },
-  "updatedAt": 1794689462211
+  "updatedAt": 1796158273455
 }

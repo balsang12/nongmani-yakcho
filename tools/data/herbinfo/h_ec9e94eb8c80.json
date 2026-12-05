@@ -2,7 +2,7 @@
   "by": "auto",
   "classic": {
     "book": "동의보감 탕액편",
-    "bu": "풀(草部)",
+    "bu": "나물(菜部)",
     "easy": [
       "속(中焦)을 보하고 폐의 기운을 북돋운다고 적었다.",
       "산증(疝氣)으로 아래가 처지고 당기는 증상을 다스리고, 고름을 빼내며 부스럼의 독을 삭이는 데 쓴다고 적었다.",
@@ -24,6 +24,10 @@
       {
         "title": "한국한의학연구원 한의고전명저총서 - 동의보감 목차",
         "url": "https://mediclassics.kr/books/8"
+      },
+      {
+        "title": "어듸메 — 동의보감 탕액편 (옛 한글 이름 목록)",
+        "url": "https://akorn.bab2min.pe.kr/doc/270?p=5"
       }
     ],
     "verified": false,
@@ -182,6 +186,14 @@
         "year": "2024"
       },
       {
+        "journal": "Heliyon",
+        "note": "잔대의 뿌리와 지상부 추출물을 비교해 실험실 활성과 성분 합성 유전자를 살펴본 연구로, 지상부 추출물의 활성이 더 높게 나왔다.",
+        "title": "The influence of spatial distribution and transcriptional regulation of secondary metabolites on the bioactivities of Adenophora triphylla (Japanese lady bell)",
+        "type": "기타",
+        "url": "https://doaj.org/article/ac6b7706b5ad4023b6ae979c0c79db4f",
+        "year": "2024"
+      },
+      {
         "journal": "Applied Sciences",
         "note": "DNA 바코드로 구분한 잔대 유전형 다섯 가지의 잎·뿌리 추출물 성분과 항산화·항염 활성을 실험실에서 비교했으며, 잎 추출물의 활성이 대체로 높았다고 보고했다.",
         "title": "Variability in Phytochemical Contents and Biological Activities among Adenophora triphylla Genotypes",
@@ -202,5 +214,5 @@
   },
   "name": "잔대",
   "st": "ok",
-  "updatedAt": 1794862327575
+  "updatedAt": 1796288025321
 }

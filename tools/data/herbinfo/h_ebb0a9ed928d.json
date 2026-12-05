@@ -143,6 +143,22 @@
   "modern": {
     "papers": [
       {
+        "journal": "Antioxidants",
+        "note": "약물로 장염을 일으킨 생쥐에서 방풍 추출물을 주었을 때 염증·산화 지표의 변화를 살핀 실험 연구다.",
+        "title": "Saposhnikovia divaricata Inhibits Inflammation, Oxidative Stress, and Ferroptosis to Alleviate DSS-Induced Ulcerative Colitis",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.3390/antiox15020258",
+        "year": "2026"
+      },
+      {
+        "journal": "Journal of Natural Medicines",
+        "note": "야생 방풍과 야생에 가깝게 재배한 방풍의 성분과 실험상 작용을 비교한 연구로, 야생품과 재배품 차이를 보는 데 참고가 된다.",
+        "title": "Comparative pharmacodynamic material basis and COX-2/PGE2-mediated anti-RA mechanism of wild and simulated-wild cultivated Saposhnikovia divaricata",
+        "type": "기타",
+        "url": "https://link.springer.com/article/10.1007/s11418-026-02049-y",
+        "year": "2026"
+      },
+      {
         "journal": "Biochemistry and Biophysics Reports",
         "note": "관절염이 저절로 생기는 생쥐와 세포 실험에서 방풍 뿌리 물추출물이 염증 지표와 관절 손상을 줄이는 변화를 보였다고 보고했다.",
         "title": "Aqueous extract of Saposhnikovia divaricata root alleviates rheumatoid arthritis by acting on TNF-α and RAGE signaling pathways",
@@ -167,7 +183,7 @@
         "year": "2023"
       }
     ],
-    "summary": "방풍 뿌리에는 크로몬류와 쿠마린류가 들어 있어, 추출물의 항염 작용 등이 세포·동물 실험에서 연구된다. 산지·재배 연수에 따라 성분 함량이 달라 품질 평가 연구도 이어진다. 사람 대상 근거는 이번 조사에서 확인하지 못했다."
+    "summary": "방풍 뿌리에는 크로몬류와 쿠마린류가 들어 있어, 추출물의 항염 작용 등이 세포·동물 실험에서 연구된다. 산지·재배 연수, 야생품과 재배품에 따라 성분이 달라 품질 비교 연구도 이어진다. 사람 대상 근거는 이번 조사에서 확인하지 못했다."
   },
   "name": "방풍",
   "st": "hanyak",
@@ -176,5 +192,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1794603087921
+  "updatedAt": 1796028545989
 }

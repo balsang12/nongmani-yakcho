@@ -134,6 +134,14 @@
         "year": "2026"
       },
       {
+        "journal": "Molecules",
+        "note": "알레르기 천식을 유도한 생쥐에게 황백 메탄올 추출물을 먹여 기도 염증 지표가 줄어드는지 살핀 실험이다.",
+        "title": "Inhibitory Effects of Phellodendri Cortex Against Airway Inflammation and Hyperresponsiveness in Ovalbumin-Induced Murine Asthma Model",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.3390/molecules30081795",
+        "year": "2025"
+      },
+      {
         "journal": "Pharmaceuticals",
         "note": "실험실에서 황벽나무 추출물이 충치균(S. mutans)의 증식을 억제하는지 살펴본 연구다.",
         "title": "Evaluating the Effectiveness of Phellodendron Amurense Ruprecht Extract as a Natural Anti-Caries Material",
@@ -159,5 +167,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1794603087921
+  "updatedAt": 1796071814711
 }

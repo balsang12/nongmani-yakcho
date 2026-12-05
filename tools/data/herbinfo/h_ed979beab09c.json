@@ -109,6 +109,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Food & Function",
+        "note": "감귤 식초·헛개 열매 추출물 혼합 음료를 쥐와 성인 30명에게 시험해 음주 뒤 혈중 알코올·아세트알데히드 변화를 살펴본 연구(동물 실험 포함)다.",
+        "title": "Citrus unshiu fermented vinegar and Hovenia dulcis fruit extract formulation enhances alcohol metabolism and attenuates alcohol-induced hepatic injury",
+        "type": "사람 대상",
+        "url": "https://doi.org/10.1039/D5FO04017E",
+        "year": "2026"
+      },
+      {
         "journal": "Frontiers in Pharmacology",
         "note": "헛개를 포함해 인삼·칡 등 먹는 식물이 알코올성 간질환에 도움이 될 가능성을 정리한 문헌 고찰로, 근거 대부분이 동물·세포 실험이고 사람 대상 시험은 적다고 저자들이 밝혔다.",
         "title": "Food plants as adjuvant medicines: a review of protective effects and clinical potential in alcoholic liver disease",
@@ -141,7 +149,7 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 연구는 주로 음주 뒤 혈중 알코올·아세트알데히드 변화를 본 것이다. 2024년 국내 소규모 사람 대상 무작위 이중맹검 시험 2편에서 헛개 추출물 음료가 일부 시점의 혈액 수치를 낮췄지만, 숙취 증상 점수는 연구마다 결과가 달랐다. 간 보호 기전은 대부분 세포·동물 실험 결과를 정리한 리뷰 수준이다."
+    "summary": "최근 연구는 주로 음주 뒤 혈중 알코올·아세트알데히드 변화를 본 것이다. 2024년 국내 소규모 사람 대상 무작위 이중맹검 시험 2편과 2026년 혼합 음료 연구(성인 30명·쥐)에서 헛개 추출물이 들어간 음료가 일부 혈액 수치를 낮췄다고 보고했지만, 대부분 다른 성분과 섞은 제품이고 숙취 증상 점수는 연구마다 결과가 달랐다. 간 보호 기전은 주로 세포·동물 실험 결과를 정리한 리뷰 수준이다."
   },
   "name": "헛개",
   "st": "ok",
@@ -158,5 +166,5 @@
     ],
     "text": "열매자루 달린 열매나 씨를 지구자(枳椇子)라 부르며 한약재로 써 왔다. 당나라 때 본초서 신수본초는 지구를 맛이 달고 성질이 고르며 독이 없다고 적고, 이 나무로 지은 집 안에서는 술맛이 묽어진다는 이야기를 남겼다. 이런 옛 기록 때문에 술과 관련된 쓰임이 오래 전해져 왔다."
   },
-  "updatedAt": 1794862327575
+  "updatedAt": 1796330995692
 }

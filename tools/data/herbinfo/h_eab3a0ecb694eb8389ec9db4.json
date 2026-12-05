@@ -144,6 +144,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Foods",
+        "note": "고추냉이·겨자 등 십자화과 식물을 자르거나 갈 때 생기는 알릴 이소티오시아네이트의 생리 활성·식품 활용·분석법을 정리했으며, 보고된 활성은 주로 세포·동물 실험 결과라고 보았다.",
+        "title": "Health Benefits, Applications, and Analytical Methods of Freshly Produced Allyl Isothiocyanate",
+        "type": "리뷰",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11853810/",
+        "year": "2025"
+      },
+      {
         "journal": "Nutrients",
         "note": "고추냉이 성분 6-MSITC에 관한 세포·동물 연구와 소수의 사람 대상 시험을 정리했고, 사람 근거는 아직 제한적이라고 보았다.",
         "title": "Methylsulfinyl Hexyl Isothiocyanate (6-MSITC) from Wasabi Is a Promising Candidate for the Treatment of Cancer, Alzheimer's Disease, and Obesity",
@@ -168,7 +176,7 @@
         "year": "2023"
       }
     ],
-    "summary": "매운 성분인 6-MSITC 같은 이소티오시아네이트에 대한 연구가 많다. 대부분 세포·동물 실험이고, 사람 대상으로는 건강한 고령자 72명이 참여한 12주 무작위 대조 시험 등 소수만 있어 근거는 아직 제한적이다."
+    "summary": "매운 성분인 6-MSITC·알릴 이소티오시아네이트 같은 이소티오시아네이트에 대한 연구가 많다. 대부분 세포·동물 실험이고, 사람 대상으로는 건강한 고령자 72명이 참여한 12주 무작위 대조 시험 등 소수만 있어 근거는 아직 제한적이다."
   },
   "name": "고추냉이",
   "st": "ok",
@@ -176,5 +184,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1795035046120
+  "updatedAt": 1796460588932
 }

@@ -115,6 +115,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Discover Food",
+        "note": "헝가리 야생 식용버섯 4종의 영양·항산화 성분과 무기질을 잰 분석 연구로, 큰갓버섯에서 금속이 많이 쌓인 것을 보고 섭취량 조절을 권했다.",
+        "title": "Analytical determination of the chemical composition and antioxidant content of four wild-grown edible medicinal Basidiomycota fungi in Hungary",
+        "type": "기타",
+        "url": "https://doi.org/10.1007/s44187-026-01066-w",
+        "year": "2026"
+      },
+      {
         "journal": "International Journal of Molecular Sciences",
         "note": "큰갓버섯에서 얻은 다당류 분획이 시험관에서 항산화력과 염증 관련 효소 억제를 보였고, 대장암 세포의 증식을 줄였다고 보고했다.",
         "title": "Chemical Characterization and In Vitro Antioxidant, Anti-Inflammatory, and Colon Cancer-Preventive Potential of a Polysaccharide Fraction from Macrolepiota procera",
@@ -139,7 +147,7 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 연구는 주로 야생 큰갓버섯의 영양 성분, 다당류의 생리활성, 중금속 축적을 다룬다. 2025년 연구에서는 다당류 분획이 시험관·세포 실험에서 항산화와 염증 효소 억제를 보였지만 동물·사람 대상 확인은 없었고, 2024년 루마니아 조사에서는 큰갓버섯이 카드뮴·크롬을 상대적으로 많이 모으는 편이라 섭취 위험 요인으로 지적됐다. 효능에 관한 사람 대상 연구는 이번 조사에서 확인하지 못했다."
+    "summary": "최근 연구는 주로 야생 큰갓버섯의 영양 성분, 다당류의 생리활성, 중금속 축적을 다룬다. 2025년 연구에서는 다당류 분획이 시험관·세포 실험에서 항산화와 염증 효소 억제를 보였지만 동물·사람 대상 확인은 없었고, 2024년 루마니아 조사에서는 큰갓버섯이 카드뮴·크롬을 상대적으로 많이 모으는 편이라 섭취 위험 요인으로 지적됐다. 효능에 관한 사람 대상 연구는 이번 조사에서 확인하지 못했다. 2026년 헝가리 분석 연구에서도 큰갓버섯에 금속이 많이 쌓이는 것으로 나와, 오염 우려가 없는 곳에서 난 것을 적당히 먹는 것이 좋다."
   },
   "name": "갓버섯",
   "st": "caution",
@@ -148,5 +156,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1794559816788
+  "updatedAt": 1795985383217
 }

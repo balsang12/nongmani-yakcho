@@ -159,6 +159,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "山东农业大学学报(自然科学版) (Journal of Shandong Agricultural University)",
+        "note": "중국의 우량 꾸지뽕 계통 5가지 열매를 당도·단단함·크기·안토시아닌·무기질 등 44개 항목으로 비교해 생식용·가공용으로 알맞은 계통을 나눈 품질 비교 연구로, 효능 연구는 아니다.",
+        "title": "柘树果实主要性状指标比较分析 (Comparative Analysis of Main Traits Indicators in Cudrania tricuspidata Fruits)",
+        "type": "기타",
+        "url": "https://doi.org/10.3969/j.issn.1000-2324.2026.02.017",
+        "year": "2026"
+      },
+      {
         "journal": "Natural Product Research",
         "note": "꾸지뽕 열매 성분과 당뇨 관련 작용을 다룬 논문으로 보이나, 이번 조사에서는 제목과 서지만 확인했고 초록·연구 방식은 직접 읽지 못했다.",
         "title": "The beneficial effects of the active components from Maclura tricuspidata fruits in the treatment of diabetes mellitus",
@@ -181,11 +189,19 @@
         "type": "기타",
         "url": "https://doi.org/10.3390/molecules28010007",
         "year": "2023"
+      },
+      {
+        "journal": "Plants",
+        "note": "국내 28곳 재배지의 꾸지뽕 열매와 흙을 모아 재배 환경에 따라 열매 생육과 주요 성분 함량이 어떻게 달라지는지 살핀 현장 조사 연구다.",
+        "title": "The Growth Characteristics and the Active Compounds of Cudrania tricuspidata Fruits in Different Cultivation Environments in South Korea",
+        "type": "기타",
+        "url": "https://doi.org/10.3390/plants12112107",
+        "year": "2023"
       }
     ],
-    "summary": "2023~2026년 자료로는 꾸지뽕 열매의 이소플라보노이드 성분을 당뇨 관련 지표와 연결해 본 연구, 꾸지뽕나무 가지의 새 성분 분석, 꾸지뽕나무속 전체를 정리한 리뷰가 확인되었다. 대부분 성분 분석·실험실·동물 수준의 연구이며, 사람을 대상으로 효과를 확인한 연구는 이번 조사에서 찾지 못했다. Europe PMC와 PubMed는 접속 제한(429)으로 직접 목록을 확인하지 못해 놓친 논문이 있을 수 있다."
+    "summary": "2023~2026년 자료로는 꾸지뽕 열매의 이소플라보노이드 성분을 당뇨 관련 지표와 연결해 본 연구, 꾸지뽕나무 가지의 새 성분 분석, 꾸지뽕나무속 전체를 정리한 리뷰, 그리고 계통·재배지에 따라 열매 품질과 성분이 달라진다는 품질 비교 연구가 확인되었다. 효능 관련 연구는 대부분 성분 분석·실험실·동물 수준이며, 사람을 대상으로 효과를 확인한 연구는 이번 조사에서 찾지 못했다."
   },
   "name": "꾸지뽕",
   "st": "ok",
-  "updatedAt": 1794905491847
+  "updatedAt": 1796374184923
 }

@@ -120,6 +120,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Ornamental Plant Research",
+        "note": "야생 해당화 열매를 익는 단계별로 분석해, 익을수록 붉은 색소(안토시아닌)는 늘고 다른 플라보노이드는 대체로 줄며 이를 조절하는 유전자를 찾았다고 보고한 식물 연구다.",
+        "title": "Integrated transcriptomic and metabolomic profiling elucidates the regulation of flavonoid composition and biosynthesis in Rosa rugosa hip",
+        "type": "기타",
+        "url": "https://doi.org/10.48130/opr-0026-0014",
+        "year": "2026"
+      },
+      {
         "journal": "Foods",
         "note": "해당화와 다마스크장미의 다당류를 뽑아내는 방법들을 비교 정리한 리뷰로, 소개된 건강 관련 근거는 대부분 실험실·동물 연구라고 정리했다.",
         "title": "Optimizing Extraction Methods for Bioactive Polysaccharides from Rosa rugosa and Rosa damascena",
@@ -161,5 +169,5 @@
     ],
     "text": "국립원예특작과학원 연구사의 기고에 따르면 해당화 꽃은 매괴화(玫瑰花)라는 이름으로 약재로 쓰였고, 어린 순은 나물로, 꽃은 그늘에 말려 차나 향료로, 열매는 잼 같은 가공식품으로 이용되었다. 약재로는 피기 전 꽃봉오리를 5월 무렵 따서 그늘에 말려 쓴다고 소개된다."
   },
-  "updatedAt": 1794516746714
+  "updatedAt": 1795985383217
 }

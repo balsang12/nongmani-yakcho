@@ -52,6 +52,7 @@
   ],
   "id": {
     "eat": "고들빼기김치(특히 전라도 김장 김치), 데친 어린잎 무침.",
+    "eng": "Sonchus-leaf crepidiastrum",
     "family": "국화과",
     "grade": "김치용으로는 너무 크지 않고 쓴맛이 뚜렷한 야생 고들빼기를 좋게 쳤다는 기록이 있다. 공공 기관의 공식 등급 기준은 확인하지 못했다.",
     "habitat": "우리나라 전역의 산기슭, 들, 밭두둑, 길가에 자라는 두해살이풀로, 땅을 크게 가리지 않는다. 채취량이 줄어 요즘은 밭에서 재배한 것도 많이 나온다.",
@@ -86,6 +87,10 @@
       {
         "title": "고들빼기 - 위키백과",
         "url": "https://ko.wikipedia.org/wiki/%EA%B3%A0%EB%93%A4%EB%B9%BC%EA%B8%B0"
+      },
+      {
+        "title": "국립수목원 - 우리 식물의 영어 이름(English Names for Korean Native Plants)",
+        "url": "https://www.forest.go.kr/kna/special/download/English_Names_for_Korean_Native_Plants.pdf"
       }
     ],
     "store": "전통적으로는 쓴맛을 우린 뒤 양념에 버무려 항아리에 꼭꼭 눌러 담아 김치로 익혀 두고 먹었다.",
@@ -201,5 +206,5 @@
     ],
     "text": "줄기를 자르면 나오는 흰 즙을 사마귀에 떨어뜨리면 사마귀가 떨어진다는 민간 이야기가 전해지며, 즙이 젖을 닮아 '젖나물'이라고도 불렸다. 전라도에서는 겨울 김장 때 고들빼기김치를 담갔는데, 손이 많이 가서 귀한 김치로 여겨졌다."
   },
-  "updatedAt": 1794992101405
+  "updatedAt": 1796417684268
 }

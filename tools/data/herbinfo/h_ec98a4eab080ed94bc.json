@@ -190,25 +190,25 @@
         "year": "2024"
       },
       {
-        "journal": "Forests",
-        "note": "중국 13개 산지의 가시오갈피를 생장·잎·광합성·약용 성분으로 비교해 우수 산지를 고르려 한 재배 연구로, 효능 연구는 아니다.",
-        "title": "Evaluation and Selection of Excellent Provenances of Eleutherococcus senticosus",
-        "type": "기타",
-        "url": "https://doaj.org/article/3f11bfeda14a477197322a878ff95d05",
-        "year": "2023"
-      },
-      {
         "journal": "한방비만학회지",
         "note": "제천에서 계절별로 채취한 가시오갈피 줄기의 성분을 비교해 겨울(11월 말) 채취분이 소재로 알맞을 수 있다고 제안한 성분 분석 연구다.",
         "title": "계절 변화에 따른 한국산 가시오갈피 줄기의 페놀성 성분 함량 분석",
         "type": "기타",
         "url": "https://doi.org/10.15429/jkomor.2023.23.1.10",
         "year": "2023"
+      },
+      {
+        "journal": "Molecules",
+        "note": "국내 약재 오가피의 주 기원인 오갈피나무만 따로 다룬 리뷰로, 성분과 보고된 작용을 정리했으며 근거는 주로 세포·동물 실험이고 작용 원리와 품질 평가 연구가 더 필요하다고 밝혔다.",
+        "title": "Phytochemistry and Pharmacology of Eleutherococcus sessiliflorus (Rupr. & Maxim.) S.Y.Hu: A Review",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3390/molecules28186564",
+        "year": "2023"
       }
     ],
-    "summary": "2024~2025년에는 오갈피속(특히 가시오갈피)의 성분과 보고된 작용을 정리한 리뷰가 여러 편 나왔다. 항염·면역·신경보호 같은 작용은 대부분 세포·동물 실험 근거이며, 2025년 리뷰는 사람 대상 시험이 질이 낮고 제품마다 달라 효과를 확정할 수 없다고 평가했다. 국내 약재 오가피의 주 기원인 오갈피나무(E. sessiliflorus)만 다룬 최근 사람 연구는 이번 조사에서 찾지 못했다."
+    "summary": "2023~2025년에는 오갈피속(특히 가시오갈피)과 국내 약재 오가피의 주 기원인 오갈피나무(E. sessiliflorus)의 성분과 보고된 작용을 정리한 리뷰가 여러 편 나왔다. 항염·면역·신경보호 같은 작용은 대부분 세포·동물 실험 근거이며, 2025년 리뷰는 사람 대상 시험이 질이 낮고 제품마다 달라 효과를 확정할 수 없다고 평가했다. 오갈피나무만 다룬 최근 사람 대상 연구는 이번 조사에서 찾지 못했다."
   },
   "name": "오가피",
   "st": "ok",
-  "updatedAt": 1794905491847
+  "updatedAt": 1796374184923
 }

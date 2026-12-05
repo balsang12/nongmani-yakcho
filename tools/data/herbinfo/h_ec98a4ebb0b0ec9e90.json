@@ -155,9 +155,17 @@
         "type": "세포 실험",
         "url": "https://doi.org/10.3390/molecules30132720",
         "year": "2025"
+      },
+      {
+        "journal": "International Journal of Molecular Sciences",
+        "note": "오배자 추출물이 쥐의 적출 혈관과 쥐 혈압에 어떤 변화를 주는지 살핀 실험 연구다.",
+        "title": "Vasorelaxant and Hypotensive Effects of Galla chinensis in Rats",
+        "type": "동물 실험",
+        "url": "https://www.mdpi.com/1422-0067/25/14/7962",
+        "year": "2024"
       }
     ],
-    "summary": "오배자는 가수분해형 타닌(갈로타닌) 함량이 매우 높아, 추출물의 항균·충치균 억제 작용 등이 연구되고 있다. 최근 연구는 세포·동물 실험 수준이며, 사람 대상 근거는 이번 조사에서 확인하지 못했다."
+    "summary": "오배자는 탄닌(갈로탄닌) 함량이 높아 항균·항염·혈관 반응 등이 연구되지만, 이번에 확인한 2024~2025년 논문은 모두 세포·동물 실험 수준이다. 사람 대상 임상 근거는 확인하지 못했다."
   },
   "name": "오배자",
   "st": "hanyak",
@@ -166,5 +174,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1794559816788
+  "updatedAt": 1796028545989
 }

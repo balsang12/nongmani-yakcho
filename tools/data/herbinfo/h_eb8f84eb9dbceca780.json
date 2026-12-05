@@ -177,11 +177,19 @@
         "type": "리뷰",
         "url": "https://doi.org/10.1016/j.chmed.2024.01.005",
         "year": "2024"
+      },
+      {
+        "journal": "Frontiers in Pharmacology",
+        "note": "도라지 뿌리 추출물이 들어간 여러 생약 복합 트로키를 만성 인두염 환자에게 15일간 써 본 위약 대조 시험으로, 도라지 단독 효과를 본 연구는 아니다.",
+        "title": "Efficacy of botanical lozenges in the treatment of chronic pharyngitis: a randomized controlled trial",
+        "type": "사람 대상",
+        "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2024.1162883/full",
+        "year": "2024"
       }
     ],
-    "summary": "최근 도라지 연구는 플라티코딘 D 같은 사포닌과 다당류 성분의 항염·항종양 등 작용을 정리한 리뷰가 중심이며, 리뷰들은 근거 대부분이 세포·동물 실험이고 사람 대상 임상시험은 아직 적다고 밝힌다. 사람 대상으로는 유방암 항암치료 중 심장 보호 효과를 보려는 임상시험 계획서가 보고된 정도다."
+    "summary": "최근 도라지 연구는 플라티코딘 D 같은 사포닌과 다당류 성분의 항염·항종양 등 작용을 정리한 리뷰가 중심이며, 리뷰들은 근거 대부분이 세포·동물 실험이고 사람 대상 임상시험은 아직 적다고 밝힌다. 사람 대상으로는 유방암 항암치료 중 심장 보호 효과를 보려는 임상시험 계획서가 보고된 정도다. 2024년에는 도라지 추출물이 든 복합 생약 트로키를 만성 인두염 환자에게 쓴 위약 대조 시험도 나왔지만, 여러 생약을 섞은 제품이라 도라지만의 효과로 볼 수는 없다."
   },
   "name": "도라지",
   "st": "ok",
-  "updatedAt": 1794819153473
+  "updatedAt": 1796288025321
 }

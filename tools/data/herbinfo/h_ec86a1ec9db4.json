@@ -40,7 +40,7 @@
       "q": "송이를 날로 먹어도 되나요?"
     },
     {
-      "a": "아니요, 송이는 살아 있는 소나무 뿌리와 공생해야 자라기 때문에 아직 인공 재배가 되지 않습니다. 시중 송이는 모두 산에서 채취한 것입니다.",
+      "a": "집이나 배지에서는 재배할 수 없습니다. 송이는 살아 있는 소나무 뿌리와 공생해야 자라기 때문입니다. 국립산림과학원은 송이균을 감염시킨 소나무 묘목을 숲에 심는 방식으로 홍천 시험지에서 10년 연속 송이를 수확했다고 2026년 11월 발표했지만, 아직 시험지 단계의 결과입니다.",
       "q": "송이를 집에서 재배할 수 있나요?"
     }
   ],
@@ -90,6 +90,10 @@
       {
         "title": "국내산과 수입산 송이의 다량 및 미량 미네랄 함량 비교 (한국식품위생안전성학회지, 2022)",
         "url": "https://www.koreascience.or.kr/article/JAKO202230649386541.pdf"
+      },
+      {
+        "title": "산림청 보도자료 - 송이 감염묘 기술로 인공 재배 송이 10년 연속 수확(2026.11.18)",
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156789752"
       }
     ],
     "store": "",
@@ -170,6 +174,14 @@
         "year": "2025"
       },
       {
+        "journal": "Bioresource Technology",
+        "note": "송이 자실체 안에 사는 내생 곰팡이를 분리해, 그 추출물의 피부 관련 활성(티로시나제 억제 등)과 세포 독성을 송이 추출물과 실험실에서 비교했다.",
+        "title": "Endophytic fungus Umbelopsis sp. TM01 as high-activity alternative to Tricholoma matsutake",
+        "type": "기타",
+        "url": "https://doi.org/10.1016/j.biortech.2025.132216",
+        "year": "2025"
+      },
+      {
         "journal": "Journal of Fungi",
         "note": "여러 버섯의 유전체를 비교해 송이가 숙주 나무에 기대어 사는 방식과 관련된 유전자 특징을 보고했다.",
         "title": "Comparative Genomics Reveals Species-Specific Genes and Symbiotic Adaptations in Tricholoma matsutake",
@@ -192,14 +204,6 @@
         "type": "리뷰",
         "url": "https://doi.org/10.1080/10408398.2021.2023857",
         "year": "2023"
-      },
-      {
-        "journal": "Mycobiology",
-        "note": "송이 주변 흙에서 분리한 곰팡이의 대사산물이 송이 균사 생장을 촉진하는지 살폈다.",
-        "title": "Promotion of Tricholoma matsutake mycelium growth by Penicillium citreonigrum",
-        "type": "기타",
-        "url": "https://doi.org/10.1080/12298093.2023.2257430",
-        "year": "2023"
       }
     ],
     "summary": "최근 송이 연구는 송이에서 얻은 다당류의 구조와 항산화·면역 관련 활성을 살피는 실험, 송이가 소나무와 공생하는 방식을 밝히는 유전체 연구, 인공 재배가 어려운 송이의 균사 생장을 돕는 미생물 연구 등이 중심이다. 건강 관련 내용은 대부분 시험관(세포) 실험이나 성분 분석 수준이며, 사람을 대상으로 효과를 확인한 연구는 찾지 못했다."
@@ -210,5 +214,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1794819153473
+  "updatedAt": 1796244637622
 }

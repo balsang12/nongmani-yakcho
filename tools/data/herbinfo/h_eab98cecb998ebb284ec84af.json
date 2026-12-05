@@ -93,6 +93,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Journal of Natural Medicines",
+        "note": "까치버섯 자실체 추출물에 빛을 쬐었을 때 생기는 화합물을 분리·확인한 성분 연구다.",
+        "title": "Photoreaction products of extract from the fruiting bodies of Polyozellus multiplex",
+        "type": "기타",
+        "url": "https://link.springer.com/article/10.1007/s11418-024-01790-6",
+        "year": "2024"
+      },
+      {
         "journal": "Journal of Food Measurement and Characterization",
         "note": "물·에탄올 추출물의 항산화력과 미백·주름 관련 효소 저해를 시험관에서 재고, 추출물을 넣은 젤리의 품질과 기호도를 평가했다.",
         "title": "Antioxidant activity and inhibitory effects of whitening and wrinkle-related enzymes of Polyozellus multiplex extracts",
@@ -101,7 +109,7 @@
         "year": "2023"
       }
     ],
-    "summary": "국내 연구는 까치버섯 추출물과 성분 폴리오젤린(polyozellin)의 항산화 작용, 위암 세포 억제, 쥐의 염증 반응 변화 등을 살핀 것으로, 모두 시험관·세포·동물 실험 수준이다. 2023년 국내 연구는 추출물의 항산화력과 피부 관련 효소 저해를 시험관에서 확인하고 젤리로 만들어 관능 평가를 했다. 사람 대상 연구는 찾지 못했다."
+    "summary": "국내 연구는 까치버섯 추출물과 성분 폴리오젤린(polyozellin)의 항산화 작용, 위암 세포 억제, 쥐의 염증 반응 변화 등을 살핀 것으로, 모두 시험관·세포·동물 실험 수준이다. 2023년 국내 연구는 추출물의 항산화력과 피부 관련 효소 저해를 시험관에서 확인하고 젤리로 만들어 관능 평가를 했다. 사람 대상 연구는 찾지 못했다. 2024년에는 추출물에 빛을 쬘 때 생기는 화합물을 확인한 성분 연구도 나왔다."
   },
   "name": "까치버섯",
   "st": "ok",
@@ -119,5 +127,5 @@
     ],
     "text": "까치버섯은 한국·일본·중국에서 산에서 채취해 먹거나 팔아 온 야생 식용버섯이다. 국내 연구들도 이를 '야생 식용버섯'으로 소개한다. 고서의 약재 항목이나 전통 약용 기록은 이번 조사에서 확인하지 못했다."
   },
-  "updatedAt": 1794559849990
+  "updatedAt": 1796028545989
 }

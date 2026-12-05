@@ -158,6 +158,14 @@
         "year": "2026"
       },
       {
+        "journal": "Plants",
+        "note": "약재로 쓰는 줄기가 아닌 으름덩굴 씨앗의 성분을 기기로 함께 분석해 품질 평가 방법을 제시한 연구다.",
+        "title": "Simultaneous Component Analysis of Akebia quinata Seeds (Lardizabalaceae) by Ultra-Performance Liquid Chromatography–Tandem Mass Spectrometry for Quality and Cytotoxicity Assessment",
+        "type": "기타",
+        "url": "https://doi.org/10.3390/plants14050669",
+        "year": "2025"
+      },
+      {
         "journal": "Molecular & Cellular Toxicology",
         "note": "말린 으름덩굴 줄기 추출물이 대식세포의 염증 물질 생성을 줄이는지 추출 용매별로 비교했다.",
         "title": "Anti-inflammatory activity of Akebia quinata D. extracts by inhibiting MAPK and NF-κB signaling pathways in LPS-induced RAW 264.7 cells according to extraction solvents",
@@ -166,7 +174,7 @@
         "year": "2024"
       }
     ],
-    "summary": "으름덩굴 줄기 추출물의 항염 작용이 세포 실험에서, 같은 식물의 열매 추출물이 동물 실험에서 연구되고 있으나 사람 대상 근거는 확인하지 못했다. 안전성 면에서는 등칡(관목통)으로 바뀐 '목통' 처방이 아리스톨로크산 신장병을 일으킨 사례가 유럽의약품청 등에 정리되어 있다."
+    "summary": "으름덩굴 줄기 추출물의 항염 작용이 세포 실험에서, 같은 식물의 열매 추출물이 동물 실험에서 연구되고 있으나 사람 대상 근거는 확인하지 못했다. 안전성 면에서는 등칡(관목통)으로 바뀐 '목통' 처방이 아리스톨로크산 신장병을 일으킨 사례가 유럽의약품청 등에 정리되어 있다. 2025년에는 씨앗 성분을 한꺼번에 분석해 품질을 평가하는 방법도 보고됐다."
   },
   "name": "목통",
   "st": "hanyak",
@@ -175,5 +183,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1794603087921
+  "updatedAt": 1796028545989
 }
