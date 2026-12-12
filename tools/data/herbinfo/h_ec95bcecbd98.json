@@ -106,6 +106,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Frontiers in Nutrition 12",
+        "note": "야콘 뿌리 임상 12건을 묶어 분석했으며, 체질량지수·배변 지표 변화를 보고했으나 연구 질이 제한적이라고 밝혔다.",
+        "title": "Yacon root is a functional food beneficial for human health: a meta-analysis of clinical trials",
+        "type": "리뷰",
+        "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2025.1739768/full",
+        "year": "2025"
+      },
+      {
         "journal": "Endocrinology, Diabetes & Metabolism 8(6)",
         "note": "무작위 시험 7건(239명)에서 혈당·지질 지표에 전반적으로 유의한 개선이 없었고, 시험의 편향 위험이 높았다.",
         "title": "The Effect of Yacon Consumption on Glycemic Control and Lipid Profiles: A Systematic Review and Meta-Analysis of Randomised Controlled Trials",
@@ -138,7 +146,7 @@
         "year": "2009"
       }
     ],
-    "summary": "야콘 덩이뿌리에는 프락토올리고당이 마른 무게의 40~70% 들어 있다. 2025년 메타분석(무작위 시험 7건·239명)은 혈당·지질 지표에 전반적으로 유의한 개선이 없었다고 했고, 8주 이상 하위 분석 결과는 있으나 시험 간 차이와 편향 위험이 커서 확정적이지 않다. 2025년 시럽 연구 정리에서는 가스·복부팽만이 흔했고 많이 먹으면 설사도 보고됐다. 식약처가 인정한 건강기능식품 원료가 아니다."
+    "summary": "야콘 덩이뿌리에는 프락토올리고당이 마른 무게의 40~70% 들어 있다. 2025년 말 나온 메타분석(임상 12건, 그중 위약 대조 8건)은 체질량지수와 배변 관련 지표에 변화가 있었다고 했지만 포함된 연구의 질이 낮아 더 큰 시험이 필요하다고 밝혔고, 같은 해 다른 메타분석(무작위 시험 7건·239명)은 혈당·지질 지표에 전반적으로 유의한 개선이 없었다고 했다. 시럽 연구 정리에서는 가스·복부팽만이 흔했고, 식약처가 인정한 건강기능식품 원료는 아니다."
   },
   "name": "야콘",
   "st": "ok",
@@ -151,5 +159,5 @@
     ],
     "text": "원산지 안데스에서는 뿌리를 갈아 천으로 짜낸 달고 시원한 음료를 마셨고, 스페인 식민지 시기에는 뱃사람의 식량으로도 썼다고 전한다."
   },
-  "updatedAt": 1795250993983
+  "updatedAt": 1796720063671
 }

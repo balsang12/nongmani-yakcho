@@ -33,22 +33,26 @@
       "q": "벌개미취와 어떻게 구별하나요?"
     },
     {
-      "a": "한꺼번에 많이 먹거나 오래 계속 먹는 것은 피하는 것이 좋다. 개미취에 간 독성이 있을 수 있다고 지적한 연구가 있다.",
-      "q": "많이 먹어도 되나요?"
+      "a": "데친 뒤 물에 하룻밤쯤 담가 우려내면 쓴맛이 줄어든다. 그다음 무치거나 국에 넣고, 남는 것은 말려 묵나물로 둔다.",
+      "q": "쓴맛은 어떻게 빼나요?"
     },
     {
-      "a": "뿌리와 땅속줄기는 주로 한약재(자완)로 쓰인다. 나물로는 어린 싹과 잎을 쓴다.",
-      "q": "뿌리도 먹나요?"
+      "a": "기원 식물(Aster tataricus)과 원산지 표시를 확인한다. 중국에서는 곰취속 식물 뿌리가 '산자완'으로 대신 쓰인 사례가 있고, 그중 일부는 간을 해칠 수 있는 성분이 확인되었다.",
+      "q": "약재 자완을 살 때 무엇을 확인하나요?"
+    },
+    {
+      "a": "한꺼번에 많이 먹거나 오래 계속 먹는 것은 피하는 것이 좋다. 개미취에 간 독성이 있을 수 있다고 지적한 연구가 있다.",
+      "q": "많이 먹어도 되나요?"
     }
   ],
   "id": {
     "eat": "5~6월에 거둔 어린 순(어린 싹·연한 줄기·잎)을 채소처럼 먹는다.",
     "eng": "Tatarian aster",
     "family": "국화과",
-    "grade": "",
+    "grade": "나물은 꽃대가 서기 전의 어린 싹과 연한 잎이 좋고, 시기가 지나면 잎이 억세진다. 약재 자완은 홍콩 중약재 표준 기준으로 자줏빛 붉은색~잿빛 붉은색의 가는 뿌리(길이 3~15cm, 굵기 1~3mm)가 다발로 엮여 있고 잘 휘며, 약한 향과 함께 달고 약간 쓴맛이 난다.",
     "habitat": "산지의 그늘지고 축축한 비탈, 습지, 풀밭 등에서 자란다. 한국·중국·일본과 시베리아 동부에 분포한다.",
     "look": {
-      "flower": "가장자리 꽃잎(혀꽃)은 푸른 보라색이고, 한 꽃차례에 여러 송이가 모여 달린다.",
+      "flower": "가장자리 꽃잎(혀꽃)은 푸른 보라색~연한 자주색이고 가운데 꽃은 노란색이며, 한 꽃차례에 여러 송이가 모여 달린다. 늦여름부터 가을까지 핀다.",
       "fruit": "열매(수과)는 자줏빛 도는 갈색이다.",
       "leaf": "뿌리에서 나는 잎은 길쭉한 주걱 모양으로 크게 자라며 꽃이 필 무렵에는 시든다. 줄기잎은 위로 갈수록 작고 좁아지며 잎자루가 없다.",
       "root": "땅속줄기가 비스듬히 뻗고, 거기서 가늘고 부드러운 자줏빛 뿌리가 다발로 난다.",
@@ -56,14 +60,19 @@
       "stem": "줄기는 곧게 서고 단단하며, 세로 골이 지고 거친 털이 드문드문 있다."
     },
     "parts": "어린 싹, 연한 줄기와 잎",
-    "prep": "어린 싹과 연한 잎을 나물로 쓴다. 개미취에 간 독성이 있을 수 있다고 지적한 연구가 있으므로 한꺼번에 많이 먹거나 오래 계속 먹는 것은 피하는 것이 좋다.",
-    "sci": "Aster tataricus",
+    "prep": "어린 싹과 연한 잎을 나물로 쓴다. 쓴맛이 있어 씻은 뒤 데치고 물에 하룻밤쯤 담가 우려낸 다음 무치거나 국에 넣는다. 개미취에 간 독성이 있을 수 있다고 지적한 연구가 있으므로 한꺼번에 많이 먹거나 오래 계속 먹는 것은 피하는 것이 좋다.",
+    "sci": "Aster tataricus L.f.",
     "season": {
       "collect": [
         5,
         6
       ],
-      "flower": []
+      "flower": [
+        7,
+        8,
+        9,
+        10
+      ]
     },
     "sources": [
       {
@@ -75,11 +84,23 @@
         "url": "https://www.cmro.gov.hk/hkcmms/vol5/pdf_e/Asteris_Radix_et_Rhizoma_v5_e.pdf"
       },
       {
+        "title": "An updated and comprehensive review of the morphology, ethnomedicinal uses, phytochemistry, and pharmacological activity of Aster tataricus L. f (Heliyon, 2024)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11334675"
+      },
+      {
+        "title": "Aster tataricus L.f. 형태 기재(Flora of China 기재문, 꽃 7~9월)",
+        "url": "https://worldfloradb.net/plants/aster-tataricus-l-f"
+      },
+      {
+        "title": "국립백두대간수목원 자생식물 특별전시 '야생화 취향'(개미취 9~10월 개화) - 경북매일",
+        "url": "https://www.kbmaeil.com/article/20260920500041"
+      },
+      {
         "title": "Aster tataricus - Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Aster_tataricus"
       }
     ],
-    "store": "",
+    "store": "데쳐 우린 잎을 말려 두었다가 묵나물로 쓴다. 약재(자완)로 산 말린 뿌리는 습기를 피해 보관한다.",
     "taste": "약재로 쓰는 말린 뿌리는 단맛에 약간 쓴맛이 돌고 은은한 향이 있다."
   },
   "lookSources": [
@@ -98,6 +119,14 @@
     {
       "title": "Hong Kong Chinese Materia Medica Standards Vol.5 - Asteris Radix et Rhizoma",
       "url": "https://www.cmro.gov.hk/hkcmms/vol5/pdf_e/Asteris_Radix_et_Rhizoma_v5_e.pdf"
+    },
+    {
+      "title": "Identification of Ligularia Herbs Using the Complete Chloroplast Genome as a Super-Barcode (Frontiers in Pharmacology, 2018)",
+      "url": "https://doi.org/10.3389/fphar.2018.00695"
+    },
+    {
+      "title": "PA 생성 약초가 비PA 약초 대용으로 쓰이는 사례 표(紫菀 → 山紫菀, Ligularia) - PMC8285480 Table 5",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8285480/table/Tab5"
     }
   ],
   "lookalikes": [
@@ -110,16 +139,27 @@
         "벌개미취는 줄기·가지 끝에 꽃이 한 송이씩 달리고, 개미취는 한 꽃차례에 여러 송이가 모여 달린다.",
         "개미취 뿌리는 가늘고 자줏빛이 도는 뿌리가 다발로 난다."
       ]
+    },
+    {
+      "danger": "주의",
+      "how": "중국에서는 곰취속(Ligularia) 여러 종의 뿌리를 '산자완(山紫菀)' 등의 이름으로 자완(개미취 뿌리) 대신 쓰는 일이 있다. 곰취속 여러 종에서 간을 해칠 수 있는 피롤리지딘 알칼로이드가 확인되었고, 곰취속 식물은 생김새만으로 종을 가리기 어렵다고 보고되었다. 수입 약재 자완을 살 때 특히 주의한다.",
+      "name": "곰취속 식물",
+      "points": [
+        "진짜 자완은 자줏빛 붉은색~잿빛 붉은색의 가늘고 부드러운 뿌리가 다발로 엮여 있다.",
+        "곰취속 식물은 꽃이 노란색이고 잎이 넓은 심장 모양이라, 보라색 꽃에 주걱 모양 뿌리잎을 가진 개미취와 생김새가 다르다.",
+        "말린 뿌리만으로는 구별이 어려우므로 기원 식물(Aster tataricus)과 원산지가 표시된 제품을 산다.",
+        "곰취 잎 나물 자체를 말하는 것이 아니라, 약재용 뿌리가 바뀌어 쓰이는 경우를 조심하라는 뜻이다."
+      ]
     }
   ],
   "modern": {
     "papers": [
       {
-        "journal": "Frontiers in Pharmacology",
-        "note": "식물 특징, 성분, 전통적 쓰임, 약리, 독성을 정리한 리뷰로, 간 독성 가능성과 독성 연구 부족을 지적한다.",
-        "title": "Aster tataricus L. f.: a review on the botany, phytochemistry, ethnopharmacology, pharmacology, toxicology and comprehensive utilization",
-        "type": "리뷰",
-        "url": "https://doi.org/10.3389/fphar.2025.1581505",
+        "journal": "Planta Medica",
+        "note": "개미취 잎 추출물의 카페오일퀸산 성분을 효소 실험과 고혈당 제브라피시 모델에서 살펴본 연구로, 사람에게 같은 결과가 나오는지는 알 수 없다.",
+        "title": "Caffeoylquinic Acids from Aster tataricus Leaves Inhibit Aldose Reductase and Attenuate Hyaloid-Retinal Vasodilation in a Zebrafish Model of Hyperglycemia",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.1055/a-2744-6263",
         "year": "2025"
       },
       {
@@ -131,15 +171,23 @@
         "year": "2025"
       },
       {
-        "journal": "Chemistry of Natural Compounds",
-        "note": "개미취에서 페닐프로파노이드 16종을 분리해 구조를 밝힌 성분 연구다.",
-        "title": "The Phenylpropanoids from Aster tataricus",
-        "type": "기타",
-        "url": "https://doi.org/10.1007/s10600-023-04201-6",
-        "year": "2023"
+        "journal": "Frontiers in Pharmacology",
+        "note": "식물 특징, 성분, 전통적 쓰임, 약리, 독성을 정리한 리뷰로, 간 독성 가능성과 독성 연구 부족을 지적한다.",
+        "title": "Aster tataricus L. f.: a review on the botany, phytochemistry, ethnopharmacology, pharmacology, toxicology and comprehensive utilization",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3389/fphar.2025.1581505",
+        "year": "2025"
+      },
+      {
+        "journal": "Heliyon",
+        "note": "개미취의 생김새, 전통적 쓰임, 성분, 약리 연구를 모은 리뷰로, 대부분 실험실 연구를 바탕으로 한다.",
+        "title": "An updated and comprehensive review of the morphology, ethnomedicinal uses, phytochemistry, and pharmacological activity of Aster tataricus L. f",
+        "type": "리뷰",
+        "url": "https://doi.org/10.1016/j.heliyon.2024.e35267",
+        "year": "2024"
       }
     ],
-    "summary": "최근 연구는 성분 분리, 세포 실험, 동물 실험이 대부분이며 사람을 대상으로 한 임상 근거는 확인되지 않았다. 2025년 종합 리뷰는 개미취에 일부 간 독성과 사포닌의 용혈 작용이 있을 수 있다고 지적하면서 독성 연구가 부족하다고 밝혔다."
+    "summary": "최근 연구는 성분 분석, 세포·효소 실험, 동물 실험과 이를 모은 리뷰가 대부분이며 사람을 대상으로 한 임상 근거는 확인되지 않았다. 2024·2025년 리뷰들은 기침·가래와 관련된 실험 결과를 정리하는 한편, 일부 간 독성과 사포닌의 용혈 작용 가능성, 독성 연구 부족을 함께 지적했다."
   },
   "name": "개미취",
   "st": "ok",
@@ -156,5 +204,5 @@
     ],
     "text": "개미취의 말린 뿌리와 땅속줄기는 '자완(紫菀)'이라는 이름의 한약재로 쓰인다. 한국 전통 의학에서는 기침·천식에 써 왔고 꽃도 약으로 썼다고 정리되어 있다. 이는 한약재로서의 쓰임이며 식품으로 효능을 기대하는 근거는 아니다."
   },
-  "updatedAt": 1795553801241
+  "updatedAt": 1796979601412
 }

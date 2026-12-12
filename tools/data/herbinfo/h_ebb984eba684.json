@@ -43,6 +43,10 @@
     {
       "a": "지역에서는 비름을 참비름이라고도 부르지만, 연구에 따라 개비름(Amaranthus lividus)을 참비름이라 부른 예도 있어 이름만으로는 단정하기 어렵습니다.",
       "q": "참비름과 비름은 같은 건가요?"
+    },
+    {
+      "a": "확실히 알아볼 수 있을 때만 뜯으세요. 식약처는 산나물과 독초를 구별하기 어려우면 채취하지 않는 것이 가장 안전하다고 안내하며, 빈터에 흔한 독초 미국자리공은 자줏빛 줄기와 검붉은 포도송이 같은 열매로 구별합니다.",
+      "q": "들에서 비름을 직접 뜯어도 되나요?"
     }
   ],
   "id": {
@@ -55,6 +59,8 @@
       "flower": "7월 무렵부터 잎겨드랑이에 작은 꽃이 동그랗게 뭉쳐 피고, 가지 끝에서는 이삭처럼 길게 이어진다. 꽃잎은 없고 꽃받침만 있다.",
       "fruit": "열매는 타원형으로 꽃받침보다 짧고, 가운데가 옆으로 갈라져 뚜껑처럼 열린다.",
       "leaf": "잎은 어긋나게 달리며 넓은 달걀꼴로 길이 4~12cm 정도이고, 끝이 둔하거나 살짝 오목하며 가장자리는 밋밋하다.",
+      "root": "",
+      "smell": "",
       "stem": "키는 1m 안팎까지 자라고 굵은 가지가 여럿 갈라진다."
     },
     "parts": "어린순과 잎",
@@ -97,6 +103,18 @@
   },
   "lookSources": [
     {
+      "title": "식품의약품안전처 웹진 - 다른 부분 찾기! 산나물 vs 독초 (2025)",
+      "url": "https://mfds.go.kr/webzine/202504/sub02.html"
+    },
+    {
+      "title": "식품의약품안전처 - 산나물과 독초, 구분하는 방법은?",
+      "url": "https://www.mfds.go.kr/brd/m_61/view.do?seq=54315"
+    },
+    {
+      "title": "SEINet - Phytolacca americana (Flora of North America 기재문)",
+      "url": "https://biokic3.rc.asu.edu/seinet/ecoflora/portal/taxa/index.php?taxon=3286"
+    },
+    {
       "title": "한국민족문화대백과사전 - 비름",
       "url": "https://encykorea.aks.ac.kr/Article/E0025132"
     },
@@ -118,6 +136,16 @@
     }
   ],
   "lookalikes": [
+    {
+      "danger": "독초",
+      "how": "자리공과의 독초(Phytolacca americana)로, 식품의약품안전처가 산나물로 잘못 알기 쉬운 독초로 꼽는다. 비름과 직접 헷갈린 사례는 찾지 못했지만, 빈터·길가에 흔한 큰 풀이고 자리공 잎을 나물로 잘못 먹은 사고가 보고된 적이 있어 들에서 직접 뜯을 때는 꼭 구별한다.",
+      "name": "미국자리공",
+      "points": [
+        "미국자리공은 줄기가 자줏빛을 띠고 굵은 뿌리에서 올라오며, 비벼도 향이 거의 없다.",
+        "미국자리공은 흰빛~연녹색 꽃이 긴 송이로 달린 뒤 검붉은 자줏빛의 물렁한 열매가 포도송이처럼 맺히고, 비름은 꽃잎 없는 작은 녹색 꽃이 잎겨드랑이와 가지 끝에 뭉쳐 피고 열매도 작고 마른 형태다.",
+        "확실히 알아보지 못한 풀은 뜯어 먹지 않는 것이 가장 안전하다."
+      ]
+    },
     {
       "danger": "무해",
       "how": "이름만 비슷할 뿐 쇠비름과(Portulaca oleracea)에 속하는 전혀 다른 풀이다. 옛 문헌의 '비름' 기록 가운데 상당수가 실제로는 쇠비름 이야기여서 더 헷갈린다.",
@@ -150,6 +178,22 @@
   "modern": {
     "papers": [
       {
+        "journal": "Foods",
+        "note": "먹는 비름속 식물의 영양 성분과 옥살산 같은 항영양인자, 식품으로서의 쓰임을 지난 25년 문헌으로 정리한 리뷰다.",
+        "title": "Multifunctional Edible Amaranths: A Review of Nutritional Benefits, Anti-Nutritional Factors, and Potential in Sustainable Food Systems",
+        "type": "리뷰",
+        "url": "https://www.mdpi.com/2304-8158/15/1/130",
+        "year": "2026"
+      },
+      {
+        "journal": "Public Health Reviews",
+        "note": "비름속 식품을 먹인 사람 대상 시험들을 모아 혈색소 수치 변화를 분석했으며, 대부분 곡물 아마란스를 쓴 연구라 비름나물에 그대로 옮겨 적용하기는 어렵다.",
+        "title": "Effect of Amaranth-Containing Dietary Intervention in Improving Hemoglobin Concentration: A Systematic Review and Meta-Analysis",
+        "type": "리뷰",
+        "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11738614/",
+        "year": "2025"
+      },
+      {
         "journal": "International Journal of Pharmaceutical Sciences and Drug Research",
         "note": "잎채소로서 비타민·카로티노이드·칼슘·철 같은 영양 성분과 여러 약리 활성 보고를 모은 문헌 정리로, 어떤 성분이 작용하는지는 아직 덜 밝혀졌다고 보았다.",
         "title": "Amaranthus tricolor: A Nutrient-Dense Functional Food with Promising Therapeutic Potential",
@@ -166,7 +210,7 @@
         "year": "2024"
       }
     ],
-    "summary": "비름의 국가표준식물목록 학명 Amaranthus mangostanus는 국제 목록(POWO)에서 Amaranthus tricolor의 이명으로 처리되어, 최근 연구는 주로 A. tricolor 이름으로 나온다. 2023~2026년 자료로는 영양 성분과 항산화 성분을 정리한 리뷰가 중심이며, 약리 작용은 대부분 세포·동물 실험 수준이고 사람 대상 연구로 확인된 효과는 찾지 못했다."
+    "summary": "비름의 국가표준식물목록 학명 Amaranthus mangostanus는 국제 목록(POWO)에서 Amaranthus tricolor의 이명으로 처리되어, 최근 연구는 주로 A. tricolor나 비름속 전체를 다룬다. 2024~2026년 자료는 영양 성분·항영양인자를 정리한 리뷰가 중심이고, 약리 작용은 대부분 세포·동물 실험 수준이다. 사람 대상으로는 비름속 식품(주로 곡물 아마란스)을 먹인 시험들을 묶은 2025년 메타분석이 있으나, 잎채소인 비름나물 자체의 효과를 사람에게서 확인한 연구는 찾지 못했다."
   },
   "name": "비름",
   "st": "ok",
@@ -183,5 +227,5 @@
     ],
     "text": "농촌에서는 비름 어린순을 나물로 먹어 왔고, 이질에 쓰기도 했다고 전한다. 충남 내륙의 민속식물 조사에서도 비름은 먹는 풀이자 약으로 쓰는 풀로 기록되었고, 지역에서 '참비름' 같은 이름으로 불렸다."
   },
-  "updatedAt": 1795510263744
+  "updatedAt": 1796979601412
 }

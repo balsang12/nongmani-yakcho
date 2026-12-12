@@ -12,7 +12,7 @@
     "orig": "",
     "sources": [],
     "verified": false,
-    "warn": "동의보감 탕액편의 覆盆子(복분자) 항목은 한약재 복분자(복분자딸기의 덜 익은 열매)와 연결되는 항목이라 산딸기 자체의 항목으로 보기 어렵다. 동의보감 원문(mediclassics.kr 등)에도 접속하지 못해 대조하지 못했다."
+    "warn": "동의보감 탕액편 果部의 覆盆子(복분자) 항목은 한약재 복분자(복분자딸기의 덜 익은 열매)와 연결되는 항목이라 산딸기(Rubus crataegifolius) 자체의 항목으로 보기 어렵고, 옛 책의 覆盆子·蓬蘽가 정확히 어느 종을 가리키는지도 분명하지 않다. 원문 사이트(mediclassics.kr, 위키문헌)에 접속하지 못해 원문과 대조하지 못했다."
   },
   "faq": [
     {
@@ -28,15 +28,19 @@
       "q": "산딸기와 산딸나무 열매는 같은 건가요?"
     },
     {
-      "a": "네, 냉동 산딸기나 와인·식초 같은 가공품으로 살 수 있습니다. 생과는 하우스 재배품이 봄에 먼저 나오고 노지 것은 초여름에 나옵니다.",
-      "q": "제철이 아닐 때도 산딸기를 살 수 있나요?"
+      "a": "냉장해도 며칠밖에 가지 않습니다. 산딸기류는 0℃ 가까이 두어도 2~5일 정도가 한계이므로, 상한 알을 골라내고 씻지 않은 채 냉장했다가 먹기 직전에 헹구고, 오래 둘 것은 냉동하세요.",
+      "q": "생 산딸기는 얼마나 보관할 수 있나요?"
+    },
+    {
+      "a": "냉동 열매만 보고는 구별이 어려우니 포장의 원산지 표시를 확인하세요. 나무로 보면 산딸기 잎은 손바닥처럼 갈라진 홑잎이고, 라즈베리 잎은 작은잎 여러 장으로 된 겹잎에 뒷면이 희끗합니다.",
+      "q": "수입 냉동 라즈베리와 국산 산딸기는 어떻게 구별하나요?"
     }
   ],
   "id": {
     "eat": "생과로 먹는 것이 가장 흔하고, 산지에서는 와인·식초 같은 가공품으로도 만든다.",
     "eng": "Korean raspberry",
     "family": "장미과(Rosaceae)",
-    "grade": "",
+    "grade": "산딸기류 열매는 딴 뒤에 맛이 더 좋아지지 않으므로, 껍질 색이 고르게 다 익은 것을 고른다. 알이 단단하고 모양이 온전하며, 눌리거나 즙이 새거나 곰팡이(잿빛곰팡이 등)가 핀 알이 섞이지 않은 것이 좋다.",
     "habitat": "전국 산지에 자라며 중국 북부·동북부, 러시아 극동, 일본에도 분포한다. 뿌리에서 새순이 올라와 무리 지어 자라는 키 2m 안팎의 갈잎떨기나무다. 경남 김해 상동·대동면 등에서는 소득 작물로 재배도 한다.",
     "look": {
       "flower": "지름 2cm 안팎의 흰 꽃이 가지 끝에 몇 송이씩 모여 달린다.",
@@ -45,7 +49,7 @@
       "stem": "줄기는 곧게 서고 붉은 갈색이며, 줄기와 잎자루에 갈고리 같은 가시가 있다."
     },
     "parts": "잘 익은 열매",
-    "prep": "익은 열매를 날로 먹을 수 있다.",
+    "prep": "익은 열매를 날로 먹을 수 있다. 무르기 쉬우므로 먹기 직전에 흐르는 물에 살짝 헹구고, 짓무르거나 곰팡이 핀 알은 골라 버린다.",
     "sci": "Rubus crataegifolius Bunge",
     "season": {
       "collect": [
@@ -72,11 +76,15 @@
         "url": "https://www.gimhae.go.kr/00510/00513/03751.web"
       },
       {
+        "title": "UC Davis Postharvest Center – Bushberries (Blackberry, Blueberry, Cranberry, Raspberry) Produce Facts",
+        "url": "https://postharvest.ucdavis.edu/node/5211"
+      },
+      {
         "title": "Quantification of Antidepressant Miquelianin in Mature and Immature Fruits of Korean Rubus Species (Natural Product Sciences, 2014)",
         "url": "https://koreascience.kr/article/JAKO201402852974818.do"
       }
     ],
-    "store": "생과 외에 냉동 산딸기로도 유통된다.",
+    "store": "산딸기류 열매는 저장성이 매우 짧아, 0℃ 가까운 냉장·높은 습도에서도 며칠(2~5일)밖에 가지 않는다. 상한 알이 섞이면 곰팡이가 옆 알로 번지므로 골라내고 씻지 않은 채 냉장하며, 오래 둘 것은 냉동한다.",
     "taste": "단맛이 나는 산과일로, 날로 먹는다."
   },
   "lookSources": [
@@ -87,6 +95,10 @@
     {
       "title": "산림청 임산물 재배 자료 – 복분자딸기",
       "url": "https://www.forest.go.kr/kfs/images/data/down/imsan/imsan_01_07.pdf"
+    },
+    {
+      "title": "Virginia Tech Dendrology – raspberry (Rubus idaeus) fact sheet",
+      "url": "https://dendro.cnre.vt.edu/DENDROLOGY/syllabus/factsheet.cfm?ID=424"
     },
     {
       "title": "김해시 – 산과 어우러진 산딸기 재배",
@@ -110,22 +122,22 @@
       ]
     },
     {
+      "danger": "주의",
+      "how": "유럽·북미의 라즈베리(Rubus idaeus 등)는 같은 산딸기속의 붉은 열매로, 수입 냉동품이 많아 국산 산딸기와 섞이거나 바뀌어 팔릴 수 있다. 독은 없지만 값과 원산지가 다르므로 확인이 필요하다.",
+      "name": "라즈베리",
+      "points": [
+        "라즈베리 잎은 작은잎 3~7장으로 된 겹잎이고 뒷면이 거의 흰색이지만, 산딸기 잎은 손바닥처럼 갈라진 홑잎이다.",
+        "두 열매 모두 딸 때 속심에서 빠져 속이 빈 골무 모양이 되므로, 열매만으로는 구별이 어렵다.",
+        "냉동·가공품은 포장의 원산지 표시와 품목명을 반드시 확인한다."
+      ]
+    },
+    {
       "danger": "무해",
       "how": "멍석딸기(Rubus parvifolius)는 줄기가 땅 위로 기며 퍼지는 산딸기속 식물로, 잎이 작은잎 3~5장의 겹잎이다.",
       "name": "멍석딸기",
       "points": [
         "멍석딸기는 가지가 옆으로 기어가며 줄기 끝에서 뿌리를 내리고, 산딸기는 줄기가 곧게 선다.",
         "멍석딸기 잎은 둥근 작은잎 3~5장으로 된 겹잎이고, 산딸기 잎은 갈라진 홑잎이다."
-      ]
-    },
-    {
-      "danger": "무해",
-      "how": "줄딸기(Rubus pungens var. oldhamii)는 전국에 자라는 덩굴성 산딸기속 식물로, 작은잎 7장 안팎의 겹잎을 가진다.",
-      "name": "줄딸기",
-      "points": [
-        "줄딸기는 줄기가 옆으로 길게 뻗고, 산딸기는 곧게 선다.",
-        "줄딸기 잎은 달걀형 작은잎 7장 안팎의 겹잎이고, 산딸기 잎은 갈라진 홑잎이다.",
-        "줄딸기는 전년도 가지에서 꽃이 핀다."
       ]
     },
     {
@@ -143,10 +155,10 @@
     "papers": [
       {
         "journal": "Pharmaceuticals",
-        "note": "피부세포 실험과 함께 여성 12명에게 추출물을 발라 피부 수분 변화를 살폈으며, 대조군 없이 짧게 진행된 소규모 시험이다.",
+        "note": "피부세포 실험과 함께 여성 12명의 팔에 추출물을 발라 피부 수분 변화를 살폈으며, 대조 부위·무작위 배정 없이 24시간만 본 소규모 시험이다.",
         "title": "In Vitro and Clinical Dermatological Effects of Rubus crataegifolius Fruit Extracts on Human Fibroblasts and Keratinocytes",
         "type": "사람 대상",
-        "url": "https://www.mdpi.com/1424-8247/19/9/1451",
+        "url": "https://doi.org/10.3390/ph19091451",
         "year": "2026"
       },
       {
@@ -154,7 +166,7 @@
         "note": "산딸기 10개 계통의 잎 모양을 수치로 분석해 품종을 구별하는 방법을 시험한 연구로, 새로 난 가지의 잎이 품종 구별에 더 쓸모 있었다.",
         "title": "Application of geometric morphometrics for variety identification in Rubus crataegifolius: a comparison of primocane and floricane leaf morphology",
         "type": "기타",
-        "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1799767/full",
+        "url": "https://doi.org/10.3389/fpls.2026.1799767",
         "year": "2026"
       },
       {
@@ -174,7 +186,7 @@
         "year": "2025"
       }
     ],
-    "summary": "최근 연구는 산딸기 열매 추출물의 성분과 항산화 활성 분석, 피부세포 실험이 중심이다. 사람 대상 연구는 건강한 여성 12명의 피부에 추출물을 24시간 발라 본 소규모 시험 하나뿐이고, 먹었을 때의 효과를 본 임상 연구는 확인되지 않았다."
+    "summary": "최근 연구는 산딸기 열매 추출물의 성분·항산화 활성 분석, 피부세포 실험, 품종 구별 같은 기초 연구가 중심이다. 사람 대상 연구는 건강한 여성 12명의 팔에 추출물을 24시간 발라 본 대조군 없는 소규모 시험 하나뿐이고, 먹었을 때의 효과를 본 임상 연구는 확인되지 않았다."
   },
   "name": "산딸기",
   "st": "ok",
@@ -191,5 +203,5 @@
     ],
     "text": "산딸기 열매는 예부터 단맛 나는 산과일로 날로 먹어 왔고, 국내 학술 논문에서는 한국에서 민간 약용식물로도 써 왔다고 소개한다. 다만 한약재 '복분자(覆盆子, Rubi Fructus)'는 산딸기가 아니라 복분자딸기(Rubus coreanus)의 덜 익은 열매를 가리킨다."
   },
-  "updatedAt": 1795380561324
+  "updatedAt": 1796849962246
 }

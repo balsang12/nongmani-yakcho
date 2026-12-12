@@ -117,6 +117,10 @@
       {
         "title": "공문희 외, 연잎의 처리방법에 따른 약주의 품질특성, 동아시아식생활학회지 21(6) (2011)",
         "url": "https://koreascience.kr/article/JAKO201111436235975.pdf"
+      },
+      {
+        "title": "농촌진흥청 웹진 - 색다르게 차린 정월대보름 밥상(연잎오곡밥, 2020)",
+        "url": "https://www.rda.go.kr/webzine/2020/02/sub4-3.html"
       }
     ],
     "store": "저장 실험에서 외관이 좋게 유지된 기간은 전처리 방식과 관계없이 실온(25℃) 5일, 냉장(4℃) 30일, 냉동(영하 10℃) 90일이었다. 바로 쓰지 않으면 지퍼백에 담아 얼려 둔다.",
@@ -196,20 +200,28 @@
         "year": "2026"
       },
       {
-        "journal": "Frontiers in Nutrition",
-        "note": "연잎 성분 누시페린을 방광암 세포 이식 생쥐에게 주고 종양 크기 변화를 살폈으며, 저자들은 작용 경로 설명이 예비 단계라고 밝혔다.",
-        "title": "Anti-bladder cancer effects of nuciferine, a bioactive compound extracted from Nelumbo nucifera leaves",
-        "type": "동물 실험",
-        "url": "https://doi.org/10.3389/fnut.2026.1881388",
+        "journal": "Vietnam Journal of Community Medicine",
+        "note": "연잎 추출물과 누시페린·플라보노이드가 혈중 지질과 지방간 지표에 미치는 영향을 모은 리뷰로, 사람 대상 근거는 아직 부족하다고 정리했다.",
+        "title": "Lotus Leaf (Nelumbo nucifera) Extract and Its Effects on Dyslipidemia: A Narrative Review",
+        "type": "리뷰",
+        "url": "https://tapchiyhcd.vn/index.php/yhcd/en/article/view/4757",
         "year": "2026"
       },
       {
-        "journal": "Acta Cirúrgica Brasileira",
-        "note": "고지방 먹이로 지방간을 유도한 쥐에서 연잎 추출물이 간 손상 지표와 관련 신호 경로에 미치는 영향을 살폈다.",
-        "title": "Hepatoprotective effect of lotus leaf against non-alcoholic fatty liver disease in rats via alteration of AMPK/SIRT1 and Nrf2/HO-1 signaling pathway",
+        "journal": "Molecular Medicine Reports",
+        "note": "연잎에서 얻는 알칼로이드 누시페린의 실험 연구 결과와 체내 흡수 문제를 정리한 리뷰다.",
+        "title": "Insights into nuciferine: A natural multifunctional bioactive alkaloid (Review)",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3892/mmr.2026.13885",
+        "year": "2026"
+      },
+      {
+        "journal": "Frontiers in Pharmacology",
+        "note": "고지방 먹이로 살찌운 생쥐에게 12주간 연잎 추출물을 주고 체중, 갈색지방 활성, 장내 미생물 변화를 살폈다.",
+        "title": "Eubacterium sp. mediates the anti-obesity effect of lotus leaf extract via brown adipose tissue activation and white fat browning",
         "type": "동물 실험",
-        "url": "https://doi.org/10.1590/acb407025",
-        "year": "2025"
+        "url": "https://doi.org/10.3389/fphar.2026.1727610",
+        "year": "2026"
       },
       {
         "journal": "Vegetable Research",
@@ -218,17 +230,9 @@
         "type": "리뷰",
         "url": "https://doi.org/10.48130/vegres-0024-0004",
         "year": "2024"
-      },
-      {
-        "journal": "Frontiers in Nutrition",
-        "note": "고지방 먹이를 먹인 쥐에게 연잎 에탄올 추출물을 주고 혈중 지질, 간 지방, 장내 미생물 변화를 살폈다.",
-        "title": "Effects and action mechanisms of lotus leaf (Nelumbo nucifera) ethanol extract on gut microbes and obesity in high-fat diet-fed rats",
-        "type": "동물 실험",
-        "url": "https://doi.org/10.3389/fnut.2023.1169843",
-        "year": "2023"
       }
     ],
-    "summary": "최근 3년 사이 연잎 연구는 연잎에 많은 알칼로이드 성분을 정리한 리뷰와, 고지방 먹이를 먹인 쥐에서 혈중 지질·지방간 지표를 살핀 동물 실험이 중심이며, 분리한 성분을 생쥐에게 준 실험도 있다. 연잎을 사람에게 먹인 최근 임상 연구는 찾지 못해, 근거는 아직 실험실·동물 수준이다."
+    "summary": "최근 연잎 연구는 연잎의 알칼로이드(특히 누시페린)와 플라보노이드를 정리한 리뷰, 그리고 고지방 먹이를 먹인 생쥐에서 체중·지방간·장내 미생물 변화를 살핀 동물 실험이 중심이다. 2026년 이상지질혈증 리뷰는 사람 대상 자료가 적고, 과체중인 사람의 체성분이 나아질 가능성만 보여 연잎을 단독 지질 개선 수단으로 보기에는 근거가 부족하다고 정리했다. 전체적으로 근거는 아직 실험실·동물 수준이 대부분이다."
   },
   "name": "연잎",
   "st": "ok",
@@ -236,5 +240,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1795510263744
+  "updatedAt": 1796979601412
 }

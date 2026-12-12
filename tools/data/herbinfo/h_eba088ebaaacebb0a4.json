@@ -129,6 +129,14 @@
         "year": "2026"
       },
       {
+        "journal": "Therapeutic Advances in Psychopharmacology",
+        "note": "스트레스를 느끼는 건강한 젊은 성인(130명 등록, 106명 완료)에게 특정 회사의 레몬밤 추출물 300mg을 한 번 먹이고 위약과 비교한 무작위 이중맹검 시험으로, 5시간 뒤 어려운 인지 과제 일부에서 차이를 보고했다. 추출물 제품 연구이며 잎차와는 다르다.",
+        "title": "The acute effects of Zensera (Melissa officinalis L.) extract on mood and cognitive performance during cognitive overload: a randomised, placebo-controlled, double-blind study in healthy young adults with moderate subjective stress",
+        "type": "사람 대상",
+        "url": "https://doi.org/10.1177/20451253261415706",
+        "year": "2026"
+      },
+      {
         "journal": "International Journal of Molecular Sciences 26(21)",
         "note": "레몬밤이 인지 기능과 수면의 질에 어떤 영향을 주는지 다룬 연구들을 서술적으로 정리한 리뷰다.",
         "title": "Unraveling the Effects of Melissa officinalis L. on Cognition and Sleep Quality: A Narrative Review",
@@ -143,17 +151,9 @@
         "type": "리뷰",
         "url": "https://pubmed.ncbi.nlm.nih.gov/38575930/",
         "year": "2024"
-      },
-      {
-        "journal": "Phytotherapy Research 35(12)",
-        "note": "레몬밤 임상시험을 모아 분석했다. 연구 수가 적고 연구마다 차이가 커서 더 좋은 연구가 필요하다고 했다.",
-        "title": "The effects of lemon balm (Melissa officinalis L.) on depression and anxiety in clinical trials: A systematic review and meta-analysis",
-        "type": "리뷰",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/34449930/",
-        "year": "2021"
       }
     ],
-    "summary": "2025~2026년에는 인지·수면 연구, 섭취 형태와 용량 문제, 성분부터 임상까지의 근거를 정리한 리뷰가 잇따라 나왔다. 2024년 메타분석은 무작위 시험 5건(302명)을 묶어 혈중 지질 변화를 살폈으나 소규모 연구가 적게 모인 결과이고, 2021년 메타분석도 연구 간 차이가 커서 조심해서 해석해야 한다고 밝혔다. 사람 시험은 대부분 추출물 캡슐을 쓴 소규모 연구다. 국내에서 레몬밤이 들어간 일부 추출물이 개별인정형 건강기능식품 원료로 인정됐지만(예: '레몬 밤 추출물 혼합분말', '레몬밤민들레추출복합물'), 그 표시는 인정받은 해당 제품에만 쓸 수 있고 레몬밤 잎·차에는 쓸 수 없다."
+    "summary": "2025~2026년에는 인지·수면 연구, 섭취 형태와 용량 문제, 성분부터 임상까지의 근거를 정리한 리뷰가 잇따라 나왔다. 사람 대상 시험은 대부분 특정 추출물 캡슐을 쓴 소규모·단기 연구로, 2026년 무작위 시험도 추출물을 한 번 먹은 뒤 몇 시간 동안의 인지 과제를 본 것이다. 2024년 메타분석은 무작위 시험 5건(302명)을 묶어 혈중 지질 변화를 살폈으나 연구 수가 적어 조심해서 해석해야 한다. 국내에서 레몬밤이 들어간 일부 추출물이 개별인정형 건강기능식품 원료로 인정됐지만 그 표시는 해당 제품에만 쓸 수 있고 레몬밤 잎·차에는 쓸 수 없다."
   },
   "name": "레몬밤",
   "st": "ok",
@@ -166,5 +166,5 @@
     ],
     "text": "유럽의약품청(EMA) 허브위원회는 멜리사 잎을 가벼운 스트레스 증상, 잠, 더부룩함 같은 가벼운 소화 불편에 차로 써 온 전통 약초로 정리했다. 이는 임상시험이 아니라 오랜 사용 기록에 근거한 평가이고 12세 이상을 대상으로 한다. 판매 문구로는 쓸 수 없다."
   },
-  "updatedAt": 1795207823792
+  "updatedAt": 1796676960000
 }

@@ -159,6 +159,14 @@
         "year": "2025"
       },
       {
+        "journal": "Life (Basel)",
+        "note": "목이에서 얻은 펩타이드·다당류 소재를 면역 기능을 떨어뜨린 쥐에게 먹여 면역 지표와 장내 미생물 변화를 살핀 연구다.",
+        "title": "Preparation of Auricularia auricula-Derived Immune Modulators and Alleviation of Cyclophosphamide-Induced Immune Suppression and Intestinal Microbiota Dysbiosis in Mice",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.3390/life15081236",
+        "year": "2025"
+      },
+      {
         "journal": "China CDC Weekly",
         "note": "말린 목이에서 봉크레크산을 만드는 세균을 분리했으며, 24시간 이상 불린 버섯 제품은 먹지 말 것을 권했다.",
         "title": "Isolation and Identification of Burkholderia gladioli pathovar cocovenenans from Black Fungus and Characteristics of the Bon Gene Cluster — Shanghai Municipality, China, 2023",
@@ -167,23 +175,23 @@
         "year": "2025"
       },
       {
-        "journal": "Studies in Fungi",
-        "note": "털목이 계열(A. cornea) 균주의 배양 조건과 자실체 영양 성분을 분석한 재배 연구다.",
-        "title": "Optimal conditions for mycelial growth and nutritional values of the Auricularia cornea",
-        "type": "기타",
-        "url": "https://doi.org/10.48130/SIF-2023-0019",
-        "year": "2023"
+        "journal": "Clinical Nutrition Research",
+        "note": "국내 중장년 50명을 나눠 목이 분말 함유 식품을 8주간 먹게 했더니 장 환경 지표는 대조군과 차이가 없었고, 허리둘레·중성지방이 줄어든 결과가 보고되었다.",
+        "title": "Effects of the Intestinal Status and Clinical Factors of Korean Middle-Aged People Through the Consumption of Functional Foods Containing Auricularia auricula-judae Powder: Prospective, Randomized, Open-Label, and Control Comparative Trial",
+        "type": "사람 대상",
+        "url": "https://doi.org/10.7762/cnr.2025.14.1.7",
+        "year": "2025"
       },
       {
-        "journal": "Mycobiology",
-        "note": "국내에서 A. auricula-judae로 불려 온 재배 균주 10개가 유전자 분석상 모두 A. heimuer에 속한다고 보고했다.",
-        "title": "Genetic Clarification of Auricularia heimuer Strains Bred and Cultivated in Korea Using the ITS and IGS1 rDNA Region Sequences",
-        "type": "기타",
-        "url": "https://doi.org/10.1080/12298093.2023.2182024",
-        "year": "2023"
+        "journal": "International Journal of Biological Macromolecules",
+        "note": "추출 원료와 방법에 따라 달라지는 목이 다당류의 구조와 실험에서 보고된 작용의 관계를 정리한 리뷰다.",
+        "title": "Structural properties, bioactivities, structure-activity relationships and bio-applications of polysaccharides from Auricularia auricula: A review",
+        "type": "리뷰",
+        "url": "https://ouci.dntb.gov.ua/works/4NpW2R89",
+        "year": "2024"
       }
     ],
-    "summary": "최근 연구는 주로 분류 정리(국내 목이를 A. heimuer로 보는 연구), 재배, 식품 안전(불린 목이의 세균 독소 위험)에 집중되어 있다. 다당류 등 성분의 건강 관련 작용은 세포·동물 실험 수준이고, 사람 대상 근거는 아직 부족하다고 리뷰에서 평가한다."
+    "summary": "최근 연구는 다당류의 구조·작용을 정리한 리뷰, 재배·분류, 식품 안전(불린 목이의 세균 독소 위험)에 집중되어 있고, 다당류의 건강 관련 작용은 대부분 세포·동물 실험 수준이다. 사람 대상으로는 국내 중장년 50명이 목이 분말 함유 식품을 8주간 먹은 소규모 공개 무작위 비교시험 1편이 있으나, 장 환경 지표에는 차이가 없었고 일부 대사 지표 변화만 관찰되어 근거는 아직 제한적이다."
   },
   "name": "목이",
   "st": "ok",
@@ -196,5 +204,5 @@
     ],
     "text": "한자 이름 木耳는 '나무에 나는 귀'라는 뜻으로, 나무에 귀 모양으로 돋는 생김새에서 왔다고 본다. 『본초강목』은 뽕나무·회화나무·닥나무·느릅나무·버드나무에서 나는 것을 오목이(五木耳)라 했는데, 이것이 지금의 목이인지는 분명하지 않다고 산림청 자료는 설명한다. 중국에서는 오래전부터 요리 재료로 널리 써 왔다."
   },
-  "updatedAt": 1795510263744
+  "updatedAt": 1796979601412
 }

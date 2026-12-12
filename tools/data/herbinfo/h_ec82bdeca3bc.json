@@ -124,6 +124,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Molecules",
+        "note": "창출 약재(주로 A. lancea·A. chinensis)의 옛 문헌 고증·성분·약리·독성 연구를 정리한 리뷰로, 삽주는 같은 속 식물로만 짧게 다뤘다.",
+        "title": "Herbal Textual Research, Phytochemistry, Pharmacology and Toxicity of Atractylodis Rhizoma: A Comprehensive Review",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3390/molecules31061015",
+        "year": "2026"
+      },
+      {
         "journal": "Biomedical Chromatography",
         "note": "큰삽주(북창출)와 삽주의 품질 차이를 유전자 발현·대사물질 분석으로 비교해 아트락틸로딘 축적과 관련된 요인을 제시했다.",
         "title": "Integrative Analysis of Transcriptomics and Metabonomics Reveals Key Genes and Metabolites Associated With Quality Differences in Atractylodes chinensis and Atractylodes japonica",
@@ -156,9 +164,9 @@
         "year": "2023"
       }
     ],
-    "summary": "최근 삽주 연구는 성분 분석과 품질 비교, 쥐·생쥐를 이용한 위 점막·알레르기 관련 동물 실험이 중심이다. 2023~2026년 사이 삽주를 사람에게 쓴 임상시험은 찾지 못했으므로, 효과를 단정할 근거는 아직 부족하다."
+    "summary": "최근 삽주 연구는 성분 분석과 품질 비교, 쥐·생쥐를 이용한 위 점막·알레르기 관련 동물 실험이 중심이고, 창출 약재 전반을 정리한 리뷰도 근거 대부분이 세포·동물 실험이다. 2023~2026년 사이 삽주를 사람에게 쓴 임상시험은 찾지 못했으므로, 효과를 단정할 근거는 아직 부족하다."
   },
   "name": "삽주",
   "st": "limit",
-  "updatedAt": 1795294210326
+  "updatedAt": 1796763487307
 }

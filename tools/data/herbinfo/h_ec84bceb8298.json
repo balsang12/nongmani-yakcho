@@ -80,6 +80,10 @@
     {
       "title": "Wikipedia — Senna obtusifolia(결명자)",
       "url": "https://en.wikipedia.org/wiki/Senna_obtusifolia"
+    },
+    {
+      "title": "위키백과, 차풀",
+      "url": "https://ko.wikipedia.org/wiki/%EC%B0%A8%ED%92%80"
     }
   ],
   "lookalikes": [
@@ -92,6 +96,17 @@
         "'센나잎', 'Senna leaf', 'Cassia angustifolia'라고 적힌 차는 결명자차가 아니다.",
         "결명자 씨앗과 센나 잎을 섞은 '쾌변차'가 있을 수 있으니 원재료 표시를 꼭 확인한다."
       ]
+    },
+    {
+      "danger": "무해",
+      "how": "차풀(Chamaecrista nomame, 이명 Cassia nomame)은 우리 냇가 양지에 자라는 콩과 한해살이풀로, 차 대용으로 쓰여 왔다. 옛 학명에 Cassia가 들어가고 잎이 깃털 모양 겹잎이라 센나와 헷갈릴 수 있다.",
+      "name": "차풀",
+      "points": [
+        "차풀은 키 30~60cm의 한해살이풀이고, 센나는 높이 0.5~1m의 관목이다.",
+        "차풀은 국내 냇가에서 자라지만 센나는 국내에서 자라지 않고 수입된 잎·꼬투리로만 유통된다.",
+        "차풀 꽃은 7~8월 잎겨드랑이에 1~2개씩 달리고, 센나 꽃은 여럿이 송이로 달린다.",
+        "수입 건조 잎에 'Senna'나 'Cassia angustifolia/acutifolia'가 적혀 있으면 차풀이 아니라 센나다."
+      ]
     }
   ],
   "modern": {
@@ -101,7 +116,7 @@
   "name": "센나",
   "st": "ban",
   "toxic": {
-    "lookalike": "결명자",
+    "lookalike": "결명자, 차풀",
     "sources": [
       {
         "title": "한국경제, 부산식약청 '식품에 사용할 수 없는 의약품 성분' 함유 제품 적발(2025.7.29)",
@@ -126,5 +141,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1795250993983
+  "updatedAt": 1796720068237
 }

@@ -20,7 +20,7 @@
       "q": "섬쑥부쟁이와 부지갱이는 같은 나물인가요?"
     },
     {
-      "a": "봄, 특히 4월 전후입니다. 울릉도에서는 이른 봄 눈이 녹으면서 새순이 올라오고 4월에 주로 수확하며, 재배 밭에서는 봄부터 여름까지 1~3번 정도 거둡니다.",
+      "a": "봄, 특히 3월 말~4월입니다. 울릉도에서는 3월 말~4월 초에 처음 거둔 새순을 생나물로 내고, 5월 말 이후 거둔 것은 주로 말린 나물로 씁니다.",
       "q": "제철은 언제인가요?"
     },
     {
@@ -40,8 +40,8 @@
     "eat": "데친 나물무침, 묵나물볶음, 만두소 같은 가공품으로 쓴다.",
     "eng": "",
     "family": "국화과",
-    "grade": "",
-    "habitat": "우리나라에서는 울릉도에만 자생하며, 국외에서는 일본과 사할린에 분포한다. 울릉도 밭에서 산나물로 재배하고, 제주 서부에서도 약 110ha 규모로 잎채소 재배를 한다.",
+    "grade": "울릉도에서는 3월 말~4월 초에 처음 거둔 새순을 주로 생나물로 팔고, 5월 말 이후 거둔 것은 대개 말린 나물로 쓴다. 생나물을 살 때는 수확 시기와 산지(울릉·제주 등) 표시를 확인한다.",
+    "habitat": "울릉도에 자라는 한반도 특산식물이다. 예전에는 일본·사할린에 자라는 Aster glehnii 와 같은 종으로 보아 그 학명으로 불렀고, 지금도 많은 논문과 자료가 Aster glehni(i)라는 이름을 쓴다. 울릉도 밭에서 산나물로 재배하고, 제주 서부에서도 약 110ha 규모로 잎채소 재배를 한다.",
     "look": {
       "flower": "가을(9~10월)에 가운데가 노랗고 흰 꽃잎을 단 작은 별 모양 꽃이 무리 지어 핀다.",
       "leaf": "짙은 녹색의 작은 잎이 줄기에 촘촘히 달린다.",
@@ -50,10 +50,12 @@
     },
     "parts": "어린순과 어린잎",
     "prep": "봄에 올라온 어린순을 끓는 물에 데친 뒤 간장·참기름 정도로 가볍게 무쳐 먹는다. 날로 먹는 방법은 공공·학술 자료에서 확인하지 못했으니 데쳐서 먹는다.",
-    "sci": "Aster glehnii F.Schmidt",
+    "sci": "Aster pseudoglehnii Y.S.Lim, Hyun & H.Shin",
     "season": {
       "collect": [
-        4
+        3,
+        4,
+        5
       ],
       "flower": [
         9,
@@ -61,6 +63,18 @@
       ]
     },
     "sources": [
+      {
+        "title": "A checklist of endemic plants on the Korean Peninsula II (한국식물분류학회지, 2023)",
+        "url": "https://koreascience.or.kr/article/JAKO202322057697219.pdf"
+      },
+      {
+        "title": "섬쑥부쟁이 에탄올 추출물이 대식세포와 예쁜꼬마선충에서의 항염증 및 항산화 효과 (한국식품저장유통학회지, 2023)",
+        "url": "https://koreascience.kr/article/JAKO202307960291396.pdf"
+      },
+      {
+        "title": "울릉도 '부지깽이' 육지서도 신선하게 (경북매일, 농촌진흥청 신선유통 기술, 2020)",
+        "url": "https://kbmaeil.com/article/202004200276770"
+      },
       {
         "title": "Aster glehnii - Wikipedia",
         "url": "https://en.wikipedia.org/wiki/Aster_glehnii"
@@ -86,7 +100,7 @@
         "url": "https://www.kbmaeil.com/article/20260401500307"
       }
     ],
-    "store": "데친 나물은 물기를 빼 냉동해 두고 쓰거나, 볕에 말려 묵나물로 보관한다. 경북농업기술원이 말린 뒤에도 초록빛이 남고 불리지 않고 조리하는 건조 기술을 개발했다.",
+    "store": "데친 나물은 물기를 빼 냉동해 두고 쓰거나, 볕에 말려 묵나물로 보관한다. 생나물은 시들기 쉬워, 농촌진흥청은 수확 뒤 1~2℃에서 미리 식힌 다음 산소 투과를 조절한 필름으로 포장해 냉장 유통하는 방법을 개발했다. 경북농업기술원은 말린 뒤에도 초록빛이 남고 불리지 않고 조리하는 건조 기술을 개발했다.",
     "taste": ""
   },
   "lookSources": [
@@ -114,7 +128,7 @@
   "lookalikes": [
     {
       "danger": "무해",
-      "how": "이름이 비슷하고 둘 다 어린순을 나물로 먹지만 다른 종이다. 섬쑥부쟁이는 우리나라에서 울릉도에만 자생하고, 쑥부쟁이는 전국에 흔하다.",
+      "how": "이름이 비슷하고 둘 다 어린순을 나물로 먹지만 다른 종이다. 섬쑥부쟁이는 울릉도 특산식물이고, 쑥부쟁이는 전국에 흔하다.",
       "name": "쑥부쟁이",
       "points": [
         "꽃 색: 섬쑥부쟁이는 흰 꽃잎, 쑥부쟁이는 자주색 꽃잎이다(둘 다 가운데는 노란색).",
@@ -160,9 +174,25 @@
         "type": "동물 실험",
         "url": "https://doi.org/10.1089/jmf.2024.k.0027",
         "year": "2024"
+      },
+      {
+        "journal": "Microscopy Research and Technique",
+        "note": "현미경으로 잎 표피 구조를 관찰해 섬쑥부쟁이를 가까운 종과 구별하는 데 쓸 특징을 정리한 분류 연구다.",
+        "title": "Endemic species analysis: Foliar epidermal anatomical characters of Aster glehnii F. Schmidt (Asteraceae)",
+        "type": "기타",
+        "url": "https://doi.org/10.1002/jemt.24547",
+        "year": "2024"
+      },
+      {
+        "journal": "한국식품저장유통학회지 (Korean Journal of Food Preservation)",
+        "note": "대식세포와 예쁜꼬마선충에서 섬쑥부쟁이 에탄올 추출물이 염증·산화 지표를 낮췄다고 보고한 실험 연구다.",
+        "title": "Ethanol extract of Aster glehni exhibits anti-inflammatory and anti-oxidant effects in RAW 264.7 cells and Caenorhabditis elegans",
+        "type": "세포 실험",
+        "url": "https://koreascience.kr/article/JAKO202307960291396.pdf",
+        "year": "2023"
       }
     ],
-    "summary": "최근 3년 연구는 섬쑥부쟁이 추출물과 주성분 카페오일퀸산류를 다룬 세포 실험과 생쥐 실험 같은 기초 연구가 대부분이다. 사람 대상 연구는 찾지 못했으므로, 나물로 먹어서 나타나는 효과는 확인되지 않았다."
+    "summary": "최근 3년 연구는 섬쑥부쟁이 추출물과 주성분 카페오일퀸산류를 다룬 세포 실험과 생쥐·선충 실험 같은 기초 연구가 대부분이고, 잎 표피 구조로 근연종과 구별하는 분류 연구도 있다. 사람 대상 연구는 찾지 못했으므로, 나물로 먹어서 나타나는 효과는 확인되지 않았다."
   },
   "name": "섬쑥부쟁이",
   "st": "ok",
@@ -171,9 +201,13 @@
       {
         "title": "Edible Herb Aster glehni Alleviates Inflammation and Oxidative Stress in Chondrocytes (IJMS, 2025)",
         "url": "https://doi.org/10.3390/ijms26199691"
+      },
+      {
+        "title": "섬쑥부쟁이 에탄올 추출물이 대식세포와 예쁜꼬마선충에서의 항염증 및 항산화 효과 (한국식품저장유통학회지, 2023)",
+        "url": "https://koreascience.kr/article/JAKO202307960291396.pdf"
       }
     ],
-    "text": "학술 논문에서는 섬쑥부쟁이를 먹을 수 있는 나물이면서 전통적으로 약초로도 쓰인 식물로 소개한다. 국내에서는 기침, 열, 통증, 불면을 누그러뜨리는 데 써 왔다고 적었다."
+    "text": "학술 논문에서는 섬쑥부쟁이를 먹을 수 있는 나물이면서 전통적으로 약초로도 쓰인 식물로 소개한다. 국내에서는 기침, 열, 통증, 불면을 누그러뜨리는 데 써 왔다고 적었다. 울릉도에서는 예부터 봄 새순을 나물로 먹어 왔다."
   },
-  "updatedAt": 1795553801241
+  "updatedAt": 1797022633753
 }

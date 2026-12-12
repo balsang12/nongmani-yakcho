@@ -135,6 +135,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Metabolism Open 28",
+        "note": "당뇨 전단계·제2형 당뇨 환자 대상 무작위 시험 25건을 분석했고, 일부 지표 변화를 보고했으나 근거 확실성은 낮음~매우 낮음으로 평가했다.",
+        "title": "Efficacy of Momordica charantia in glycaemic control and insulin resistance among patients with prediabetes and type 2 diabetes. A GRADE-adherent meta-analysis of randomised controlled trials",
+        "type": "리뷰",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12630335/",
+        "year": "2025"
+      },
+      {
         "journal": "Heliyon 10(10)",
         "note": "제2형 당뇨 환자 대상 무작위 시험 8건(423명)을 분석했고, 근거 확실성은 낮음~매우 낮음이었다.",
         "title": "Effects of Momordica charantia L. supplementation on glycemic control and lipid profile in type 2 diabetes mellitus patients: A systematic review and meta-analysis of randomized controlled trials",
@@ -159,7 +167,7 @@
         "year": "2012"
       }
     ],
-    "summary": "보충제 형태의 사람 연구는 있으나 결론이 나지 않았다. 2024년 메타분석(위약 대조 시험 9건·414명)은 혈당·지질·체중·혈압에서 전반적 이득을 확인하지 못했고, 다른 2024년 분석(8건·423명)의 근거 확실성은 낮음~매우 낮음이었다. 코크란 리뷰(2012)도 근거가 부족하다고 결론 내렸다. 식약처는 콜마비앤에이치의 '미숙여주주정추출분말'(제2020-14호)을 개별인정형 건강기능식품 원료로 인정해 식품안전나라 '혈당조절' 목록에 올렸고, 이 기능성은 인정받은 건강기능식품에만 표시할 수 있어 생여주·말린 여주·여주차에는 쓸 수 없다."
+    "summary": "보충제 형태의 사람 연구는 여러 건이지만 결론이 엇갈린다. 2025년 메타분석(무작위 시험 25건)은 공복혈당·당화혈색소 등의 변화를 보고했지만 근거 확실성은 낮음~매우 낮음이었고 출판 편향도 확인됐다. 2024년 메타분석(위약 대조 9건·414명)은 전반적 이득을 확인하지 못했고, 코크란 리뷰(2012)도 근거가 부족하다고 했다. 식약처가 개별인정한 것은 특정 회사의 '미숙여주주정추출분말'(제2020-14호) 원료뿐이어서 생여주·말린 여주·여주차에는 그 기능성을 표시할 수 없다."
   },
   "name": "여주",
   "st": "ok",
@@ -167,5 +175,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1795250993983
+  "updatedAt": 1796720194912
 }

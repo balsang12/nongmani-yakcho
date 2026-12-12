@@ -166,6 +166,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Food Materials Research",
+        "note": "우크라이나 키이우 식물원에서 기른 돌배나무의 잎·씨·과육·껍질 영양 성분을 비교한 분석으로, 과육은 당이, 잎은 무기질이, 씨는 단백질·지방이 가장 많았다.",
+        "title": "Nutritional profile of Pyrus pyrifolia (Burm.f.) Nakai: organ-specific variation",
+        "type": "기타",
+        "url": "https://doi.org/10.48130/fmr-0026-0017",
+        "year": "2026"
+      },
+      {
         "journal": "Horticulturae",
         "note": "산돌배 두 계통의 부위별 성분을 비교한 실험실 분석으로, 줄기에 폴리페놀이, 잎에 플라보노이드가 가장 많았고 클로로겐산이 주요 성분이었다.",
         "title": "Comparative Assessment of Phytochemical Content and Antioxidant Activities in Different Parts of Pyrus ussuriensis Cultivars",
@@ -198,7 +206,7 @@
         "year": "2023"
       }
     ],
-    "summary": "돌배·산돌배 연구는 열매·잎·줄기의 폴리페놀 성분과 항산화 활성을 분석한 실험실 연구, 동물 실험이 대부분이다. 배속(Pyrus) 전반을 다룬 리뷰가 있으나, 돌배를 먹는 사람을 대상으로 효과를 확인한 연구는 찾지 못했으므로 근거 수준은 낮다."
+    "summary": "돌배·산돌배 연구는 열매·잎·줄기의 폴리페놀 성분과 항산화 활성을 분석한 실험실 연구, 동물 실험이 대부분이며, 2026년에는 부위별 영양 성분을 비교한 분석 연구도 나왔다. 배속(Pyrus) 전반을 다룬 리뷰가 있으나, 돌배를 먹는 사람을 대상으로 효과를 확인한 연구는 찾지 못했으므로 근거 수준은 낮다."
   },
   "name": "돌배",
   "st": "ok",
@@ -206,5 +214,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1795380561324
+  "updatedAt": 1796806267147
 }

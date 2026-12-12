@@ -62,7 +62,7 @@
     },
     "parts": "땅속줄기 끝에서 땅 위로 올라오는 꽃이삭(꽃봉오리)과 봄에 올라오는 어린 순.",
     "prep": "딱딱한 겉껍질을 벗기고 씻은 뒤, 소금을 조금 넣은 끓는 물에 아삭할 정도로만 데쳐 펼쳐 식힌다. 굵은 것은 반으로 가른다.",
-    "sci": "Zingiber mioga",
+    "sci": "Zingiber mioga (Thunb.) Roscoe",
     "season": {
       "collect": [
         8,
@@ -173,5 +173,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1795683015214
+  "updatedAt": 1797108600000
 }

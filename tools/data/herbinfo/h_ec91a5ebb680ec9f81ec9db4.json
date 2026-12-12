@@ -28,7 +28,7 @@
       "q": "들에서 비슷한 꽃과 어떻게 구별하나요?"
     },
     {
-      "a": "아닙니다. 둘은 다른 종입니다. 쑥부쟁이는 자주색 꽃이 피고 전국에 흔하며, 섬쑥부쟁이는 흰 꽃이 피고 우리나라에서는 울릉도에 자생합니다.",
+      "a": "아닙니다. 둘은 다른 종입니다. 쑥부쟁이는 자주색 꽃이 피고 전국에 흔하며, 섬쑥부쟁이는 흰 꽃이 피는 울릉도 특산식물입니다.",
       "q": "섬쑥부쟁이(부지갱이)와 같은 건가요?"
     }
   ],
@@ -43,6 +43,7 @@
       "fruit": "열매(수과)는 길이 약 2.5mm이고 갓털(관모)은 약 0.5mm로 매우 짧다.",
       "leaf": "잎은 어긋나게 달리고 피침형이며, 가장자리에 굵은 톱니가 있다.",
       "root": "뿌리줄기가 옆으로 길게 뻗으며 퍼진다.",
+      "smell": "",
       "stem": "30~100cm 높이로 자라며, 갓 나온 싹은 붉은빛이 강하고 자라면서 녹색 바탕에 자줏빛이 돈다."
     },
     "parts": "어린순과 어린잎",
@@ -101,6 +102,10 @@
     {
       "title": "제주 '섬쑥부쟁이' 농약 등록 확대 (뉴스서울, 제주특별자치도농업기술원 발표)",
       "url": "https://newsseoul.co.kr/news/view/1065609655292395"
+    },
+    {
+      "title": "A checklist of endemic plants on the Korean Peninsula II (한국식물분류학회지, 2023)",
+      "url": "https://koreascience.or.kr/article/JAKO202322057697219.pdf"
     }
   ],
   "lookalikes": [
@@ -135,7 +140,7 @@
     },
     {
       "danger": "무해",
-      "how": "이름이 비슷하고 둘 다 나물로 먹지만 다른 종이다. 섬쑥부쟁이는 흰 꽃이 피고, 우리나라에서는 울릉도에 자생하며 제주에서도 재배한다.",
+      "how": "이름이 비슷하고 둘 다 나물로 먹지만 다른 종이다. 섬쑥부쟁이(부지갱이)는 흰 꽃이 피는 울릉도 특산식물이며 제주에서도 재배한다.",
       "name": "섬쑥부쟁이",
       "points": [
         "꽃 색: 쑥부쟁이는 자주색, 섬쑥부쟁이는 흰색이다.",
@@ -164,14 +169,30 @@
       },
       {
         "journal": "Chemical and Pharmaceutical Bulletin",
-        "note": "자라는 환경 조건에 따라 쑥부쟁이 성분 함량이 어떻게 달라지는지 분석하고 위암 세포에 대한 반응도 시험한 연구다.",
+        "note": "일본 규슈 여러 곳에서 모은 쑥부쟁이의 성분 함량이 자라는 환경에 따라 어떻게 달라지는지 분석하고 위암 세포에 대한 반응도 시험한 연구다.",
         "title": "Associations of Bioactive Constituents of Aster yomena with Environmental Variables",
         "type": "기타",
         "url": "https://doi.org/10.1248/cpb.c25-00649",
         "year": "2026"
+      },
+      {
+        "journal": "Current Developments in Nutrition",
+        "note": "고지방 먹이로 살찌운 생쥐에서 쑥부쟁이 추출물이 지방 조직 염증과 비만 지표를 줄였다고 보고한 학회 발표 수준의 연구다.",
+        "title": "Aster yomena Extracts Mitigate Adipose Tissue Inflammation and Obesity in High-Fat Diet-Induced Mice",
+        "type": "동물 실험",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2475299125026952",
+        "year": "2025"
+      },
+      {
+        "journal": "Food Science and Preservation",
+        "note": "쑥부쟁이 60% 에탄올 추출물의 항산화 활성을 재고, 신경 세포에서 과산화수소로 인한 손상을 줄이는지 살핀 세포 실험이다.",
+        "title": "Neuroprotective effect of Aster yomena ethanolic extract in HT-22 and SK-N-MC cells based on antioxidant activity",
+        "type": "세포 실험",
+        "url": "https://koreascience.or.kr/article/JAKO202407982585696.page",
+        "year": "2024"
       }
     ],
-    "summary": "최근 3년 연구로는 쑥부쟁이 추출물을 쓴 동물 실험(아토피 피부염 유사 모델, 만성 스트레스 모델)을 확인했고, 사람 대상 연구는 찾지 못했다. 이전에 농촌진흥청이 진행한 연구를 바탕으로 쑥부쟁이 추출물이 코 알레르기 관련 기능성원료로 개별 인정을 받았지만, 이는 추출물에 대한 것이며 나물로 먹었을 때의 효과는 아니다."
+    "summary": "최근 3년 연구는 쑥부쟁이 추출물을 쓴 동물 실험(아토피 피부염 유사 모델, 만성 스트레스 모델, 고지방식 비만 모델)과 세포 실험, 성분 분석 같은 기초 연구가 대부분이고, 사람 대상 연구는 찾지 못했다. 이전에 농촌진흥청 연구를 바탕으로 쑥부쟁이 추출물이 코 알레르기 관련 기능성원료로 개별 인정을 받았지만, 이는 추출물에 대한 것이며 나물로 먹었을 때의 효과는 아니다."
   },
   "name": "쑥부쟁이",
   "st": "ok",
@@ -188,5 +209,5 @@
     ],
     "text": "민간과 한방에서는 쑥부쟁이가 열을 내리고 기침과 가래를 가라앉히며 염증을 누그러뜨린다고 보았다. 그래서 감기로 인한 열, 기침, 기관지염, 편도선염 등에 써 왔다고 백과사전과 산림청 자료에 적혀 있다."
   },
-  "updatedAt": 1795553801241
+  "updatedAt": 1797022633753
 }

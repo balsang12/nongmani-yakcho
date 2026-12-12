@@ -133,6 +133,14 @@
         "year": "2025"
       },
       {
+        "journal": "Basic & Clinical Pharmacology & Toxicology",
+        "note": "감잎에서 얻은 트리테르펜 추출물을 실험동물에 먹여 급성·아만성 독성과 제2형 당뇨 모델의 혈당 관련 지표를 살핀 동물 실험이다.",
+        "title": "Triterpenoid From Persimmon Leaves (Diospyros kaki L.f.) Exerted Anti-Type 2 Diabetic Effects and No Toxicity in Experimental Animals",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.1111/bcpt.70081",
+        "year": "2025"
+      },
+      {
         "journal": "Molecules",
         "note": "감잎의 플라보노이드·트리테르펜 성분을 산화 스트레스 관점에서 정리한 리뷰다.",
         "title": "A Review: Pharmacological Effect of Natural Compounds in Diospyros kaki Leaves from the Perspective of Oxidative Stress",
@@ -157,7 +165,7 @@
         "year": "2023"
       }
     ],
-    "summary": "최근 3년 사이 감잎(Diospyros kaki 잎) 연구는 플라보노이드 등 항산화 성분을 다룬 리뷰와 세포 실험이 중심이다. 사람 대상으로는 중국의 감잎 추출물 제제 임상시험을 모은 메타분석이 있으나, 저자들 스스로 근거 수준을 낮음~매우 낮음으로 평가해 결론은 조심스럽게 보아야 한다."
+    "summary": "최근 3년 사이 감잎(Diospyros kaki 잎) 연구는 플라보노이드·트리테르펜 같은 성분을 다룬 리뷰와 세포·동물 실험이 중심이다. 2025년에는 감잎 트리테르펜 추출물을 동물에게 먹여 독성과 혈당 관련 지표를 살핀 연구도 나왔지만 동물 실험 단계다. 사람 대상으로는 중국의 감잎 추출물 제제 임상시험을 모은 메타분석이 있으나, 저자들 스스로 근거 수준을 낮음~매우 낮음으로 평가해 결론은 조심스럽게 보아야 한다."
   },
   "name": "감잎",
   "st": "ok",
@@ -182,5 +190,5 @@
     ],
     "text": "한국민족문화대백과사전에 따르면 감잎은 고혈압에 좋다고 알려져 예로부터 차로 달여 마시는 일이 많았다. 감나무는 잎 외에도 익은 열매를 날로 먹거나 곶감으로 말리고, 덜 익은 열매에서 짠 감물을 방부·염색에 쓰는 등 쓰임이 다양했다. 중국에서는 감잎 추출물 제제가 쓰이고 있어 이를 대상으로 한 임상 연구들이 보고되어 있다. 고서를 대조해 보면 동의보감 탕액편의 감 항목(紅柿)은 열매와 곶감류, 고욤을 다루고 본초강목의 柿 항목에도 잎을 따로 적지 않아, 감잎은 고서의 독립 항목으로 확인되지 않는다."
   },
-  "updatedAt": 1795466900893
+  "updatedAt": 1796935794397
 }

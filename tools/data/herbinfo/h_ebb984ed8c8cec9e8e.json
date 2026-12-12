@@ -1,23 +1,28 @@
 {
   "by": "auto",
   "classic": {
-    "book": "동의보감 탕액편",
-    "bu": "",
-    "easy": [],
+    "book": "본초강목",
+    "bu": "과부(果部) 果之二",
+    "easy": [
+      "잎은 맛이 쓰고 성질이 고르며 독이 없다고 적었다.",
+      "갑자기 구역질이나 딸꾹질이 멎지 않을 때 기운을 내리려고 잎을 달여 마셨다고 적었다.",
+      "목마름, 폐에 열이 있어 나는 기침, 얼굴과 가슴의 부스럼에도 달인 물을 썼다고 적었다.",
+      "잎의 잔털은 폐를 자극해 기침을 부를 수 있으니 불에 그슬리거나 닦아 털을 없애고 쓰라고 적었다."
+    ],
     "han": "枇杷葉",
     "has": true,
-    "ki": "",
-    "kiKo": "",
+    "ki": "苦，平，無毒",
+    "kiKo": "맛은 쓰고 성질은 고르며(平) 독이 없다.",
     "old": "",
-    "orig": "",
+    "orig": "枇杷 葉【氣味】苦，平，無毒。【主治】猝□不止，下氣，煮汁服。治嘔噦不止，婦人產後口乾。煮汁飲，主渴疾，治肺氣熱嗽，及肺風瘡，胸面上瘡。【發明】枇杷葉，氣薄味濃，陽中之陰。",
     "sources": [
       {
-        "title": "비파잎가루 첨가 비율에 따른 절편의 품질 특성 (동아시아식생활학회지, 2015)",
-        "url": "https://www.koreascience.or.kr/article/JAKO201533678910911.pdf"
+        "title": "本草綱目/果之二 (維基文庫)",
+        "url": "https://zh.wikisource.org/wiki/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE/%E6%9E%9C%E4%B9%8B%E4%BA%8C"
       }
     ],
-    "verified": false,
-    "warn": "『동의보감』에 비파나무 잎에 대한 기록이 있다는 점은 학술 문헌에서 확인했으나, 이번 조사에서는 한국한의학연구원 원문 페이지와 위키문헌을 열지 못해 枇杷葉 항목의 원문·성미·옛 이름·소속 부를 직접 대조하지 못했다. 원문 확인 전까지 내용 풀이는 싣지 않는다."
+    "verified": true,
+    "warn": "위키문헌의 『본초강목』 果之二 枇杷 항목 원문과 대조했다. 위키문헌 본문에서 【主治】 첫 구절의 한 글자가 표시되지 않아 □로 두었다. 『동의보감』 탕액편 과부(果部)에도 비파엽 항목이 있는 것으로 보이나, 한국한의학연구원 원문 페이지가 열리지 않아 직접 대조하지 못했다. 옛 기록의 쓰임은 참고일 뿐이며 질병 치료를 약속하는 내용이 아니다."
   },
   "faq": [
     {
@@ -29,15 +34,15 @@
       "q": "좋은 비파잎은 어떻게 고르나요?"
     },
     {
-      "a": "뒷면과 잎자루에 털이 빽빽하므로 우린 물에 털이 섞이지 않도록 손질하고 고운 거름망으로 거르세요.",
+      "a": "털은 없애거나 걸러 내고 쓰세요. 뒷면과 잎자루에 털이 빽빽해 우린 물에 섞이기 쉬우므로 솔로 털어 내고 고운 거름망으로 거르며, 『본초강목』도 털이 기침을 부를 수 있다며 없애고 쓰라고 적었습니다.",
       "q": "비파잎 뒷면의 털은 어떻게 하나요?"
     },
     {
-      "a": "제주도·경남·전남처럼 겨울이 따뜻한 남부 지방에서 밖에서 기르고, 중부 지방에서는 온실에서 기릅니다. 꽃은 10~11월에 피고 열매는 이듬해 6월 무렵 익습니다.",
-      "q": "비파나무는 우리나라 어디서 자라나요?"
+      "a": "습기와 햇빛을 피해 서늘한 곳에 밀봉해 두세요. 일본약국방 비파엽 제품 설명서도 습기와 직사광선을 피하고, 연 뒤에는 특히 습기에 주의하라고 안내합니다.",
+      "q": "말린 비파잎은 어떻게 보관하나요?"
     },
     {
-      "a": "가장자리의 성긴 톱니와 뒷면의 빽빽한 털을 보세요. 남부에 흔한 후박나무 잎은 톱니와 털이 없고 크기도 더 작습니다.",
+      "a": "가장자리의 성긴 톱니와 뒷면의 빽빽한 털을 보세요. 독성이 있는 만병초 잎도 뒷면에 갈색 털이 있지만 톱니가 없고 가장자리가 뒤로 말리며, 남부에 흔한 후박나무 잎은 톱니와 털이 모두 없습니다.",
       "q": "비슷한 잎과 어떻게 구별하나요?"
     }
   ],
@@ -51,11 +56,12 @@
       "flower": "가을(10~11월)에 흰 꽃이 피며 향기가 좋다.",
       "fruit": "이듬해 6월 무렵 노랗게 익는다.",
       "leaf": "어긋나는 두껍고 질긴 가죽질 잎으로, 긴 타원형~거꿀달걀형이며 길이 12~30cm에 이른다. 가장자리에 성기고 거친 톱니가 있지만 잎 밑 가까이는 톱니가 없다. 윗면은 털이 없이 윤이 나고, 뒷면은 색이 옅으며 연한 갈색~노란 털이 빽빽하다.",
+      "root": "",
       "smell": "말린 잎은 냄새가 거의 없다.",
       "stem": "어린 가지는 굵고 연한 갈색 털로 덮여 있다. 잎자루는 매우 짧고 황갈색 털이 있다."
     },
     "parts": "잎(한약재 이름은 비파엽 枇杷葉, Eriobotryae Folium). 열매도 먹지만 씨는 먹지 않는다.",
-    "prep": "날로 먹는 잎이 아니며, 말려서 달이거나 차로 우려 쓴다. 잎 뒷면과 잎자루에 털이 빽빽하므로 우린 물에 털이 섞이지 않게 손질하고 거른다. 열매 속 씨에는 몸속에서 시안화수소로 바뀌는 아미그달린이 들어 있어 많이 먹으면 두통·어지럼·메스꺼움·구토가 날 수 있으므로, 씨를 갈거나 가루 내어 먹지 않는다(잘 익은 과육은 안전한 것으로 본다).",
+    "prep": "날로 먹는 잎이 아니며, 말려서 달이거나 차로 우려 쓴다. 잎 뒷면과 잎자루에 털이 빽빽하므로 우린 물에 털이 섞이지 않게 손질하고 거른다. 『본초강목』도 잎의 털이 폐를 자극해 기침을 일으킬 수 있다며 털을 없애고 쓰라고 적었다. 열매 속 씨에는 몸속에서 시안화수소로 바뀌는 아미그달린이 들어 있어 많이 먹으면 두통·어지럼·메스꺼움·구토가 날 수 있으므로, 씨를 갈거나 가루 내어 먹지 않는다(잘 익은 과육은 안전한 것으로 본다).",
     "sci": "Eriobotrya japonica (Thunb.) Lindl.",
     "season": {
       "collect": [],
@@ -82,14 +88,30 @@
         "url": "https://www.fukushihoken.metro.tokyo.lg.jp/shokuhin/eng/faq/category06/108.html"
       },
       {
+        "title": "PMDA(일본 의약품의료기기종합기구) - 일본약국방 비파엽(ビワヨウ) 첨부문서: 보관상 주의",
+        "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/160040_5100159X1027_1_04"
+      },
+      {
+        "title": "本草綱目/果之二 (維基文庫) - 枇杷 葉 修治",
+        "url": "https://zh.wikisource.org/wiki/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE/%E6%9E%9C%E4%B9%8B%E4%BA%8C"
+      },
+      {
         "title": "비파잎가루 첨가 비율에 따른 절편의 품질 특성 (동아시아식생활학회지, 2015)",
         "url": "https://www.koreascience.or.kr/article/JAKO201533678910911.pdf"
       }
     ],
-    "store": "",
+    "store": "습기와 직사광선을 피해 서늘한 곳에 두고, 봉지를 연 뒤에는 특히 습기가 차지 않게 밀봉한다.",
     "taste": "냄새는 거의 없고 맛은 약간 쓰다."
   },
   "lookSources": [
+    {
+      "title": "한국의 수목(Flora Korea) - 만병초 Rhododendron brachycarpum",
+      "url": "https://florakorea.myspecies.info/en/taxonomy/term/5218"
+    },
+    {
+      "title": "'만병초'(Rhododendron brachycarpum)에 의한 전신 중독 2례 (대한임상독성학회지, 2006)",
+      "url": "https://koreascience.or.kr/article/JAKO200606141821134.page?lang=ko"
+    },
     {
       "title": "한국의 수목(Flora Korea) - 후박나무 Machilus thunbergii",
       "url": "https://florakorea.myspecies.info/en/taxonomy/term/5396"
@@ -100,6 +122,17 @@
     }
   ],
   "lookalikes": [
+    {
+      "danger": "독초",
+      "how": "진달래과의 늘푸른 떨기나무(Rhododendron brachycarpum)로, 비파잎처럼 두꺼운 잎 뒷면에 갈색 털이 빽빽해 말린 잎끼리는 헷갈릴 수 있다. 실제 비파잎과 섞인 보고는 찾지 못했지만, 만병초 잎을 먹고 온몸 중독을 일으킨 사례가 임상독성학회지에 보고되어 있다.",
+      "name": "만병초",
+      "points": [
+        "만병초 잎은 가장자리에 톱니가 없고 뒤로 말리며, 비파잎은 가장자리 위쪽에 성기고 거친 톱니가 있다.",
+        "만병초 잎은 길이 8~20cm로 가지 끝에 5~7장씩 모여 달리고, 비파잎은 12~30cm까지 커진다.",
+        "만병초는 높은 산과 울릉도 등에 자라는 나무이고, 비파나무는 남부 지방에서 과일나무로 기르는 나무다.",
+        "출처를 알 수 없는 '약초 잎'은 차로 마시지 말고, 비파엽으로 표시된 국산·검사 제품을 고른다."
+      ]
+    },
     {
       "danger": "무해",
       "how": "남부 지방·제주도에 흔한 늘푸른나무(Machilus thunbergii, 녹나무과)로 잎이 두껍고 길쭉해 언뜻 비슷해 보인다. 실제 혼동 보고는 찾지 못했지만, 직접 채취한 잎이라면 아래 특징으로 확인한다.",
@@ -114,19 +147,27 @@
   "modern": {
     "papers": [
       {
+        "journal": "Nutrients",
+        "note": "비파 잎과 꽃의 폴리페놀을 분석하고 시험관에서 항산화·당 분해 효소 억제 활성을 비교해, 꽃 쪽 함량이 더 높았다고 보고했다.",
+        "title": "Loquat Flowers Exceed Leaves: A Less Explored Phenolic Source with Functional Potential",
+        "type": "세포 실험",
+        "url": "https://www.mdpi.com/2072-6643/18/6/924",
+        "year": "2026"
+      },
+      {
+        "journal": "Journal of Agriculture and Food Research",
+        "note": "비파나무 잎과 열매의 성분, 전통적 쓰임, 실험 연구에서 보고된 활성을 문헌으로 정리한 리뷰다.",
+        "title": "Eriobotrya japonica a review: Phytochemical constituents, traditional uses, and therapeutic potentials",
+        "type": "리뷰",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2666154325004624",
+        "year": "2025"
+      },
+      {
         "journal": "Ethnobotany Research and Applications",
         "note": "비파나무의 민간 쓰임과 성분, 실험 연구를 정리한 리뷰로, 동물 실험에서 잎 물 추출물의 급성 독성이 낮았다는 보고도 소개했다.",
         "title": "Eriobotrya japonica (Thunb.) Lindl.: Ethnomedicinal uses, phytochemical contents and pharmacological properties: A Review",
         "type": "리뷰",
         "url": "https://ethnobotanyjournal.org/index.php/era/article/view/6901",
-        "year": "2025"
-      },
-      {
-        "journal": "Molecules",
-        "note": "비파잎 추출물이 제브라피시 배아 발달과 행동, 생화학 지표에 어떤 영향을 주는지 살핀 연구다.",
-        "title": "Effects of Eriobotrya japonica (Thunb.) Lindl. Leaf Extract on Zebrafish Embryogenesis, Behavior, and Biochemical Pathways",
-        "type": "동물 실험",
-        "url": "https://doi.org/10.3390/molecules30153252",
         "year": "2025"
       },
       {
@@ -136,9 +177,17 @@
         "type": "세포 실험",
         "url": "https://doi.org/10.3390/antiox14040413",
         "year": "2025"
+      },
+      {
+        "journal": "Allergies",
+        "note": "건강한 성인 27명에게 4주간 비파잎 보충제나 위약을 준 소규모 시험으로, 비염 관련 설문과 피부 수분 손실 일부 지표에서 차이를 보고했지만 규모가 작다.",
+        "title": "Effect of Eriobotrya japonica Leaf Supplements on Allergic Rhinitis Symptoms and Skin Conditions in Healthy Adults: A Randomized, Double-Blind, Placebo-Controlled Study",
+        "type": "사람 대상",
+        "url": "https://doi.org/10.3390/allergies3040013",
+        "year": "2023"
       }
     ],
-    "summary": "최근 비파잎 연구는 대부분 시험관·세포 실험이나 동물(제브라피시 등) 실험 단계이며, 2025년 리뷰가 민간 쓰임·성분·실험 결과를 정리했다. 이번 조사에서 사람을 대상으로 한 최근 연구는 확인하지 못했다."
+    "summary": "최근 비파잎 연구는 대부분 시험관·세포 실험이나 동물 실험 단계이며, 2025년에 나온 두 편의 리뷰가 민간 쓰임·성분·실험 결과를 정리했다. 사람 대상 연구로는 건강한 성인 27명에게 4주간 비파잎 보충제를 준 2023년 소규모 무작위 대조 시험이 있으나, 규모가 작아 효과를 단정할 수 있는 수준은 아니다."
   },
   "name": "비파잎",
   "st": "limit",
@@ -155,5 +204,5 @@
     ],
     "text": "비파나무 잎은 예로부터 폐의 열을 내리고 기침과 가래를 가라앉히며 위를 돕는다고 전해져, 기관지염·구역·딸꾹질·부기 등에 잎을 달여 마셨다고 한다. 대한민국약전에도 '비파엽'이라는 한약재로 실려 있다."
   },
-  "updatedAt": 1795510263744
+  "updatedAt": 1796979601412
 }

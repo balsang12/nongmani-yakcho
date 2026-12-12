@@ -32,7 +32,7 @@
       "q": "꽃은 언제 피나요?"
     },
     {
-      "a": "구멍 난 비닐에 담아 냉장(0~2℃ 가까이)하면 2주 이상 간다. 연구에서 2℃ 보관 잎은 약 26일, 상온 보관 잎은 3~5일 만에 상품성을 잃었다.",
+      "a": "구멍 난 비닐에 담아 0~2℃ 가까이 냉장하면 2주 이상 갑니다. 연구에서 2℃ 보관 잎은 약 26일, 상온 보관 잎은 3~5일 만에 상품성을 잃었습니다.",
       "q": "왕고들빼기는 어떻게 보관하나요?"
     }
   ],
@@ -79,6 +79,10 @@
       {
         "title": "고채(왕고들빼기) 생육특성과 식용방법 (한국자원식물학회지 9(1), 1996)",
         "url": "https://koreascience.kr/article/JAKO199611920278239.page?lang=ko"
+      },
+      {
+        "title": "한국 자생 왕고들빼기속 식물의 염색체 연구 (경북대·국립수목원, 2009)",
+        "url": "https://koreascience.kr/article/JAKO200910103461844.pdf"
       }
     ],
     "store": "물러지기 쉬우므로 숨구멍이 난 포장(미세천공 필름)에 담아 0~2℃ 가까이 냉장하는 것이 좋다. 재배 잎 연구에서 2℃에서는 약 26일, 8℃에서는 약 2주, 상온(20℃)에서는 3~5일 정도 상품성이 유지됐다.",
@@ -115,6 +119,14 @@
     "papers": [
       {
         "journal": "Natural Product Research",
+        "note": "새 화합물 3가지를 분리해 면역세포의 염증 신호 물질(NO) 생성을 시험관에서 살폈다.",
+        "title": "Lactucaindicas A-C: three newly identified compounds from Lactuca indica L. that inhibit NO production",
+        "type": "세포 실험",
+        "url": "https://doi.org/10.1080/14786419.2025.2591177",
+        "year": "2026"
+      },
+      {
+        "journal": "Natural Product Research",
         "note": "왕고들빼기의 페놀 성분을 함께 정량하는 분석법을 만들고 품질 지표가 될 성분 후보를 고른 분석 연구다.",
         "title": "Integrated HPLC-DAD and multivariate analysis for exploratory prioritisation of candidate marker compounds in Lactuca indica",
         "type": "기타",
@@ -122,12 +134,12 @@
         "year": "2026"
       },
       {
-        "journal": "Natural Product Research",
-        "note": "새 화합물 3가지를 분리해 면역세포의 염증 신호 물질(NO) 생성을 시험관에서 살폈다.",
-        "title": "Lactucaindicas A-C: three newly identified compounds from Lactuca indica L. that inhibit NO production",
+        "journal": "Chemistry & Biodiversity",
+        "note": "왕고들빼기에서 새 화합물 4가지를 분리해 염증 신호 물질(NO) 생성 억제 여부를 실험실에서 살폈다.",
+        "title": "Four New Compounds From Lactuca indica That Inhibit Nitric Oxide Production",
         "type": "세포 실험",
-        "url": "https://doi.org/10.1080/14786419.2025.2591177",
-        "year": "2026"
+        "url": "https://doi.org/10.1002/cbdv.202502438",
+        "year": "2025"
       },
       {
         "journal": "Fitoterapia",
@@ -144,17 +156,9 @@
         "type": "기타",
         "url": "https://doi.org/10.1016/j.fochx.2023.101031",
         "year": "2023"
-      },
-      {
-        "journal": "Frontiers in Nutrition",
-        "note": "플라보노이드 추출 조건을 비교한 연구로, 부위 가운데 꽃에서 함량과 시험관 항산화 활성이 높게 나왔다고 보고했다.",
-        "title": "Optimization of ultrasonic-assisted extraction of flavonoids from Lactuca indica L. cv. Mengzao and their antioxidant properties",
-        "type": "기타",
-        "url": "https://doi.org/10.3389/fnut.2023.1065662",
-        "year": "2023"
       }
     ],
-    "summary": "최근 연구는 왕고들빼기의 성분 분석과 새 화합물 분리, 세포 수준의 염증 관련 시험이 중심이다. 모두 실험실 단계의 결과이며, 사람 대상 근거는 찾지 못했다."
+    "summary": "최근 연구는 왕고들빼기의 성분 분석(품질 지표 성분, 부위·수확 시기별 성분)과 새 화합물 분리, 면역세포에서 염증 신호 물질(NO) 생성을 살핀 세포 실험이 중심이다. 모두 실험실 단계의 결과이며, 사람 대상 근거는 찾지 못했다."
   },
   "name": "왕고들빼기",
   "st": "ok",
@@ -169,7 +173,7 @@
         "url": "https://koreascience.or.kr/article/JAKO202109960884198.pdf"
       }
     ],
-    "text": "민간에서는 고채, 황고채, 활혈초 같은 이름으로 불렸고, 붓기를 가라앉히거나 열을 내리는 데 썼다고 국내 연구에 소개되어 있다. 동의학에서는 위를 튼튼히 하고 소화를 돕거나 열을 내리는 데 썼다고 전한다."
+    "text": "민간에서는 고채, 황고채, 활혈초 같은 이름으로 불렸고, 붓기를 가라앉히거나 열을 내리는 데 썼다고 국내 연구에 소개되어 있다. 동의학에서는 위를 튼튼히 하고 소화를 돕거나 열을 내리는 데 썼다고 전한다. 옛 쓰임에 대한 소개이며 효능이 확인된 것은 아니다."
   },
-  "updatedAt": 1795553801241
+  "updatedAt": 1797022633753
 }

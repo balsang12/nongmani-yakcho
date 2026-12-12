@@ -144,8 +144,13 @@
   "name": "마카",
   "st": "limit",
   "traditional": {
-    "sources": [],
-    "text": ""
+    "sources": [
+      {
+        "title": "Exploring the chemical and pharmacological variability of Lepidium meyenii: a comprehensive review of the effects of maca (Frontiers in Pharmacology, 2024)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910417/"
+      }
+    ],
+    "text": "마카는 페루 중부 안데스 고원에서 2천 년 넘게 길러 온 작물로, 말린 뿌리는 몇 년씩 보관하며 낮은 지대의 곡식과 바꾸기도 했다고 정리되어 있다. 원주민은 생뿌리가 몸에 해롭다고 여겨 말리거나 삶은 것만 먹었고, 삶은 뿌리와 푸딩·잼을 별미로 먹었다. 17세기 말 기록에는 아이를 갖지 못하는 여성이 먹었다는 이야기가 있으나, 리뷰는 이 쓰임이 입증되지 않았다고 적었다."
   },
-  "updatedAt": 1795207823792
+  "updatedAt": 1796676960000
 }

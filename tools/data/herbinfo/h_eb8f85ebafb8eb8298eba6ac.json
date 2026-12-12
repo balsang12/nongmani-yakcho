@@ -16,6 +16,10 @@
     {
       "a": "곧바로 병원에 가야 한다. 먹고 남은 식물을 가져가면 진단과 치료에 도움이 된다.",
       "q": "잘못 먹었을 때 어떻게 하나요?"
+    },
+    {
+      "a": "자라는 곳부터 봅니다. 전호는 숲 가장자리나 풀밭에 자라고 줄기에 짧은 털이 있지만, 독미나리는 물가·습지에 자라고 줄기가 매끈하며 굵은 땅속줄기 속이 칸칸이 비어 있습니다. 물가에서 난 산형과 풀은 뜯지 않는 것이 안전합니다.",
+      "q": "독미나리와 전호는 어떻게 구별하나요?"
     }
   ],
   "id": {
@@ -92,6 +96,18 @@
     {
       "title": "Hokkaido University - Cicuta virosa",
       "url": "https://hosho.ees.hokudai.ac.jp/tsuyu/top/plt/parsley/cicuta/vir.html"
+    },
+    {
+      "title": "BSBI Species Account - Cicuta virosa",
+      "url": "https://bsbi.org/learn/resources/species-accounts/cicuta-virosa"
+    },
+    {
+      "title": "Naturblick (Museum für Naturkunde Berlin) - Cicuta virosa",
+      "url": "https://naturblick.museumfuernaturkunde.berlin/species/portrait/514?lang=en"
+    },
+    {
+      "title": "Minnesota Wildflowers - Wild Chervil (Anthriscus sylvestris)",
+      "url": "https://www.minnesotawildflowers.info/flower/wild-chervil"
     }
   ],
   "lookalikes": [
@@ -105,12 +121,23 @@
         "미나리는 특유의 향긋한 냄새가 나고, 독미나리는 화학약품 같은 불쾌한 냄새가 난다.",
         "독미나리는 잎자루가 미나리보다 길다."
       ]
+    },
+    {
+      "danger": "무해",
+      "how": "같은 산형과로 잘게 갈라진 잎과 흰 겹산형 꽃이 비슷해 헷갈릴 수 있다. 자라는 곳, 줄기 털, 땅속줄기로 구별하고, 물가에서 난 비슷한 풀은 뜯지 않는다.",
+      "name": "전호",
+      "points": [
+        "전호는 숲 가장자리나 풀밭에 자라고, 독미나리는 물가·습지에 자란다.",
+        "전호 줄기에는 짧은 털이 있고, 독미나리 줄기는 털이 없이 매끈하며 속이 비어 있다.",
+        "독미나리 땅속줄기는 굵고 세로로 자르면 속이 칸막이로 나뉜 빈 방처럼 보인다.",
+        "전호는 5~6월에 꽃이 피고, 독미나리는 그보다 늦은 여름에 핀다."
+      ]
     }
   ],
   "name": "독미나리",
   "st": "ban",
   "toxic": {
-    "lookalike": "미나리",
+    "lookalike": "미나리, 전호",
     "sources": [
       {
         "title": "[이소영의 도시식물 탐색] 사라진 미나리꽝 그리고 습지 (서울신문)",
@@ -131,5 +158,5 @@
     ],
     "text": "식물 전체에 신경계를 공격하는 독성분 시쿠톡신이 있고 뿌리와 땅속줄기에 특히 많다. 먹으면 강한 경련과 호흡곤란이 일어나고 심하면 죽음에 이를 수 있으며, 가축이 먹고 경련과 거품을 물며 죽은 사례도 알려져 있다. 복통이나 구토 같은 이상이 생기면 바로 병원에 가야 한다."
   },
-  "updatedAt": 1795121520579
+  "updatedAt": 1796590279462
 }

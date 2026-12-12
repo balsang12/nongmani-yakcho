@@ -95,6 +95,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Microbes & Immunity 3(4)",
+        "note": "시트랄·플라보노이드 등 레몬그라스 성분의 항균·항산화 작용을 실험 연구 중심으로 정리한 리뷰로, 사람에게 같은 효과가 있다는 근거는 아니다.",
+        "title": "Phytochemical constituents of Cymbopogon citratus and their antimicrobial, antioxidant, and cytoprotective effects: Mechanistic insights and biomedical relevance",
+        "type": "리뷰",
+        "url": "https://doi.org/10.36922/MI025520141",
+        "year": "2026"
+      },
+      {
         "journal": "Plants 14(9)",
         "note": "레몬그라스 정유를 배양한 암세포에 처리하고 컴퓨터 모델로 작용을 살핀 실험실 연구로, 잎을 차로 마시는 것과는 다른 이야기다.",
         "title": "Anticancer Potential of Cymbopogon citratus L. Essential Oil: In Vitro and In Silico Insights into Mitochondrial Dysfunction and Cytotoxicity in Cancer Cells",
@@ -127,13 +135,18 @@
         "year": "2022"
       }
     ],
-    "summary": "2024년 범위 고찰은 정유를 입안·피부에 바른 사람 연구 8건을 모았는데, 규모가 작고 장기 안전성·약물 상호작용은 불확실하다고 했다. 2025년 연구도 정유를 배양 세포에 처리한 실험실 수준이다. 연구는 대부분 레몬그라스 정유(시트랄 성분)와 추출물을 다룬 기초 연구라, 잎을 차나 요리 재료로 먹었을 때의 근거는 아니다. 식약처가 인정한 건강기능식품 원료가 아니며, 리뷰 논문은 임신·수유 중 과량 섭취와 피부 접촉 알레르기에 주의하라고 적고 있다."
+    "summary": "2024년 범위 고찰은 정유를 입안·피부에 바른 사람 연구 8건을 모았는데, 규모가 작고 장기 안전성·약물 상호작용은 불확실하다고 했다. 2025~2026년 연구와 리뷰도 정유·추출물의 세포·미생물 실험 결과를 다룬 실험실 수준이다. 잎을 차나 요리 재료로 먹었을 때의 근거는 아니다. 식약처가 인정한 건강기능식품 원료가 아니며, 리뷰 논문은 임신·수유 중 과량 섭취와 피부 접촉 알레르기에 주의하라고 적고 있다."
   },
   "name": "레몬그라스",
   "st": "ok",
   "traditional": {
-    "sources": [],
-    "text": ""
+    "sources": [
+      {
+        "title": "Memorial Sloan Kettering Cancer Center, About Herbs - Lemongrass",
+        "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lemongrass"
+      }
+    ],
+    "text": "레몬그라스는 동남아시아 요리에서 흔한 향신 재료이고, 말린 잎은 차로 우려 마신다. 민간에서는 잠·불안·소화 불편에 써 왔다고 미국 메모리얼 슬론 케터링 암센터 자료는 소개하지만, 같은 자료는 이런 효과가 주로 동물 실험에서만 확인됐고 사람 연구에서는 레몬그라스 차가 불안이나 수면을 개선하지 못했다고 적었다. 임신 중에는 피하는 것이 좋겠다는 의견도 함께 실었다."
   },
-  "updatedAt": 1795207823792
+  "updatedAt": 1796633372196
 }

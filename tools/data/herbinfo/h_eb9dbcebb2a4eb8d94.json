@@ -134,6 +134,14 @@
         "year": "2026"
       },
       {
+        "journal": "Food Science & Nutrition 13(9)",
+        "note": "라벤더의 리날로올 등 성분과 불안 관련 사람 연구를 정리했고, 보완적 선택지로 가능성은 있으나 질 좋은 시험이 더 필요하다고 결론지었다.",
+        "title": "A Comprehensive Review on Anxiolytic Effect of Lavandula Angustifolia Mill. in Clinical Studies",
+        "type": "리뷰",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12454915/",
+        "year": "2025"
+      },
+      {
         "journal": "European Archives of Psychiatry and Clinical Neuroscience",
         "note": "라벤더 정유 캡슐의 작용과 임상시험 결과를 정리했고, 트림과 가벼운 위장 증상이 이상반응으로 보고되었다.",
         "title": "Silexan in anxiety, depression, and related disorders: pharmacological background and clinical data",
@@ -158,7 +166,7 @@
         "year": "2019"
       }
     ],
-    "summary": "사람 대상 근거는 대부분 표준화한 라벤더 정유 캡슐(실렉산)에서 나왔다. 2023년 메타분석은 무작위 시험 5편에서 불안 점수가 위약보다 낮았다고 보고했고, 2026년 시험은 우울증 환자의 증상별 탐색 분석이다. 2024년 리뷰 저자들은 제조사와 이해관계가 있어 감안해서 읽어야 한다. 꽃차를 마셔서 확인한 근거는 아니며, 식약처 인정 건강기능식품 원료도 아니다."
+    "summary": "사람 대상 근거는 대부분 표준화한 라벤더 정유 캡슐(실렉산)에서 나왔다. 2023년 메타분석은 무작위 시험 5편에서 불안 점수가 위약보다 낮았다고 보고했고, 2025년 리뷰도 가능성은 있지만 질 좋은 시험이 더 필요하다고 정리했다. 2026년 시험은 우울증 환자의 증상별 탐색 분석이다. 2024년 리뷰 저자들은 제조사와 이해관계가 있어 감안해서 읽어야 한다. 꽃차를 마셔서 확인한 근거는 아니며, 식약처 인정 건강기능식품 원료도 아니다."
   },
   "name": "라벤더",
   "st": "ok",
@@ -171,5 +179,5 @@
     ],
     "text": "유럽의약품청(EMA) 약초의약품위원회의 2011년 초안 문서는 라벤더 꽃을 오랜 사용 경험에 근거해 가벼운 정신적 스트레스와 피로를 덜고 잠을 돕는 전통 약초 의약품으로 다루었다. 같은 문서는 임신·수유 중 안전성이 확립되지 않았고 12세 미만에게는 자료 부족으로 권하지 않는다고 적었다."
   },
-  "updatedAt": 1795164510293
+  "updatedAt": 1796633372196
 }
