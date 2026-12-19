@@ -42,8 +42,8 @@
       "q": "천문동은 어떻게 손질하나요?"
     },
     {
-      "a": "식품 원료로 어느 부위를 쓸 수 있는지는 식약처 식품원료 목록에서 확인하지 못했다. 먹을 용도라면 판매처에 식품 원료 여부를 확인한다.",
-      "q": "천문동을 식품으로 먹어도 되나요?"
+      "a": "국내 재배 시험(전북 진안 고랭지)에서는 2년째에 덩이뿌리가 가장 많이 불어나 2년 재배 후 수확이 알맞다고 보았다. 지역과 재배 조건에 따라 달라질 수 있다.",
+      "q": "천문동은 몇 년 키워 캐나요?"
     }
   ],
   "id": {
@@ -54,7 +54,7 @@
     "habitat": "남해안과 서해안, 섬 지역의 바다에서 1km 안팎인 곳에 주로 자라며, 소나무 숲과 덤불 사이에서 많이 보인다. 동해안에서는 확인되지 않았다. 햇빛이 잘 드는 곳에서 덩이뿌리가 더 많이 달린다. 약용으로 많이 캐 가 자생지가 줄었고, 국내 수요는 수입품으로 채우고 있다.",
     "look": {
       "flower": "5~6월에 연한 노란색 작은 꽃이 잎겨드랑이에 1~3송이씩 달린다.",
-      "fruit": "열매는 흰색으로 익고 안에 검은 씨가 1개 들어 있다.",
+      "fruit": "열매는 흰색으로 익고 안에 검은 씨가 1개 들어 있다. 결실기는 8월 무렵이다.",
       "leaf": "잎처럼 보이는 것은 가지가 변한 엽상지로, 1~3개씩 모여 나고 길이 1~2cm의 가는 선형이며 활처럼 굽고 윤기가 있다.",
       "root": "짧은 뿌리줄기에서 방추형 덩이뿌리가 사방으로 퍼진다. 말린 약재는 길이 5~15cm, 지름 5~20mm이고 연한 황갈색~연한 갈색에 반투명하다.",
       "smell": "말린 뿌리에서 약간 특유한 냄새가 난다.",
@@ -82,6 +82,10 @@
       {
         "title": "김대향 외, 천문동 자생지 환경 및 생육 특성, 한국약용작물학회지 11(3), 2003",
         "url": "https://koreascience.or.kr/article/JAKO200303042352319.page?lang=en"
+      },
+      {
+        "title": "김대향 외, 번식방법, 재식밀도, 질소시비량 및 재배년수가 천문동의 생육과 수량에 미치는 영향, 한국약용작물학회지 18(2), 2010",
+        "url": "https://koreascience.kr/article/JAKO201025665647402.pdf"
       },
       {
         "title": "Asparagus cochinchinensis: A review of its botany, traditional uses, phytochemistry, pharmacology, and applications (Frontiers in Pharmacology, 2022)",
@@ -112,7 +116,7 @@
   "lookalikes": [
     {
       "danger": "무해",
-      "how": "같은 비짜루속 식물로 가는 엽상지가 닮았지만, 비짜루는 덩굴이 아니라 곧게 서는 풀이고 어린순을 나물로 먹는다.",
+      "how": "같은 비짜루속 식물(Asparagus schoberioides)로 가는 엽상지가 닮았지만, 비짜루는 덩굴이 아니라 곧게 서는 풀이고 어린순을 나물로 먹는다.",
       "name": "비짜루",
       "points": [
         "천문동은 줄기가 1~2m까지 덩굴로 뻗는다.",
@@ -122,7 +126,7 @@
     },
     {
       "danger": "무해",
-      "how": "이름이 비슷한 다른 식물의 덩이뿌리로, 말린 약재끼리 이름을 혼동하기 쉽다.",
+      "how": "이름이 비슷한 다른 식물(맥문동속 Liriope)의 덩이뿌리로, 말린 약재끼리 이름을 혼동하기 쉽다.",
       "name": "맥문동",
       "points": [
         "천문동 말린 뿌리는 길이 5~15cm, 지름 5~20mm로 크고 반투명하다.",
@@ -142,6 +146,14 @@
         "year": "2025"
       },
       {
+        "journal": "HortScience",
+        "note": "토양 양분, 재배 기간, 심는 방법에 따라 천문동 뿌리의 다당류·사포닌·플라보노이드 함량이 어떻게 달라지는지 본 재배 연구다.",
+        "title": "Effects of Soil Nutrients, Cultivation Duration, and Planting Methods on Polysaccharides, Saponins, and Flavonoids in Asparagus cochinchinensis (Lour.) Merr.",
+        "type": "기타",
+        "url": "https://doi.org/10.21273/HORTSCI18474-25",
+        "year": "2025"
+      },
+      {
         "journal": "Frontiers in Plant Science",
         "note": "천문동을 포함한 비짜루속 25종의 엽록체 유전체를 비교해 종 구별에 쓸 수 있는 표지를 찾은 연구다.",
         "title": "Plastid genome comparison and phylogenetic analyses of the Chinese group of medicinal species and related taxa within Asparagus genus",
@@ -158,14 +170,6 @@
         "year": "2024"
       },
       {
-        "journal": "Frontiers in Microbiology",
-        "note": "천문동 재배지 토양의 세균 군집을 분석한 재배 관련 연구다.",
-        "title": "Integrating metagenomics and culturomics to uncover the soil bacterial community in Asparagus cochinchinensis cultivation",
-        "type": "기타",
-        "url": "https://doi.org/10.3389/fmicb.2024.1467864",
-        "year": "2024"
-      },
-      {
         "journal": "Ecology and Evolution",
         "note": "기후 시나리오별 천문동 재배 적지 변화를 예측하고 성분 함량과 기후의 관계를 살핀 연구다.",
         "title": "Assessment of suitable region of Asparagus cochinchinensis (Lour.) Merr. under different climatic conditions in China by the MaxEnt model and HPLC analysis",
@@ -174,7 +178,7 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 연구는 리뷰, 동물 실험, 재배·분류 연구가 중심이다. 2025년 리뷰는 사포닌과 다당류에 대한 약리 연구를 정리하면서 작용 기전과 임상 근거가 아직 부족하다고 지적했다. 2023년 이후 사람 대상 연구는 찾지 못했다."
+    "summary": "최근 연구는 리뷰, 동물 실험, 재배·분류 연구가 중심이다. 2025년 리뷰는 사포닌과 다당류에 대한 약리 연구를 정리하면서 작용 기전과 임상 근거가 아직 부족하다고 지적했고, 재배 조건과 재배 기간에 따라 뿌리 성분 함량이 달라진다는 재배 연구도 나왔다. 2023년 이후 사람 대상 연구는 찾지 못했다."
   },
   "name": "천문동",
   "st": "limit",
@@ -191,5 +195,5 @@
     ],
     "text": "한방에서는 천문동 뿌리를 성질이 차고 맛이 달면서 약간 쓴 약재로 보고, 끈끈한 가래가 나오는 오래된 기침 등에 써 왔다고 정리돼 있다. 몸이 차고 장이 약해 설사하는 사람에게는 쓰지 않는다고 적고 있다. 옛 문헌에는 천문동 즙으로 빚는 천문동주도 전한다."
   },
-  "updatedAt": 1795726341272
+  "updatedAt": 1797195000000
 }

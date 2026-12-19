@@ -50,7 +50,7 @@
     "eat": "잎을 고기 쌈채소로 먹거나 장아찌·튀김을 하고, 채 썰어 회무침이나 비빔밥에 넣는다.",
     "eng": "Shiso (purple perilla)",
     "family": "꿀풀과",
-    "grade": "",
+    "grade": "잎 색은 품질 차이를 보여 주는 단서다. 2025년 재배 비교 연구에서 양면이 모두 보라색인 형은 잎의 안토시아닌이 더 많았고, 뒷면만 보라색인 형은 수확량이 많았다. 보라색 빛깔을 내는 용도라면 양면이 고르게 짙은 잎을 고른다.",
     "habitat": "중국 원산으로 들깨와 같은 종에 속하는 한해살이풀이며, 우리나라에서는 주로 밭에 심어 기른다. 물빠짐이 나쁜 점토나 너무 메마른 모래땅을 피해 기른다.",
     "look": {
       "flower": "늦여름에 줄기와 가지 끝에 작은 연보라색(품종에 따라 흰색) 입술 모양 꽃이 이삭처럼 달린다.",
@@ -89,6 +89,10 @@
       {
         "title": "GBIF - Perilla frutescens var. crispa (Benth.) Deane ex Bailey",
         "url": "https://www.gbif.org/species/7733494"
+      },
+      {
+        "title": "Plants(2025) - 차조기 두 유형의 수량·품질 비교",
+        "url": "https://doi.org/10.3390/plants14101486"
       }
     ],
     "store": "생잎은 마르지 않게 키친타월로 싸서 밀폐해 냉장하고 빨리 쓴다. 말린 잎은 습기와 빛을 피해 밀폐 보관한다.",
@@ -131,6 +135,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Nutrients",
+        "note": "인지 기능이 떨어진 성인 100명이 12주 동안 차조기 잎 추출물 500mg을 먹은 시험에서 인지 점수가 가짜약보다 더 나아졌으나, 저자 3명이 원료 공급 회사 소속이다.",
+        "title": "Efficacy and Safety of Standardized Ethanol Extract of Purple Perilla (Perilla frutescens Britton var. acuta Kudo) Leaves in Cognitive Impairment: A Randomized, Double-Blind, Placebo-Controlled Clinical Trial",
+        "type": "사람 대상",
+        "url": "https://doi.org/10.3390/nu18060960",
+        "year": "2026"
+      },
+      {
         "journal": "Foods",
         "note": "들깨속(차조기 포함) 식물의 성분·약리 연구와 식품 이용을 정리한 리뷰로, 페릴라케톤의 폐 독성 위험 때문에 잎 섭취 안전량을 하루 5g 이하로 추정했다.",
         "title": "Comprehensive Review of Perilla frutescens: Chemical Composition, Pharmacological Mechanisms, and Industrial Applications in Food and Health Products",
@@ -163,7 +175,7 @@
         "year": "2023"
       }
     ],
-    "summary": "차조기 잎의 향 성분은 페릴알데하이드·페릴라케톤 등 정유이며, 국내 수집종은 페릴알데하이드형과 페릴라케톤형이 대부분을 차지한다는 보고가 있다. 최근 연구는 주로 세포·동물 실험 수준이고, 2025년 리뷰는 페릴라케톤이 폐에 독성을 낼 수 있어 잎 섭취량을 하루 5g 이하로 추정하는 등 용량 관리가 필요하다고 정리했다."
+    "summary": "차조기 잎의 향 성분은 페릴알데하이드·페릴라케톤 등 정유이며, 연구는 대부분 세포·동물 실험 수준이다. 2026년 국내 무작위 대조 시험(100명, 12주)에서는 잎 추출물을 먹은 무리의 인지 점수가 더 올랐지만, 한 번의 시험이고 원료 회사가 참여했으며 잎을 음식으로 먹는 것과는 다르다. 2025년 리뷰는 페릴라케톤이 폐에 독성을 낼 수 있어 잎 섭취량을 하루 5g 이하로 추정하는 등 용량 관리가 필요하다고 정리했다."
   },
   "name": "차조기",
   "st": "ok",
@@ -180,5 +192,5 @@
     ],
     "text": "보라색 잎을 가진 차조기의 잎과 연한 줄기 끝을 말린 것을 한약재 '자소엽(紫蘇葉)'이라 부른다. 맛은 맵고 성질은 따뜻하며, 전통적으로 찬 기운으로 인한 감기 증상을 풀고 기운의 흐름을 도와 속을 편하게 하며, 생선·게를 먹고 탈이 났을 때 쓰는 약재로 정리되어 있다."
   },
-  "updatedAt": 1795985383217
+  "updatedAt": 1797454224681
 }

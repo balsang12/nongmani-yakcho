@@ -145,6 +145,14 @@
         "year": "2025"
       },
       {
+        "journal": "Acupuncture and Herbal Medicine",
+        "note": "복령의 성분, 장내 미생물과의 관계, 몸속 흡수 과정 등 이미 나온 연구를 모아 정리한 문헌 리뷰로, 새로운 사람 대상 시험은 하지 않았다.",
+        "title": "Poria cocos in traditional Chinese medicine: multifaceted insights",
+        "type": "리뷰",
+        "url": "https://journal.hep.com.cn/ahm/EN/10.1097/HM9.0000000000000178",
+        "year": "2025"
+      },
+      {
         "journal": "Nutrients",
         "note": "불면을 호소하는 21명이 복령 추출물을 먹기 전후의 수면을 비교한 소규모 연구로, 대조군이 없어 결과 해석에 한계가 있다.",
         "title": "Efficacy of Poria Cocos Extract on Sleep Quality Enhancement: A Clinical Perspective with Implications for Functional Foods",
@@ -153,7 +161,7 @@
         "year": "2023"
       }
     ],
-    "summary": "복령의 주요 성분인 다당류와 트리테르페노이드에 대해 항염, 면역 조절, 장내 미생물 변화 등의 작용이 보고됐지만 대부분 세포·동물 실험이다. 사람 대상으로는 수면에 관한 소규모 연구가 있으나 대조군 없는 전후 비교 수준이라, 효과를 말하려면 더 엄격한 임상시험이 필요하다."
+    "summary": "복령의 주요 성분인 다당류와 트리테르페노이드에 대해 항염, 면역 조절, 장내 미생물 변화 등의 작용이 보고됐지만 대부분 세포·동물 실험이다. 2025~2026년에 리뷰 네 편이 이를 정리했다. 사람 대상으로는 수면에 관한 소규모 연구(2023)가 있으나 대조군 없는 전후 비교 수준이라, 효과를 말하려면 더 엄격한 임상시험이 필요하다."
   },
   "name": "복령",
   "st": "limit",
@@ -162,5 +170,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1796028545989
+  "updatedAt": 1797497503986
 }

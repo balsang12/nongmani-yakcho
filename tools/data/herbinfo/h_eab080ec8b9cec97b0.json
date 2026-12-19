@@ -158,6 +158,14 @@
         "year": "2026"
       },
       {
+        "journal": "Vegetos",
+        "note": "가시연의 전분·단백질과 폴리페놀·토코페롤 등 성분, 보고된 작용을 정리하고 부위별 성분 연구가 더 필요하다고 본 문헌 리뷰다.",
+        "title": "Bioactive compounds in Euryale ferox Salisb. and their nutritional and therapeutic actions-a review",
+        "type": "리뷰",
+        "url": "https://www.vegetosindia.org/article/bioactive-compounds-in-euryale-ferox-salisb-and-their-nutritional-and-therapeutic-actions-a-review",
+        "year": "2025"
+      },
+      {
         "journal": "Metabolites",
         "note": "가공 방법이 다른 가시연 씨의 성분 차이를 질량분석으로 비교해 구별할 수 있는지 살핀 성분 분석 연구다.",
         "title": "Profiling and Discrimination of Euryale Ferox Seeds from Different Processing Methods Using Liquid Chromatography High-Resolution Mass Spectrometry Combined with Molecular Networking and Statistical Analysis",
@@ -199,5 +207,5 @@
     ],
     "text": "가시연의 씨는 식품의약품안전처가 관리하는 대한민국약전에 생약 '검인(芡仁)'으로 실려 있다. 중국에서는 씨를 2천 년 가까이 귀한 식품이자 약재로 써 온 '약식동원(藥食同源)' 재료로 소개된다."
   },
-  "updatedAt": 1795942204354
+  "updatedAt": 1797410998650
 }

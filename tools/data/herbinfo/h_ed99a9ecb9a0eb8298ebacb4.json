@@ -5,7 +5,7 @@
   },
   "faq": [
     {
-      "a": "식품 원료로 쓸 수 있는지 먼저 확인이 필요합니다. 식약처가 인정한 것은 특정 업체의 '황칠나무잎·줄기추출물'(건강기능식품 개별인정형 원료, 제2024-40호)이고, 잎·가지 자체의 일반 식품원료 등재 여부는 확인되지 않았습니다.",
+      "a": "뿌리·줄기·잎은 식약처 식품원료 목록에 '제한적 사용 원료'로 올라 있어 식품 원료로 쓸 수 있지만, 제품을 만들 때는 다른 원료와 섞어 50% 미만으로 쓰는 등의 기준이 붙습니다. 수액(황칠)과 열매는 사용 부위에 포함되어 있지 않습니다.",
       "q": "황칠나무 잎이나 가지를 차로 끓여 먹어도 되나요?"
     },
     {
@@ -26,7 +26,7 @@
     }
   ],
   "id": {
-    "eat": "잎과 줄기를 닭과 함께 넣어 백숙으로 끓이거나 달인 물을 차로 마시며, 봄 새순은 장아찌로 담근다.",
+    "eat": "새순과 줄기·가지를 말려 차로 우려 마시거나 가루·환·진액으로 가공해 먹는 방식이 소개되어 있다. 식약처 식품원료 목록에서 황칠나무는 '제한적 사용 원료'(사용 부위: 뿌리·줄기·잎)로 분류되어, 식품을 만들 때는 별도 조건이 없으면 가공 전 원료 무게의 50% 미만으로 다른 원료와 섞어 써야 한다(음료·주류처럼 식물성 원료가 하나뿐인 경우는 예외).",
     "eng": "Korean dendropanax",
     "family": "두릅나무과",
     "grade": "",
@@ -38,8 +38,8 @@
       "smell": "수액(황칠)의 정유 성분은 예로부터 안식향이라 하여 향료로 귀하게 여겨졌다.",
       "stem": "높이 15m까지 자라는 늘푸른나무로 어린 가지는 녹색에 털이 없다. 줄기에 상처를 내면 노란 수액이 나온다."
     },
-    "parts": "잎·줄기(가지), 줄기에서 나오는 노란 수액(황칠). 잎·줄기를 일반 식품 원료로 쓸 수 있는지는 확인이 필요하다(식약처가 개별 인정한 것은 특정 업체의 '황칠나무잎·줄기추출물' 건강기능식품 원료이며, 일반 식품원료 등재 여부는 확인하지 못했다).",
-    "prep": "잎·줄기를 일반 식품 원료로 쓸 수 있는지 확인이 필요한 품목이므로, 확인 전에는 잎·가지를 임의로 달여 먹거나 차로 마시라고 권하지 않는다.",
+    "parts": "뿌리·줄기(가지)·잎. 식약처 식품원료 목록에는 이 세 부위가 '제한적 사용 원료'로 올라 있다. 줄기에서 나오는 노란 수액(황칠)은 주로 천연 도료로 쓴다. 이와 별도로 식약처는 특정 업체의 '황칠나무잎·줄기추출물'을 건강기능식품 개별인정형 원료(제2024-40호)로 인정했다.",
+    "prep": "식품 원료로 쓸 수 있는 부위는 뿌리·줄기·잎이며, 제한적 사용 원료이므로 단독으로 많이 쓰기보다 다른 재료와 섞어 쓰는 기준을 따른다. 수액(황칠)과 열매는 식품원료 목록의 사용 부위에 들어 있지 않으니 먹지 않는다.",
     "sci": "Dendropanax morbiferus H.Lév.",
     "season": {
       "collect": [],
@@ -58,12 +58,20 @@
         "url": "https://nifos.forest.go.kr/kfs/images/data/down/imsan/imsan_05_10.pdf"
       },
       {
+        "title": "국립산림과학원 - 황칠나무 (약용류 임산물 소개)",
+        "url": "https://eng-nifos.forest.go.kr/kfs/images/data/down/imsan/황칠나무.pdf"
+      },
+      {
         "title": "황칠나무(Dendropanax morbifera)의 부정근 유도 및 기내증식조건 (식물생명공학회지, 2009)",
-        "url": "https://koreascience.or.kr/article/JAKO200903538424665.pdf"
+        "url": "https://koreascience.kr/article/JAKO200903538424665.pdf"
       },
       {
         "title": "식품안전나라 - 황칠나무잎·줄기추출물(㈜휴온스엔, 제2024-40호)",
         "url": "https://www.foodsafetykorea.go.kr/portal/board/boardDetail.do?menu_grp=MENU_NEW01&menu_no=2660&bbs_no=bbs987&nticmatr_yn=N&bbs_type_cd=01&ans_yn=N&ntctxt_no=1102288"
+      },
+      {
+        "title": "식품안전나라 식품공전 - 식품원료 판단기준(제한적 사용 원료 사용기준)",
+        "url": "https://www.foodsafetykorea.go.kr/popup/safefoodlife/food/foodRvlv/foodRvlvDetail.do?rvlv_no=9"
       }
     ],
     "store": "",
@@ -113,11 +121,19 @@
   "modern": {
     "papers": [
       {
+        "journal": "Journal of Ethnopharmacology",
+        "note": "황칠나무를 포함한 황칠나무속 식물의 식물학·전통적 쓰임·성분·약리·품질관리 연구를 폭넓게 정리한 리뷰로, 품질 기준이 아직 마련되지 않았다고 짚었다.",
+        "title": "The genus Dendropanax (Araliaceae): A comprehensive review of the botany, traditional uses, phytochemistry, pharmacology, quality control, and economic importance",
+        "type": "리뷰",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43025718",
+        "year": "2026"
+      },
+      {
         "journal": "Nutrients",
         "note": "잎 추출 분획을 알코올에 노출된 간세포와 급성 알코올 간 손상 생쥐에 써 보니 산화 스트레스 지표와 간 수치가 낮아졌다고 보고한 세포·동물 연구다.",
         "title": "Dietary Polyphenols from Dendropanax morbifera Leaves Ameliorate Alcohol-Induced Liver Injury Through Regulation of Oxidative Stress and Nrf2 Signaling",
         "type": "동물 실험",
-        "url": "https://mdpi-res.com/d_attachment/nutrients/nutrients-18-01902/article_deploy/nutrients-18-01902.pdf",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13306125/",
         "year": "2026"
       },
       {
@@ -133,15 +149,7 @@
         "note": "주관적 인지 저하를 느끼는 성인 85명을 12주간 추출물군과 위약군으로 나눠 비교했으며, 추출물군에서 주의력·기억력 검사 점수가 더 좋아졌고 이상반응은 보고되지 않았다.",
         "title": "The effects of Dendropanax morbiferus on cognitive function and cerebral cortical thickness: A randomized, double-blind, placebo-controlled trial",
         "type": "사람 대상",
-        "url": "https://pure.ewha.ac.kr/en/publications/the-effects-of-dendropanax-morbiferus-on-cognitive-function-and-c/",
-        "year": "2025"
-      },
-      {
-        "journal": "Current Issues in Molecular Biology",
-        "note": "황칠나무에서 얻은 성분 덴드로판옥사이드를 사람 피부 세포 배양에 처리해 콜라겐 분해·염증 지표 변화를 본 세포 실험이다.",
-        "title": "Evaluation of the Antiaging Potential of the Dendropanax morbiferus-Derived Compound Dendropanoxide in TNF-α-Stimulated Human Dermal Fibroblasts",
-        "type": "세포 실험",
-        "url": "https://doi.org/10.3390/cimb47030188",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40170385/",
         "year": "2025"
       },
       {
@@ -153,7 +161,7 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 연구는 대부분 세포·동물 실험과 그 결과를 묶은 리뷰이며, 잎 추출물의 항산화·간 보호·피부 관련 작용 등이 실험실 수준에서 보고되었다. 사람 대상으로는 주관적 인지 저하를 느끼는 성인 85명에게 12주간 추출물을 먹인 무작위 대조시험 1건이 확인되었으나, 규모가 작아 근거는 아직 제한적이다."
+    "summary": "최근 연구는 대부분 세포·동물 실험과 그 결과를 묶은 리뷰이며, 잎 추출물의 항산화·간 보호·피부 관련 작용 등이 실험실 수준에서 보고되었다. 사람 대상으로는 주관적 인지 저하를 느끼는 성인 85명에게 12주간 잎 추출물을 먹인 무작위 대조시험 1건이 확인되었으나 규모가 작고, 2026년 리뷰도 품질 기준이 아직 없다고 지적해 근거는 제한적이다."
   },
   "name": "황칠나무",
   "st": "limit",
@@ -174,5 +182,5 @@
     ],
     "text": "황칠나무 줄기에 상처를 내 받은 노란 수액(황칠)은 투명한 금빛 천연 도료로, 예로부터 갑옷과 왕실 물품 등 목공예·금속·가죽·종이에 칠하는 데 써 왔다. 민간에서는 잎·뿌리·씨앗·줄기를 여러 질환에 쓰는 약재로 이용해 왔다고 학술 문헌에 정리되어 있다."
   },
-  "updatedAt": 1795812759301
+  "updatedAt": 1797281664376
 }

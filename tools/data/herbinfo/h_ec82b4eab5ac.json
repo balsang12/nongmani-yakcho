@@ -14,20 +14,24 @@
     "ki": "杏核仁: 性溫 味甘苦 有毒(一云小毒) / 杏實: 性熱 味酸 有毒",
     "kiKo": "살구씨는 성질이 따뜻하고 맛은 달고 쓰며 독이 있다(조금 있다고도 함). 살구 열매는 성질이 뜨겁고 맛이 시며 독이 있다.",
     "old": "",
-    "orig": "",
+    "orig": "杏核仁: 性溫, 味甘苦, 有毒(一云小毒). 主咳逆上氣, 療肺氣喘促, 解肌出汗, 殺狗毒. / 杏實: 性熱, 味酸, 有毒. 不可多食, 損神, 傷筋骨.",
     "sources": [
       {
         "title": "東醫寶鑑 單方에 관한 연구 (김대식·윤창열, 大田大學校 韓醫學硏究所 論文集 16(2), 2007)",
         "url": "https://koreascience.kr/article/JAKO200727742023441.pdf"
       }
     ],
-    "verified": false,
+    "verified": true,
     "warn": "동의보감도 살구씨(행핵인)에 독이 있다고 적었고, 씨가 두 알 든 것은 특히 해롭다고 했다. 살구 열매도 많이 먹지 말라고 경고했다. 현대 식품 안전 기준으로도 살구씨는 식품으로 먹지 않는다."
   },
   "faq": [
     {
       "a": "아니요, 살구씨는 날로 먹지 마세요. 살구씨에는 시안배당체가 많아 식품으로 먹으면 안 되고 약용으로만 써야 한다고 알려져 있으며, 살구씨를 먹고 시안 중독이 생긴 사례도 보고되어 있습니다.",
       "q": "살구씨를 먹어도 되나요?"
+    },
+    {
+      "a": "주황빛 도는 황금색으로 고르게 물들고 껍질이 매끈하며 탄력이 있는 것을 고르세요. 덜 익은 것은 실온에서 익힌 뒤 냉장고에 넣고 3~7일 안에 먹습니다.",
+      "q": "맛있는 살구는 어떻게 고르고 보관하나요?"
     },
     {
       "a": "살구는 4월에 꽃이 피고 초여름인 6~7월에 열매가 익습니다.",
@@ -46,7 +50,7 @@
     "eat": "주로 익은 생과로 먹고, 말린 살구·잼·통조림·넥타 등으로 가공해 먹는다.",
     "eng": "Apricot",
     "family": "장미과",
-    "grade": "",
+    "grade": "노란빛을 지나 주황빛 도는 황금색으로 고르게 물들고, 껍질이 매끈하고 주름이 없으며 손에 쥐었을 때 탄력이 있는 것이 좋다. 푸른빛이 남았거나 지나치게 무르고 쭈글쭈글한 것은 피한다.",
     "habitat": "갈잎 작은키나무로 과수로 널리 심는다. 원산지는 동아시아이며, 국내에서는 중부 이북의 산과 들에 예부터 자라 온 것으로 추정된다.",
     "look": {
       "flower": "4월에 잎보다 먼저 연분홍빛 꽃이 피며 꽃잎은 5장이고 꽃자루가 거의 없다.",
@@ -82,9 +86,21 @@
       {
         "title": "여름철 덜 익은 매실 먹고 두통·어지럼증…원인은 '이것' (뉴시스, 식약처 자료 인용)",
         "url": "https://www.newsis.com/view/NISX20240626_0002788263"
+      },
+      {
+        "title": "North Dakota State University Extension - How to Select and Store Fruit (FN1845)",
+        "url": "https://miv.ext.nodak.edu/agriculture/sites/default/files/2022-05/fn1845.pdf"
+      },
+      {
+        "title": "Utah State University Extension - Shopping for Fruit",
+        "url": "https://extension.usu.edu/fscreate/files/2020-22-staff/Shopping_for_Fruit.pdf"
+      },
+      {
+        "title": "University of Minnesota - Apricots",
+        "url": "https://reallifegoodfood.umn.edu/fruits/apricots"
       }
     ],
-    "store": "",
+    "store": "덜 익은 것은 종이봉투에 담아 실온에서 익힌다. 다 익으면 냉장고에 넣어 3~7일 안에 먹고, 쉽게 멍들므로 눌리지 않게 둔다. 냉장고 안에서는 더 익지 않는다.",
     "taste": "익은 열매는 새콤달콤하다."
   },
   "lookSources": [
@@ -135,6 +151,22 @@
   "modern": {
     "papers": [
       {
+        "journal": "Chemistry & Biodiversity",
+        "note": "살구씨 품종별 성분을 비교했으며, 쓴 씨에서 아미그달린이 5%를 넘어 제대로 처리하지 않고 먹으면 위험할 수 있다고 지적했다.",
+        "title": "Evaluation of Chemical and Nutritional Composition of Different Apricot (Prunus armeniaca L) Seed Varieties",
+        "type": "기타",
+        "url": "https://doi.org/10.1002/cbdv.71952",
+        "year": "2026"
+      },
+      {
+        "journal": "Plants",
+        "note": "살구를 포함한 벚나무속 과일 11가지의 연구를 비교한 리뷰로, 시험관과 동물 실험을 중심으로 정리했다.",
+        "title": "Biological Activity and Potential Health Benefits of Edible Prunus Fruits: A Narrative Review",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3390/plants15121891",
+        "year": "2026"
+      },
+      {
         "journal": "Molecular Nutrition & Food Research",
         "note": "살구 껍질 색과 생리활성 성분 함량의 관계를 정리한 리뷰다.",
         "title": "Fruit Skin Color: A Reliable Tool Revealing the Potential of Bioactive Compounds in Apricots (Prunus armeniaca L.).",
@@ -157,27 +189,11 @@
         "type": "리뷰",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39710033/",
         "year": "2025"
-      },
-      {
-        "journal": "Journal of Ethnopharmacology",
-        "note": "한약재 고행인(쓴 살구씨)의 성분과 약리 연구를 정리한 리뷰다.",
-        "title": "Phytochemistry and pharmacology of Armeniacae semen Amarum: A review.",
-        "type": "리뷰",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/36806484/",
-        "year": "2023"
-      },
-      {
-        "journal": "Food Science and Biotechnology",
-        "note": "살구씨의 특성과 기름 추출, 활용 방법을 정리한 리뷰다.",
-        "title": "Apricot kernel characterization, oil extraction, and its utilization: a review.",
-        "type": "리뷰",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/36778095/",
-        "year": "2023"
       }
     ],
-    "summary": "최근 3년 연구는 살구씨(행인)의 성분·약리 리뷰, 살구 과실의 생리활성 성분 리뷰, 살구씨 단백질·기름의 식품 이용 리뷰가 많다. 사람 관련 자료로는 살구씨를 먹고 급성 시안 중독이 생긴 사례 보고가 있으며, 과실의 건강 효과를 확인한 임상시험은 이번 검색에서 찾지 못했다."
+    "summary": "최근 연구는 살구 과실의 색소와 생리활성 성분 리뷰, 벚나무속 과일 비교 리뷰(2026), 살구씨 성분 분석이 많고 근거는 대부분 성분 분석과 시험관·동물 실험이다. 2026년 씨앗 분석에서는 쓴 살구씨의 아미그달린이 5%를 넘었고, 씨를 먹고 급성 시안 중독이 생긴 소아 사례도 보고되어 씨를 먹지 말아야 할 이유를 보여 준다. 과실의 건강 효과를 확인한 임상시험은 이번 검색에서 찾지 못했다."
   },
   "name": "살구",
   "st": "caution",
-  "updatedAt": 1795899094844
+  "updatedAt": 1797367924581
 }

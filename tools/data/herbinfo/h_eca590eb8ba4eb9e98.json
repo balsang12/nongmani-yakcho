@@ -48,7 +48,7 @@
       "leaf": "잎이 얇고 윤기가 없으며, 꽃필 무렵 잎의 위쪽 절반이나 잎 전체가 흰색 또는 연분홍색으로 변한다. 잎맥은 5~7쌍이다.",
       "stem": "덩굴 줄기를 잘라 보면 가운데 골속이 갈색이고 계단(사다리)처럼 칸이 져 있다."
     },
-    "parts": "열매",
+    "parts": "열매. 식약처 식품원료 목록을 가나다순으로 조회했을 때 다래나무(Actinidia arguta)는 순·줄기·열매·수액이 올라 있으나 '쥐다래'라는 이름의 항목은 찾지 못했으므로, 판매 전 식품안전나라에서 확인이 필요하다.",
     "prep": "따로 독성 손질은 필요 없다. 말랑하게 익은 열매를 씻어 그대로 먹는다. 덜 익어 단단하면 실온에 두어 무르게 익힌다.",
     "sci": "Actinidia kolomikta",
     "season": {
@@ -80,6 +80,10 @@
       {
         "title": "광덕산 쥐다래 자생지의 생태적 특성과 관상수로의 배식기법 (인간식물환경학회지 2008)",
         "url": "https://db.koreascholar.com/Article/Detail/283520"
+      },
+      {
+        "title": "식품안전나라 식품원료 목록 - 다래나무(Actinidia arguta) 순·줄기·열매·수액 '가능'",
+        "url": "https://www.foodsafetykorea.go.kr/portal/safefoodlife/foodMeterial/foodMeterialDB.do?menu_no=2966&menu_grp=MENU_NEW04&page=296"
       }
     ],
     "store": "쉽게 물러 터지므로 수확 후 바로 낱개로 싸서 냉장한다. 다래류 기준으로 3℃ 안팎에서 약 4주, 5℃에서 약 2주 품질이 유지되고 2℃ 이하는 저온 피해가 날 수 있다.",
@@ -185,5 +189,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1795855772988
+  "updatedAt": 1797324714758
 }

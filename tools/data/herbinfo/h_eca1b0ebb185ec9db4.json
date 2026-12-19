@@ -1,24 +1,32 @@
 {
   "by": "auto",
   "classic": {
-    "book": "동의보감 탕액편",
-    "bu": "풀(草部)",
+    "book": "본초강목",
+    "bu": "초부 습초류(草之四), 대계·소계(大薊·小薊) 항목",
     "easy": [
-      "동의보감 탕액편 풀(草部)에 대계(大薊, 항가ᄉᆡ)와 나란히 소계(小薊)가 '조방가ᄉᆡ'라는 우리말 이름으로 실려 있다. 이번에는 향명 전사본으로만 확인했고, 본문 원문은 아직 대조하지 못했다."
+      "소계 뿌리는 정과 피를 기르고 지킨다고 적었다.",
+      "묵은 피를 깨뜨리고 새 피가 생기게 한다고 적었다.",
+      "갑자기 쏟아지는 하혈, 칼에 다친 상처의 출혈, 피를 토할 때 즙을 짜서 따뜻하게 먹는다고 적었다.",
+      "싹은 나물로 먹어 풍열을 없애고 여름철 열로 답답한 데 쓴다고 적었다.",
+      "『동의보감』 탕액편 풀 부에도 소계가 '조방가ᄉᆡ'라는 우리말 이름으로 실려 있다(이번에는 향명 전사본으로만 확인)."
     ],
     "han": "小薊",
     "has": true,
-    "ki": "",
-    "kiKo": "",
+    "ki": "甘，溫，無毒。大明曰︰涼。",
+    "kiKo": "맛은 달고 성질은 따뜻하며 독이 없다고 했고, 대명(일화자)은 서늘하다고 했다.",
     "old": "조방가ᄉᆡ",
-    "orig": "",
+    "orig": "小薊根 … 養精保血。破宿血，生新血，暴下血血崩，金瘡出血，嘔血等，絞取汁溫服。",
     "sources": [
+      {
+        "title": "위키문헌, 本草綱目/草之四 (大薊·小薊)",
+        "url": "https://zh.wikisource.org/wiki/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE/%E8%8D%89%E4%B9%8B%E5%9B%9B"
+      },
       {
         "title": "어듸메, 동의보감 탕액편 향명 전사본 (小薊 조방가ᄉᆡ)",
         "url": "https://akorn.bab2min.pe.kr/doc/270?p=6"
       }
     ],
-    "verified": false,
+    "verified": true,
     "warn": ""
   },
   "faq": [
@@ -29,6 +37,10 @@
     {
       "a": "조뱅이는 키가 25~50cm로 작고 잎이 갈라지지 않은 긴 타원형입니다. 엉겅퀴는 50~100cm로 크고 잎이 깃 모양으로 깊게 갈라지며 가시가 억셉니다.",
       "q": "조뱅이와 엉겅퀴는 어떻게 구별하나요?"
+    },
+    {
+      "a": "아닙니다. 소계는 조뱅이, 대계는 엉겅퀴를 말린 약재로 서로 다릅니다. 약재 시장에서 둘이 섞이는 일이 있어 DNA로 가려내는 방법이 연구되고 있습니다.",
+      "q": "약재 '소계'와 '대계'는 같은 것인가요?"
     },
     {
       "a": "연한 어린순만 골라 씻은 뒤 끓는 물에 데쳐 찬물에 헹궈 무칩니다. 잎 가장자리에 가시 같은 털이 있으니 억센 잎은 빼는 것이 좋습니다.",
@@ -102,12 +114,16 @@
     {
       "title": "위키백과 — 방가지똥",
       "url": "https://ko.wikipedia.org/wiki/%EB%B0%A9%EA%B0%80%EC%A7%80%EB%98%A5"
+    },
+    {
+      "title": "한국한의학연구원, DNA 바코드 분석을 통한 소계(小薊) 및 대계(大薊) 기원식물 감별 (2013)",
+      "url": "https://koreascience.kr/article/JAKO201317748766501.page?lang=ko"
     }
   ],
   "lookalikes": [
     {
       "danger": "무해",
-      "how": "엉겅퀴(국화과 엉겅퀴속)는 자주색 꽃과 가시 있는 잎이 비슷해 헷갈리지만, 독초가 아니며 어린순은 나물로도 먹는다. 한약명도 엉겅퀴는 대계(大薊), 조뱅이는 소계(小薊)로 따로 부른다.",
+      "how": "엉겅퀴(국화과 엉겅퀴속)는 자주색 꽃과 가시 있는 잎이 비슷해 헷갈리지만, 독초가 아니며 어린순은 나물로도 먹는다. 한약명도 엉겅퀴는 대계(大薊), 조뱅이는 소계(小薊)로 따로 부르며, 약재 시장에서 둘이 섞이는 일이 있어 DNA로 구별하는 연구도 있다.",
       "name": "엉겅퀴",
       "points": [
         "키: 조뱅이는 25~50cm로 작고, 엉겅퀴는 50~100cm로 크다.",
@@ -142,6 +158,30 @@
   "modern": {
     "papers": [
       {
+        "journal": "Fish & Shellfish Immunology",
+        "note": "조뱅이 추출물을 세균에 감염된 큰입배스에 먹여 염증·항산화 지표와 병 저항성의 변화를 살핀 양식어류 실험이다.",
+        "title": "The extract of Cirsium setosum exerts antimicrobial activities on largemouth bass infected by Aeromonas veronii via regulating inflammatory and antioxidant responses",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.1016/j.fsi.2026.111394",
+        "year": "2026"
+      },
+      {
+        "journal": "Industrial Crops and Products",
+        "note": "약재 시장의 조뱅이(소계)와 엉겅퀴(대계) 등 혼입품을 DNA 바코드로 빠르게 가려내는 검사법을 만든 연구다.",
+        "title": "Rapid authentication of the medicinal crop Cirsium setosum and discrimination from its adulterants in herbal markets via polymerase chain reaction integrated with a lateral flow assay (PCR-LFA)",
+        "type": "기타",
+        "url": "https://doi.org/10.1016/j.indcrop.2025.120849",
+        "year": "2025"
+      },
+      {
+        "journal": "Pharmaceutics",
+        "note": "조뱅이 물 추출물을 넣은 나노섬유 상처 피복재를 만들어 지혈과 상처 회복에 쓸 수 있는지 실험실에서 살폈다.",
+        "title": "Cirsium setosum Extract-Loaded Hybrid Nanostructured Scaffolds Incorporating a Temperature-Sensitive Polymer for Mechanically Assisted Wound Healing",
+        "type": "기타",
+        "url": "https://doi.org/10.3390/pharmaceutics17050660",
+        "year": "2025"
+      },
+      {
         "journal": "Molecules",
         "note": "엉겅퀴와 조뱅이를 함께 추출해 성분을 분석하고, 토끼에서 출혈 시간과 염증 지표의 변화를 살폈다.",
         "title": "Study on the Compositional Analysis, Extraction Process, and Hemostatic and Anti-Inflammatory Activities of Cirsium japonicum Fisch. ex DC.–Cirsium setosum (Willd.) MB Extracts",
@@ -158,7 +198,7 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 3년 사이 조뱅이(소계, Cirsium setosum)를 다룬 연구로는 엉겅퀴속 식물의 항균 연구를 정리한 2024년 리뷰와, 엉겅퀴(대계)·조뱅이(소계) 혼합 추출물의 지혈·항염 작용을 토끼에서 본 2024년 동물 실험이 확인됐다. 사람 대상 연구는 찾지 못해 근거는 실험실·동물 단계다."
+    "summary": "최근 3년 사이 조뱅이(소계, Cirsium setosum) 연구로는 추출물의 항균·항염 작용을 물고기 감염 모델에서 본 2026년 동물 실험, 약재 시장에서 조뱅이와 엉겅퀴(대계) 등 혼입품을 DNA로 빠르게 가려내는 2025년 판별법 연구, 추출물을 넣은 상처 피복재 개발 연구, 엉겅퀴·조뱅이 혼합 추출물의 지혈·항염 동물 실험, 엉겅퀴속 항균 연구 리뷰가 확인됐다. 사람 대상 연구는 찾지 못해 효능 근거는 실험실·동물 단계에 머문다."
   },
   "name": "조뱅이",
   "st": "ok",
@@ -175,5 +215,5 @@
     ],
     "text": "한국민족문화대백과사전은 조뱅이의 땅 위 부분을 소계(小薊)라는 한약재로 써 왔으며, 피를 멎게 하는 목적으로 소변·대변 출혈이나 코피 등에 썼다고 소개한다. 또 옛 이름 '조방거색'이 『동의보감』의 '조방가시'를 거쳐 '조뱅이'가 되었을 것으로 본다. 국립생물자원관 전통지식 조사 자료에도 조뱅이가 소계라는 생약명으로 실려 있다."
   },
-  "updatedAt": 1795683015214
+  "updatedAt": 1797152257260
 }

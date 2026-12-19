@@ -19,6 +19,10 @@
     {
       "a": "줄기나 잎을 자르면 나오는 등황색 즙이 아기 똥 색과 비슷해서 붙은 이름입니다.",
       "q": "애기똥풀이라는 이름은 왜 붙었나요?"
+    },
+    {
+      "a": "의약품용 한약재인지부터 확인하세요. 말려 썰면 잎 모양과 유액 색을 볼 수 없어 다른 풀과 가리기 어려우므로, 원산지와 제조·수입업체 표시가 있는 한약재 유통품이어야 합니다. 식품으로는 사고팔 수 없습니다.",
+      "q": "말린 백굴채를 살 때 무엇을 확인해야 하나요?"
     }
   ],
   "id": {
@@ -36,7 +40,7 @@
     },
     "parts": "약재로 쓰는 부위: 땅 위 부분(전초, 백굴채)(식품 원료로는 쓸 수 없음)",
     "prep": "식품으로 먹거나 팔 수 없고, 한약재로만 쓴다. 등황색 유액에 켈리도닌·프로토핀·켈레리트린·상귀나린 등 알칼로이드가 들어 있다. 먹는 제품을 쓴 뒤 1~6개월 사이에 황달을 동반한 간 손상이 생긴 사례가 유럽에서 여러 건 보고되었다. 나물로 뜯거나 즙을 내어 먹지 말고, 유액이 눈이나 상처에 닿지 않게 한다.",
-    "sci": "Chelidonium majus var. asiaticum (H.Hara) Ohwi",
+    "sci": "Chelidonium majus L. subsp. asiaticum H.Hara",
     "season": {
       "collect": [],
       "flower": [
@@ -70,6 +74,10 @@
       {
         "title": "EMA HMPC(2011) Public statement on Chelidonium majus L., herba",
         "url": "https://ema.europa.eu/en/documents/public-statement/final-public-statement-chelidonium-majus-l-herba_en.pdf"
+      },
+      {
+        "title": "[우리꽃 이야기. 25] 애기똥풀 - 국립수목원에서 만나는 우리꽃 (영상 소개글의 학명)",
+        "url": "https://www.youtube.com/watch?v=gNSRWzwdKCs"
       }
     ],
     "store": "그늘에서 충분히 말려 습기를 피해 밀폐해 보관하고, 어린이 손이 닿지 않는 곳에 둔다.",
@@ -112,15 +120,6 @@
         "매미꽃은 뿌리에서 바로 꽃대가 올라오고 6~7월에 핀다.",
         "애기똥풀은 줄기가 가지를 치며 그 끝에 여러 송이가 모여 핀다."
       ]
-    },
-    {
-      "danger": "주의",
-      "how": "말려 썬 약재는 잎 모양과 유액 색을 볼 수 없어 다른 풀과 구별하기 어렵다.",
-      "name": "수입 백굴채",
-      "points": [
-        "포장의 원산지와 제조·수입업체 표시를 확인한다.",
-        "의약품용 수입 한약재는 수입 단계에서 관능·유해물질 검사를 받으므로, 의약품용 한약재 유통 경로로 구한다."
-      ]
     }
   ],
   "modern": {
@@ -148,6 +147,14 @@
         "type": "기타",
         "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11049761/",
         "year": "2024"
+      },
+      {
+        "journal": "American Journal of Therapeutics",
+        "note": "애기똥풀 캡슐이나 차를 먹은 60대 여성 2명의 간 손상 증례와 앞서 보고된 38건을 정리했고, 대체로 복용을 멈춘 뒤 회복됐다고 했다.",
+        "title": "A Hidden Cause of Hypertransaminasemia: Liver Toxicity Caused by Chelidonium Majus L.: Report of Two Cases of Herb-Induced Liver Injury and Literature Review",
+        "type": "사람 대상",
+        "url": "https://pesquisa.bvsalud.org/portal/resource/es/mdl-38820341",
+        "year": "2024"
       }
     ],
     "summary": "애기똥풀은 90종이 넘는 알칼로이드가 분리되어 항암·항균 작용이 주로 세포 실험에서 연구되지만, 먹는 제품과 관련된 사람의 간 손상 증례가 계속 보고되고 있다. 효능을 뒷받침하는 사람 대상 임상 근거는 부족하다."
@@ -172,5 +179,5 @@
     ],
     "text": "애기똥풀의 땅 위 부분을 백굴채(白屈菜)라 하여 약재로 썼고, 민간에서는 유액을 습진·사마귀에 발랐다. 유럽에서도 고대부터 사마귀·피부병·황달과 간 질환 등에 썼다고 정리되어 있다. 다만 독성 때문에 요즘은 거의 쓰지 않으며, 유럽의약품청(EMA) 전문위원회는 2011년 먹는 용도의 이익보다 간 독성 위험이 크다고 판단했다."
   },
-  "updatedAt": 1796071814711
+  "updatedAt": 1797540697141
 }

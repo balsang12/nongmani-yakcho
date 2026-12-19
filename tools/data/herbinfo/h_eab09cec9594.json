@@ -1,17 +1,26 @@
 {
   "by": "auto",
   "classic": {
-    "book": "",
-    "bu": "",
-    "easy": [],
-    "han": "",
-    "has": false,
-    "ki": "",
-    "kiKo": "",
-    "old": "",
-    "orig": "",
-    "sources": [],
-    "verified": false,
+    "book": "동의보감 탕액편",
+    "bu": "과일(果部)",
+    "easy": [
+      "기운과 힘을 보태고 장과 위를 편하게 하며 배고픔을 덜어 준다고 적었다.",
+      "입맛을 돋우고 걸음을 힘 있게 한다고도 적었다.",
+      "곳곳에 있으며 음력 6~7월에 따서 껍질을 벗겨 먹는다고 했다."
+    ],
+    "han": "榛子",
+    "has": true,
+    "ki": "性平, 味甘, 無毒.",
+    "kiKo": "성질이 고르고(평하고) 맛이 달며 독이 없다고 적었다.",
+    "old": "가얌",
+    "orig": "榛子: 性平, 味甘, 無毒. 益氣力, 寬腸胃, 令人不飢, 開胃健行. 處處有之, 六七月採, 去皮食之. 《本草》",
+    "sources": [
+      {
+        "title": "한국한의학연구원 한의고전명저총서(내손안에 동의보감) - 탕액편 果部 3.31 榛子",
+        "url": "https://app.mediclassics.kr/books/%EB%8F%99%EC%9D%98%EB%B3%B4%EA%B0%90/pages/2391"
+      }
+    ],
+    "verified": true,
     "warn": ""
   },
   "faq": [
@@ -30,13 +39,17 @@
     {
       "a": "총포가 짧은 종 모양(1.5~2.5cm)이면 개암나무, 견과보다 훨씬 긴 대롱 모양(4~5cm)이면 물개암나무입니다.",
       "q": "산에서 본 열매가 개암인지 물개암인지 어떻게 아나요?"
+    },
+    {
+      "a": "썩거나 벌레 먹은 것, 덜 익은 것, 껍데기가 터진 것이 섞이지 않은 고른 알을 고르세요. 국내에는 아직 개암 등급 규격이 없어 눈으로 상태를 확인하는 것이 가장 확실합니다.",
+      "q": "좋은 개암은 어떻게 고르나요?"
     }
   ],
   "id": {
     "eat": "껍데기를 깨 생으로 먹거나 볶아 간식으로 먹는다.",
     "eng": "Siberian filbert (Siberian hazel)",
     "family": "자작나무과",
-    "grade": "",
+    "grade": "국내에는 아직 개암 등급 규격이 없으므로 직접 살펴 고른다. 썩은 것, 벌레 먹은 것, 덜 익은 것, 모양이 비뚤어진 것, 껍데기가 터진 것이 섞이지 않은 고른 알이 좋다. 산에서 딴 개암인지 재배·수입 헤이즐넛인지는 원산지·품종 표시로 확인한다.",
     "habitat": "전국의 산과 들에 자라는 갈잎 떨기나무. 조선 초 지리지에도 경상·전라·경기·충청·강원에서 난다고 적혀 있다.",
     "look": {
       "flower": "3월에 묵은 가지에서 길이 4cm쯤 되는 수꽃 이삭이 2~5개씩 아래로 늘어진다. 한 그루에 암꽃과 수꽃이 함께 핀다.",
@@ -135,6 +148,14 @@
         "year": "2025"
       },
       {
+        "journal": "Frontiers in Plant Science",
+        "note": "개암과 유럽개암나무 교잡종의 생과 두 품종을 비교해 당·유기산·아미노산 등 맛 관련 성분과 관련 유전자 발현 차이를 분석한 연구다.",
+        "title": "Primary metabolomics and transcriptomic techniques were used to explore the regulatory mechanisms that may influence the flavor characteristics of fresh Corylus heterophylla × Corylus avellana",
+        "type": "기타",
+        "url": "https://doi.org/10.3389/fpls.2024.1475242",
+        "year": "2025"
+      },
+      {
         "journal": "Industrial Crops and Products",
         "note": "개암에서 속이 빈 열매(쭉정이)가 생기는 원인을 당 운반 장애로 설명한 재배 생리 연구다.",
         "title": "Obstacles in sugar transportation lead to blank nut formation in hazel (Corylus heterophylla)",
@@ -159,7 +180,7 @@
         "year": "2023"
       }
     ],
-    "summary": "최근 연구는 열매 부산물·수꽃 추출물의 세포·동물 실험과, 빈 열매(쭉정이) 발생 원인 같은 재배 연구가 중심이다. 사람 대상 연구는 찾지 못했으므로 건강 효과는 실험실·동물 단계 근거로 보아야 한다."
+    "summary": "최근 연구는 열매 부산물·수꽃 추출물의 세포·동물 실험과, 빈 열매(쭉정이) 발생 원인이나 생과의 맛 성분 같은 재배·품질 연구가 중심이다. 사람 대상 연구는 찾지 못했으므로 건강 효과는 실험실·동물 단계 근거로 보아야 한다."
   },
   "name": "개암",
   "st": "ok",
@@ -172,5 +193,5 @@
     ],
     "text": "개암은 한자로 진(榛)이라 쓰며, 예부터 과일로 먹었다. 『세종실록지리지』와 『경상도지리지』에는 경상·전라·경기·충청·강원도에서 개암이 난다고 기록돼 있다."
   },
-  "updatedAt": 1795855772988
+  "updatedAt": 1797281699290
 }

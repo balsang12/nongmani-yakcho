@@ -126,6 +126,22 @@
   "modern": {
     "papers": [
       {
+        "journal": "Journal of Food Biochemistry",
+        "note": "꾀꼬리버섯 다당류가 약물(DSS)로 유발한 이차 간 손상 모델에서 염증·산화 지표에 미치는 영향을 살핀 전임상 연구다.",
+        "title": "Polysaccharides From Cantharellus cibarius Fr. Alleviate Inflammation and Oxidative Stress in DSS‐Induced Liver Injury",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.1155/jfbc/5029461",
+        "year": "2026"
+      },
+      {
+        "journal": "Food Bioscience",
+        "note": "꾀꼬리버섯에서 펩타이드 3종을 분리해 장 상피 세포(Caco-2)의 산화 스트레스에 대한 반응을 살폈다.",
+        "title": "Novel antioxidant peptides from Cantharellus cibarius: Isolation, identification and molecular mechanism, and their protective effects against oxidative stress in Caco-2 cells",
+        "type": "세포 실험",
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S2212429225022527",
+        "year": "2026"
+      },
+      {
         "journal": "Environmental Geochemistry and Health",
         "note": "폴란드 숲에서 딴 꾀꼬리버섯의 세슘-137 등 방사성 물질을 재어, 먹었을 때 추정 피폭량과 평생 위험이 낮다고 평가한 조사 연구다.",
         "title": "Evaluation of radioactivity in chanterelle (Cantharellus cibarius) and health implications",
@@ -150,7 +166,7 @@
         "year": "2024"
       }
     ],
-    "summary": "최근 리뷰들은 꾀꼬리버섯의 영양 성분(단백질·무기질·비타민 D 전구체 등)과 다당류·페놀 성분을 정리하며 항산화·항염 등 작용을 소개하지만, 근거는 대부분 시험관·동물 실험이고 사람 대상 임상 연구는 드물다. 2025년 폴란드 연구는 야생 꾀꼬리버섯의 방사성 물질을 재고 섭취에 따른 위험이 낮다고 평가했다. 국내 분포 종의 분류도 아직 정리되는 중이다."
+    "summary": "최근 리뷰들은 꾀꼬리버섯의 영양 성분(단백질·무기질·비타민 D 전구체 등)과 다당류·페놀 성분을 정리했고, 2026년에는 다당류와 펩타이드를 동물·세포에서 살핀 연구가 나왔다. 근거는 대부분 시험관·동물 실험이고 사람 대상 임상 연구는 드물다. 2025년 폴란드 연구는 야생 꾀꼬리버섯의 방사성 물질을 재고 섭취에 따른 위험이 낮다고 평가했다."
   },
   "name": "꾀꼬리버섯",
   "st": "ok",
@@ -163,5 +179,5 @@
     ],
     "text": "『동의보감』 등 고서에서 꾀꼬리버섯 항목은 이번 조사에서 확인하지 못했다. 국제 학술 리뷰들은 꾀꼬리버섯이 유럽·아시아 등지에서 오래전부터 먹는 버섯으로 널리 쓰여 왔다고 소개하지만, 약으로서의 효과가 확인된 것은 아니다."
   },
-  "updatedAt": 1795942204354
+  "updatedAt": 1797410998650
 }

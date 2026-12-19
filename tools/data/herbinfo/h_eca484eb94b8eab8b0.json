@@ -16,7 +16,7 @@
   },
   "faq": [
     {
-      "a": "열매는 7~8월에 붉게 익습니다. 꽃은 그보다 앞선 4~5월에 핍니다.",
+      "a": "열매는 대체로 6~8월에 붉게 익습니다. 국내 연구에서는 익은 열매를 6~7월에 채집했고, 식물지에는 결실기가 7~8월로 적혀 있습니다. 꽃은 4~5월에 핍니다.",
       "q": "줄딸기는 언제 따나요?"
     },
     {
@@ -30,17 +30,21 @@
     {
       "a": "뱀딸기는 노란 꽃이 피는 키 작은 풀이고, 줄딸기는 가시 있는 줄기가 길게 뻗는 나무입니다. 뱀딸기 열매는 딸기처럼 겉에 씨가 박혀 있고 맛이 싱겁습니다.",
       "q": "뱀딸기와 헷갈리지 않나요?"
+    },
+    {
+      "a": "씻지 않은 채 냉장고에 넣고 2~3일 안에 드세요. 산딸기류는 무르기 쉬워서 으깨진 알을 먼저 골라내고, 먹기 직전에 찬물로 살살 헹굽니다.",
+      "q": "줄딸기는 어떻게 보관하나요?"
     }
   ],
   "id": {
     "eat": "익은 열매를 따서 바로 먹거나 잼·파이로 만들어 먹는다.",
     "eng": "",
     "family": "장미과",
-    "grade": "",
+    "grade": "고르게 붉게 익고 알이 뭉개지지 않은 것을 고른다. 으깨지거나 상한 알이 섞이면 옆의 알까지 빨리 상하므로 담긴 통 바닥까지 살펴본다.",
     "habitat": "한반도 전역에 나며 주로 백두대간을 따라 분포한다. 중국 내륙과 일본(혼슈~규슈)에도 자란다.",
     "look": {
-      "flower": "4~5월 전년도 가지에 연한 붉은색(가끔 흰색) 꽃이 피고, 꽃자루와 꽃받침에 가시가 있다.",
-      "fruit": "7~8월에 붉은색으로 익는다.",
+      "flower": "4~5월에 연한 붉은색(가끔 흰색) 꽃이 1개씩 피고, 꽃자루가 3~4cm로 길며 꽃자루와 꽃받침에 가시가 있다.",
+      "fruit": "6~8월에 붉은색으로 익는다. 복분자딸기처럼 검게 변하지 않는다.",
       "leaf": "작은잎 5~9장(흔히 7장)이 깃털처럼 붙은 겹잎이고 작은잎은 달걀 모양이다.",
       "stem": "줄기가 덩굴처럼 옆으로 2m 넘게 뻗으며, 붉은빛이 돌고 흰 가루가 덮인다. 줄기와 잎자루에 샘털은 없다."
     },
@@ -49,6 +53,7 @@
     "sci": "Rubus pungens var. oldhamii (Miq.) Maxim.",
     "season": {
       "collect": [
+        6,
         7,
         8
       ],
@@ -69,9 +74,17 @@
       {
         "title": "Flora of Korea(국립생물자원관 한반도 식물지) - 산딸기속 검색표",
         "url": "https://florakorea.myspecies.info/ko/taxonomy/term/5591"
+      },
+      {
+        "title": "University of Maryland Extension - Storing Garden Fruits and Vegetables (산딸기류)",
+        "url": "https://extension.umd.edu/resource/storing-garden-fruits-and-vegetables"
+      },
+      {
+        "title": "Quantitative Determination of the Triterpenoids and Total Tannin in Korean Rubus species by HPLC (Natural Product Sciences, 2014)",
+        "url": "https://www.koreascience.or.kr/article/JAKO201402852974846.view?orgId=anpor&hide=breadcrumb,journalinfo"
       }
     ],
-    "store": "",
+    "store": "씻지 않은 채 상하거나 으깨진 알을 골라내고 통에 담아 냉장하며 2~3일 안에 먹는다. 씻는 것은 먹기 직전에 한다.",
     "taste": ""
   },
   "lookSources": [
@@ -147,8 +160,17 @@
     }
   ],
   "modern": {
-    "papers": [],
-    "summary": "이번 검색(2026년 11월)에서는 최근 3년 안에 줄딸기(Rubus pungens)를 직접 다룬 논문을 찾지 못했다. 산딸기속 전체의 계통 연구에 표본으로 포함된 정도이며, 사람 대상 연구는 확인되지 않았다."
+    "papers": [
+      {
+        "journal": "Genes",
+        "note": "산딸기속 이배체 종들의 유전 계통을 정리한 연구로, 줄딸기는 가시딸기 등과 같은 무리로 묶였다.",
+        "title": "Phylogeny of the Diploid Species of Rubus (Rosaceae)",
+        "type": "기타",
+        "url": "https://www.mdpi.com/2073-4425/14/6/1152",
+        "year": "2023"
+      }
+    ],
+    "summary": "최근 3년 안에 줄딸기(Rubus pungens var. oldhamii)만을 다룬 논문은 이번 검색(2026년 12월)에서도 찾지 못했다. 2023년 산딸기속 계통 연구에 줄딸기가 포함되어 가시딸기와 한 무리로 묶였다. 건강 효과에 관한 사람 대상 연구는 확인되지 않았다."
   },
   "name": "줄딸기",
   "st": "ok",
@@ -156,5 +178,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1795899094844
+  "updatedAt": 1797367924581
 }

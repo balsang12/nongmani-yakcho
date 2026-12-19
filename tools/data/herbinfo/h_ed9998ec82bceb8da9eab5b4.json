@@ -37,12 +37,12 @@
       "q": "호프와 어떻게 구별하나요?"
     },
     {
-      "a": "장갑을 끼는 것이 좋습니다. 줄기와 잎자루에 아래로 향한 잔가시가 빽빽해 피부가 긁히기 쉽고, 꽃가루는 알레르기나 피부염을 일으킬 수 있습니다.",
-      "q": "맨손으로 만져도 되나요?"
+      "a": "덩굴손이 있는지 보면 됩니다. 가시박은 용수철 같은 덩굴손으로 감고 잎이 어긋나며, 환삼덩굴은 덩굴손 없이 줄기로 감고 잎이 마주납니다.",
+      "q": "가시박과 어떻게 구별하나요?"
     },
     {
-      "a": "7~8월에 연한 황록색 꽃이 핍니다. 수꽃과 암꽃이 다른 그루에 달립니다.",
-      "q": "꽃은 언제 피나요?"
+      "a": "장갑을 끼는 것이 좋습니다. 줄기와 잎자루에 아래로 향한 잔가시가 빽빽해 피부가 긁히기 쉽고, 꽃가루는 알레르기나 피부염을 일으킬 수 있습니다.",
+      "q": "맨손으로 만져도 되나요?"
     }
   ],
   "id": {
@@ -91,7 +91,7 @@
       }
     ],
     "store": "약재(율초)로는 잎이 무성한 여름~가을에 거두어 그늘에서 말린 뒤 잘라 쓴다.",
-    "taste": ""
+    "taste": "한방 고서(동의보감)에는 맛이 달고 성질이 차다고 적혀 있다."
   },
   "lookSources": [
     {
@@ -138,27 +138,27 @@
   "modern": {
     "papers": [
       {
+        "journal": "Cogent Food & Agriculture",
+        "note": "물 추출물과 에탄올 추출물에 들어 있는 성분이 어떻게 다른지 질량분석으로 비교한 성분 분석 연구다.",
+        "title": "Comparative phytochemical analysis of Humulus scandens (Lour.) Merr. ethanol and aqueous extracts using UHPLC-MS/mS combined with feature-based molecular networking",
+        "type": "기타",
+        "url": "https://doi.org/10.1080/23311932.2026.2722443",
+        "year": "2026"
+      },
+      {
+        "journal": "Fitoterapia",
+        "note": "생쥐에 이식한 폐암 모델에서 종양 성장과 전이에 미치는 영향을 살핀 동물 실험으로, 사람에게 적용된 결과는 아니다.",
+        "title": "The potential of Humulus scandens in delaying non-small cell lung cancer: Targeting the PI3K/Akt signaling pathway to inhibit tumor growth and metastasis",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.1016/j.fitote.2026.107312",
+        "year": "2026"
+      },
+      {
         "journal": "Frontiers in Immunology",
         "note": "환삼덩굴 꽃가루 알레르기 환자 93명의 혈청 가운데 69명이 Hum j 1 단백질에 반응했다고 보고한 실험실 연구다.",
         "title": "Characterization of the clinical relevance and hypoallergenic peptides of the newly evidenced major allergen Hum j 1.",
         "type": "기타",
         "url": "https://doi.org/10.3389/fimmu.2025.1588870",
-        "year": "2025"
-      },
-      {
-        "journal": "Journal of Medicinal Food",
-        "note": "생쥐와 미세아교세포에서 물 추출물이 염증 반응 신호를 줄이는지 살폈다.",
-        "title": "Humulus japonicus Water Extract Inhibits Neuroinflammation Through the p38 MAPK Signaling Pathway in a Systemic LPS-Injection Mouse Model.",
-        "type": "동물 실험",
-        "url": "https://doi.org/10.1177/1096620X251369829",
-        "year": "2025"
-      },
-      {
-        "journal": "Molecular Medicine Reports",
-        "note": "늙은 생쥐 등에서 물 추출물이 인지 기능 지표에 주는 영향을 본 동물 실험이다.",
-        "title": "Water extract of Humulus japonicus improves age-related cognitive decline by inhibiting acetylcholinesterase activity and the acetylcholine signaling pathway.",
-        "type": "동물 실험",
-        "url": "https://doi.org/10.3892/mmr.2025.13496",
         "year": "2025"
       },
       {
@@ -178,7 +178,7 @@
         "year": "2023"
       }
     ],
-    "summary": "2014~2023년 국내외 연구 28편을 정리한 종설에 따르면 27편이 세포·동물 실험이고 사람 대상 임상은 1편뿐이어서 근거는 대부분 전임상 단계다. 최근에는 꽃가루 알레르기 원인 단백질(Hum j 1, Hum j 6)을 환자 혈청으로 확인한 연구와, 생쥐에서 신경염증·인지 기능을 살핀 연구가 나왔다."
+    "summary": "2014~2023년 국내외 연구 28편을 정리한 종설에 따르면 27편이 세포·동물 실험이고 사람 대상 임상은 1편뿐이어서 근거는 대부분 전임상 단계다. 2026년에도 추출물 성분 분석과 생쥐 종양 모델 실험 같은 기초 연구가 이어졌고, 꽃가루 알레르기 원인 단백질(Hum j 1, Hum j 6)을 환자 혈청으로 확인한 연구도 나왔다. 사람에게 먹였을 때의 효과를 확인한 연구는 아직 매우 적다."
   },
   "name": "환삼덩굴",
   "st": "limit",
@@ -186,5 +186,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1795683015214
+  "updatedAt": 1797152257260
 }

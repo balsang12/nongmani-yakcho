@@ -14,7 +14,7 @@
       "q": "비자나무와 어떻게 구별하나요?"
     },
     {
-      "a": "바로 병원에 가세요. 먹은 열매나 잎을 가져가면 진단에 도움이 됩니다.",
+      "a": "증상이 없어도 바로 병원에 가세요. 심장 박동에 이상이 생길 수 있습니다. 먹은 열매나 잎을 가져가면 진단에 도움이 됩니다.",
       "q": "잘못 먹었으면 어떻게 하나요?"
     }
   ],
@@ -25,8 +25,9 @@
     "grade": "",
     "habitat": "늘푸른 바늘잎나무로, 우리나라에서는 주로 해발 1,000m 이상 높고 추운 산(설악산·태백산·지리산·한라산 등)에 자생하고, 정원수·조경수로도 많이 심는다. 자라는 속도는 느리지만 수명이 매우 길며, 강원도 두위봉의 주목은 천연기념물로 지정되어 있다.",
     "look": {
+      "flower": "4월에 잎겨드랑이에 꽃잎 없는 작은 꽃이 핀다. 수꽃은 비늘조각 6개, 암꽃은 10개에 싸여 있다.",
       "fruit": "가을에 블루베리 크기의 붉은 컵 모양 살(헛씨껍질)이 익는데, 끝에 구멍이 뚫려 그 안의 씨가 일부 드러나 보인다. 겨울까지 가지에 남는다.",
-      "leaf": "잎은 납작한 줄 모양(길이 약 1.5~2.5cm)으로 가지 양쪽에 깃처럼 늘어서 보이고, 뒷면에 연한 색 띠가 두 줄 있다. 잎이 부드러워 손에 잘 찔리지 않는다.",
+      "leaf": "잎은 납작한 줄 모양(길이 약 1.5~2.5cm)으로 가지 양쪽에 깃처럼 늘어서 보이고, 뒷면에 연한 황록색 띠가 두 줄 있다. 잎이 부드러워 손에 잘 찔리지 않는다.",
       "stem": "줄기 껍질과 굵은 가지가 붉은빛을 띠고, 나무 속도 붉다."
     },
     "parts": "",
@@ -38,7 +39,9 @@
         10,
         11
       ],
-      "flower": []
+      "flower": [
+        4
+      ]
     },
     "sources": [
       {
@@ -56,6 +59,14 @@
       {
         "title": "Purdue University, Toxic plants — Yew (Japanese)",
         "url": "https://ag.purdue.edu/department/arge/PACs/sipac/toxic-plants/yew.html"
+      },
+      {
+        "title": "한국민족문화대백과사전 - 주목",
+        "url": "https://encykorea.aks.ac.kr/Article/E0053236"
+      },
+      {
+        "title": "The Woody Plants of Korea - 주목(Taxus cuspidata)",
+        "url": "https://florakorea.myspecies.info/ko/taxonomy/term/4994"
       }
     ],
     "store": "",
@@ -73,6 +84,10 @@
     {
       "title": "Purdue University, Toxic plants — Yew (Japanese)",
       "url": "https://ag.purdue.edu/department/arge/PACs/sipac/toxic-plants/yew.html"
+    },
+    {
+      "title": "한국민족문화대백과사전 - 개비자나무 (비자나무·주목 구별)",
+      "url": "https://encykorea.aks.ac.kr/Article/E0075123"
     }
   ],
   "lookalikes": [
@@ -84,6 +99,16 @@
         "주목 잎은 부드러워 잘 찔리지 않고, 비자나무 잎은 뻣뻣하고 끝이 뾰족해 손을 찌른다.",
         "주목 열매는 붉은 컵 모양 살 끝에 구멍이 있어 씨가 보이지만, 비자나무 씨는 살이 씨 전체를 감싸 씨가 드러나지 않는다.",
         "비자나무 씨는 꽃가루받이 이듬해 가을에야 익고, 주목 열매는 그해 가을에 붉게 익는다."
+      ]
+    },
+    {
+      "danger": "주의",
+      "how": "중부 이남 숲속에 자라는 키 작은 늘푸른 바늘잎나무로, 잎이 깃처럼 늘어서고 열매가 붉게 익어 주목과 헷갈린다. 잎이 부드러워 찔리지 않는 점도 같아 잎 길이와 뒷면 색을 함께 본다.",
+      "name": "개비자나무",
+      "points": [
+        "주목 잎은 길이 1.5~2.5cm로 짧고, 개비자나무 잎은 4cm 가까이로 더 길다.",
+        "주목 잎 뒷면 띠는 연한 황록색이고, 개비자나무 잎 뒷면 띠는 회백색이다.",
+        "주목 열매는 끝이 뚫린 컵 모양이라 씨가 보이고, 개비자나무 열매는 살이 씨를 감싼 지름 1.7~1.8cm의 둥근 열매다."
       ]
     }
   ],
@@ -99,9 +124,17 @@
       {
         "title": "Michigan State University Extension, Warning: Yews are extremely toxic to livestock",
         "url": "https://www.canr.msu.edu/news/warning_yews_are_extremely_toxic_to_livestock"
+      },
+      {
+        "title": "Journal of Medical Toxicology 2009 - 주목(Taxus cuspidata) 씨 중독 사례 보고",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3550321"
+      },
+      {
+        "title": "European Heart Journal - Case Reports 2019 - 주목속 중독 사례 (붉은 살 외 전 부위 독성)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7047065"
       }
     ],
-    "text": "잎(특히 묵은 잎)과 씨에 탁신(taxine A·B) 계열 알칼로이드가 들어 있다. 탁신은 심장의 전기 신호 전달을 방해해 심장 박동 이상을 일으키며, 위장을 자극하는 성분도 함께 있다. 씨는 깨물면 독이 나온다. 가축이 잎을 먹고 떨림·호흡곤란·구토·설사를 보이거나 증상 없이 갑자기 죽은 사례가 많이 보고되어 있다. 붉은 살 속의 씨와 잎은 절대 먹으면 안 되며, 잘못 먹었으면 바로 병원에 가야 한다."
+    "text": "붉은 살을 뺀 거의 모든 부위, 특히 잎(묵은 잎)과 씨에 탁신(taxine A·B) 계열 알칼로이드가 들어 있다. 탁신은 심장의 전기 신호 전달을 방해해 심장 박동 이상을 일으키며, 위장을 자극하는 성분도 함께 있다. 씨는 깨물면 독이 나온다. 사람이 주목 씨를 씹어 삼킨 뒤 경련과 심한 부정맥이 생긴 사례가 보고되었고, 가축이 잎을 먹고 떨림·호흡곤란을 보이거나 증상 없이 갑자기 죽은 사례도 많다. 효과가 확실한 해독제가 없으므로 잘못 먹었으면 증상이 없어도 바로 병원에 가야 한다. 붉은 살만 먹으려다 씨를 씹기 쉬우므로 열매는 통째로 피한다."
   },
-  "updatedAt": 1796201503676
+  "updatedAt": 1797670252614
 }

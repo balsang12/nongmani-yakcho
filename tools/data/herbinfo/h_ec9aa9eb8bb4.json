@@ -25,7 +25,7 @@
   },
   "faq": [
     {
-      "a": "판매 전 식품원료목록 확인이 필요합니다. 식약처 식품원료목록에서 용담의 사용 가능 여부와 사용부위를 확인한 뒤 판매하세요.",
+      "a": "아니요, 팔 수 없습니다. 농마니에서는 식약처 식품원료로 쓸 수 없는 한약재 전용 품목으로 분류해 식품으로 거래하지 않습니다.",
       "q": "용담은 식품으로 팔 수 있나요?"
     },
     {
@@ -46,7 +46,7 @@
     }
   ],
   "id": {
-    "eat": "말린 뿌리를 달여 쓴맛을 이용하는 한약재로 주로 쓴다. 식품으로 먹는 방법은 식품원료목록 확인 후 정한다.",
+    "eat": "말린 뿌리를 한약재로 쓴다. 식품으로 먹는 품목이 아니다.",
     "eng": "Japanese gentian",
     "family": "용담과",
     "grade": "",
@@ -58,8 +58,8 @@
       "root": "뿌리줄기는 짧고 굵은 수염뿌리가 여러 개 달린다. 말린 뿌리가 한약재 용담이다.",
       "stem": "높이 20~60cm로 곧게 서며, 줄기에 가는 줄 4개가 있다."
     },
-    "parts": "뿌리와 뿌리줄기(한약재 '용담'). 식품원료로 쓸 수 있는지와 사용부위는 판매 전 식품원료목록 확인 필요.",
-    "prep": "뿌리는 맛이 매우 쓰다. 식품으로 판매하거나 가공하기 전에 현행 식품원료목록에서 사용 가능 여부와 사용부위를 먼저 확인한다.",
+    "parts": "뿌리와 뿌리줄기(한약재 '용담'). 식품원료로는 쓸 수 없는 한약재 전용 품목이다.",
+    "prep": "뿌리는 맛이 매우 쓰다. 식품원료로 쓸 수 없으므로 식품으로 손질하거나 가공하지 않는다.",
     "sci": "Gentiana scabra Bunge",
     "season": {
       "collect": [],
@@ -106,6 +106,10 @@
     {
       "title": "Czerwiec et al., Intoxication par vératre (Toxicologie Analytique et Clinique, 2023)",
       "url": "https://www.em-consulte.com/article/1631725"
+    },
+    {
+      "title": "산림청 임산물 자료 - 큰용담(정명: 과남풀)",
+      "url": "https://nfsv.forest.go.kr/kfs/images/data/down/imsan/imsan_06_01.pdf"
     }
   ],
   "lookalikes": [
@@ -135,20 +139,28 @@
   "modern": {
     "papers": [
       {
-        "journal": "Frontiers in Pharmacology",
-        "note": "닭 골절 모델에서 용담 추출물과 일부 분획이 골절 회복 지표와 관련이 있었다고 보고한 동물 실험이다.",
-        "title": "Identification of active metabolites from Gentiana scabra Bunge ethanol-water extract for chicken metatarsal fracture repair",
-        "type": "동물 실험",
-        "url": "https://doi.org/10.3389/fphar.2025.1706754",
-        "year": "2025"
+        "journal": "Frontiers in Plant Science",
+        "note": "야생 관목지, 야생 초지, 재배 밭에서 자란 용담 뿌리를 비교해 자라는 곳에 따라 쓴맛 성분 계열의 구성이 달랐다고 보고했다.",
+        "title": "Metabolome and transcriptome analyses reveal metabolic differences and identify candidate regulatory factors among three habitat types of Gentiana scabra Bunge",
+        "type": "기타",
+        "url": "https://doi.org/10.3389/fpls.2026.1761588",
+        "year": "2026"
       },
       {
-        "journal": "Frontiers in Pharmacology",
-        "note": "44개 시료를 분석해 품질 지표 성분 3가지를 제안했고, 산지별로 함량 차이가 컸다고 보고했다.",
-        "title": "Prediction and quality evaluation of quality markers of Gentiana scabra Bunge. in treatment of liver injury",
+        "journal": "Natural Product Research",
+        "note": "용담 뿌리줄기에서 새 성분 2가지를 분리하고 일부 성분이 대식세포의 염증 지표를 낮췄다고 보고한 세포 실험이다.",
+        "title": "Secoiridoid glycosides from the rhizomes of Gentiana scabra and their anti-inflammatory activities through inactivation of MAPK/ERK/p38 and NF-κB pathways",
         "type": "세포 실험",
-        "url": "https://doi.org/10.3389/fphar.2025.1679981",
-        "year": "2025"
+        "url": "https://doi.org/10.1080/14786419.2026.2645331",
+        "year": "2026"
+      },
+      {
+        "journal": "Chemistry & Biodiversity",
+        "note": "용담, 과남풀 무리 등 약재 용담으로 쓰는 4종을 페놀 성분으로 가려내는 방법을 살핀 분석 연구다.",
+        "title": "Insights Into Phenolic Components of Gentianae Radix Et Rhizoma: Chemotaxonomic Markers Exploring Based on UPLC-Q-TOF-MS Profiling and HPLC Quantification Coupled With Chemometric Analysis, and Anti-Inflammatory Mechanism Digesting Using Network Pharmacology Analysis Approach",
+        "type": "기타",
+        "url": "https://doi.org/10.1002/cbdv.202503342",
+        "year": "2026"
       },
       {
         "journal": "Frontiers in Pharmacology",
@@ -159,15 +171,15 @@
         "year": "2025"
       },
       {
-        "journal": "Frontiers in Bioscience-Landmark",
-        "note": "알코올로 간 손상을 일으킨 생쥐에서 용담 추출물이 간 수치와 염증 지표를 낮췄다고 보고한 동물 실험이다.",
-        "title": "Gentiana Scabra Bge Extract (GSE) Protects Against Alcoholic Liver Disease by Regulating the TLR4/NF-κB Pathway in Mice",
-        "type": "동물 실험",
-        "url": "https://doi.org/10.31083/j.fbl2811309",
-        "year": "2023"
+        "journal": "Frontiers in Pharmacology",
+        "note": "44개 시료를 분석해 품질 지표 성분 3가지를 제안했고, 산지별로 함량 차이가 컸다고 보고했다.",
+        "title": "Prediction and quality evaluation of quality markers of Gentiana scabra Bunge. in treatment of liver injury",
+        "type": "세포 실험",
+        "url": "https://doi.org/10.3389/fphar.2025.1679981",
+        "year": "2025"
       }
     ],
-    "summary": "2023~2025년 연구는 세포·동물 실험이 대부분이다. 2025년 리뷰는 용담 뿌리의 주성분(겐티오피크로사이드 등 이리도이드)의 항염·간 보호 관련 작용을 정리했지만, 근거는 주로 세포·동물 실험에서 나왔다. 사람 대상 최근 연구는 찾지 못했다."
+    "summary": "2025~2026년 연구는 성분 분석과 세포·동물 실험이 대부분이다. 2026년 연구들은 자라는 곳(야생·재배)과 종에 따라 뿌리 성분이 달라진다는 점을 다뤘고, 2025년 리뷰는 주성분인 겐티오피크로사이드 등의 작용을 정리했지만 근거는 주로 전임상 실험이다. 용담 자체의 효과를 확인한 사람 대상 연구는 이번 검색에서 찾지 못했다."
   },
   "name": "용담",
   "st": "hanyak",
@@ -184,5 +196,5 @@
     ],
     "text": "한국민족문화대백과사전은 용담 뿌리를 한약재로 많이 쓰며, 쓴맛이 위액 분비를 도와 위를 튼튼하게 하고 소화를 돕는 데 쓴다고 소개했다. 담즙 분비와 관련해 간·담낭 질환에 쓰기도 한다고 적었다. 조선시대 향명은 관음초(觀音草)였고, 동의보감 탕액편 풀(草部)에는 龍膽이 '과남플'이라는 한글 이름으로 올라 있다."
   },
-  "updatedAt": 1795899094844
+  "updatedAt": 1797367924581
 }

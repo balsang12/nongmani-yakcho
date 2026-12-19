@@ -25,7 +25,7 @@
       "q": "택사와 질경이택사는 같은 식물인가요?"
     },
     {
-      "a": "덩이줄기를 말려 씁니다. 식품 원료로 쓸 수 있는지는 판매 전 식품원료목록 확인이 필요합니다.",
+      "a": "덩이줄기를 말려 한약재로 씁니다. 농마니에서는 식약처 식품원료로 쓸 수 없는 한약재 전용 품목으로 분류해 식품으로 거래하지 않습니다.",
       "q": "택사는 어느 부위를 쓰나요?"
     },
     {
@@ -35,13 +35,17 @@
     {
       "a": "8~9월경에 돌려난 곁가지 끝에 꽃잎 3장인 흰 꽃이 핍니다.",
       "q": "택사 꽃은 언제 피나요?"
+    },
+    {
+      "a": "국내 재배지에서는 첫서리가 내린 뒤인 12월 하순 수확이 수량과 품질이 가장 좋았다는 연구가 있습니다. 거둔 뒤 35~40℃에서 일주일 정도 말립니다.",
+      "q": "택사는 언제 수확하나요?"
     }
   ],
   "id": {
     "eat": "주로 말린 덩이줄기를 한약재로 쓴다.",
     "eng": "",
     "family": "택사과",
-    "grade": "",
+    "grade": "국내 재배 연구에서는 껍질을 벗긴 알맹이가 완전한 흰색이고 광택이 뚜렷한 것을 품질이 좋은 것으로 보았다. 원료 식물이 질경이택사(Alisma orientale)인지 표시를 함께 확인한다.",
     "habitat": "한국·일본·중국 등에 분포하는 여러해살이 물풀로, 논·얕은 물가·습지처럼 물이 고인 곳에서 자란다.",
     "look": {
       "flower": "8~9월에 곁가지 끝마다 흰 꽃이 여러 송이 달린다. 꽃잎 3장, 꽃받침조각 3장, 수술 6개이며 한 꽃에 암술·수술이 함께 있다.",
@@ -49,11 +53,13 @@
       "leaf": "잎은 모두 뿌리에서 나오며 긴 잎자루가 있고, 잎몸은 길이 10~15cm 안팎의 피침형(버들잎꼴)이다.",
       "stem": "잎 사이에서 높이 50cm~1m의 꽃줄기가 올라오고, 곁가지가 마디마다 3개씩 돌려난다."
     },
-    "parts": "한약재 택사(澤瀉)는 덩이줄기를 쓴다. 대한민국약전은 질경이택사(Alisma orientale)의 덩이줄기로 정의하며, 국내 문헌에 따라 택사(A. canaliculatum)의 덩이줄기도 함께 기원으로 적는다. 식품원료 사용 가능 여부는 판매 전 식품원료목록 확인 필요.",
-    "prep": "판매 전 식품원료목록 확인 필요. 한약재 택사는 덩이줄기를 말린 것이며, 중국 문헌에는 소금물·밀기울 등으로 볶는 수치법이 정리돼 있다. 생풀을 날로 먹는 일에 대해서는 확인된 자료가 없으니 식용으로 권하지 않는다.",
+    "parts": "한약재 택사(澤瀉)는 덩이줄기를 쓴다. 대한민국약전은 질경이택사(Alisma orientale)의 덩이줄기로 정의하며, 국내 문헌에 따라 택사(A. canaliculatum)의 덩이줄기도 함께 기원으로 적는다. 식품원료로는 쓸 수 없는 한약재 전용 품목이다.",
+    "prep": "식품원료로 쓸 수 없는 한약재다. 전남 순천 지역 재배 연구에서는 첫서리 뒤 12월 하순에 거둔 덩이줄기를 35~40℃에서 일주일 말리고 껍질을 벗긴 것이 수량과 품질이 좋았다. 중국 문헌에는 소금물·밀기울 등으로 볶는 수치법이 정리돼 있다. 생풀을 나물로 먹지 않는다.",
     "sci": "Alisma canaliculatum A.Braun & C.D.Bouché",
     "season": {
-      "collect": [],
+      "collect": [
+        12
+      ],
       "flower": [
         8,
         9
@@ -79,6 +85,10 @@
       {
         "title": "Pan et al., Botany, traditional uses, phytochemistry, pharmacology, toxicology and processing of Rhizoma alismatis: a review, Frontiers in Pharmacology 2025",
         "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1722483/full"
+      },
+      {
+        "title": "현규환 외, 택사 수량과 품질 향상을 위한 적정 수확시기와 건조 온도, 한국작물학회지 51 (2006)",
+        "url": "https://koreascience.kr/article/JAKO200601919977659.page?lang=ko"
       }
     ],
     "store": "",
@@ -158,6 +168,22 @@
   "modern": {
     "papers": [
       {
+        "journal": "The Journal of Toxicological Sciences",
+        "note": "택사 성분 알리솔 A가 생쥐의 신장 세뇨관 손상과 관련될 수 있다고 보고해 안전한 사용과 품질 관리가 필요하다고 했다.",
+        "title": "Alisol A may induce renal tubular injury accompanied by ERK signaling pathway activation in mice",
+        "type": "동물 실험",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42968291/",
+        "year": "2026"
+      },
+      {
+        "journal": "Frontiers in Pharmacology",
+        "note": "택사 추출물이 아밀로이드 베타를 주입한 생쥐의 기억 저하와 신경세포 손상 지표를 줄였다는 급성 모델 실험으로, 만성 모델에서 더 확인해야 한다고 했다.",
+        "title": "Alismatis Rhizoma prevents AβO-induced neuronal cell death and synaptic loss in Alzheimer’s disease models",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.3389/fphar.2026.1898356",
+        "year": "2026"
+      },
+      {
         "journal": "Frontiers in Pharmacology",
         "note": "택사의 기원식물·성분·약리·독성·수치법을 정리했으며, 약리 근거가 주로 동물·세포 실험이고 독성은 고용량에서 주로 보고됐다고 했다.",
         "title": "Botany, traditional uses, phytochemistry, pharmacology, toxicology and processing of Rhizoma alismatis: a review",
@@ -182,7 +208,7 @@
         "year": "2023"
       }
     ],
-    "summary": "2023~2026년 연구는 대부분 동물·세포 실험이다. 2025년 리뷰는 택사가 정해진 용량 안에서는 뚜렷한 부작용이 없다고 보면서도, 독성은 논란이 있고 대부분 통상 용량을 크게 넘을 때 나타났다고 정리했다. 지방간·폐 염증 모델 생쥐 연구가 있으나 사람 대상 근거는 거의 없다."
+    "summary": "2023~2026년 연구는 대부분 동물·세포 실험이다. 2026년에는 신경세포 손상 모델 연구와 함께, 주성분 알리솔 A가 생쥐 신장에 손상을 줄 수 있다는 독성 연구도 나왔다. 2025년 리뷰는 독성이 주로 통상 용량을 크게 넘을 때 보고됐다고 정리했다. 사람 대상 근거는 거의 없어 전문가와 상의 없이 쓸 재료가 아니다."
   },
   "name": "택사",
   "st": "hanyak",
@@ -195,9 +221,13 @@
       {
         "title": "어듸메, 동의보감 탕액편 향명 전사본 (草部, 澤瀉 ᄉᆈ귀ᄂᆞᄆᆞᆯ 불휘; 전사본 표기는 滭瀉)",
         "url": "https://akorn.bab2min.pe.kr/doc/270?p=5"
+      },
+      {
+        "title": "위키문헌, 本草綱目 草之八 澤瀉",
+        "url": "https://zh.wikisource.org/wiki/本草綱目/草之八"
       }
     ],
-    "text": "국내 문헌은 택사를 질경이택사 또는 택사의 덩이줄기로 소개하고, 성질은 차고 맛은 달면서 담담하다고 적었다. 동의보감 탕액편 풀(草部)에도 澤瀉(ᄉᆈ귀ᄂᆞᄆᆞᆯ 불휘)라는 이름이 올라 있다."
+    "text": "국내 문헌은 택사를 질경이택사 또는 택사의 덩이줄기로 소개하고, 성질은 차고 맛은 달면서 담담하다고 적었다. 동의보감 탕액편 풀(草部)에도 澤瀉(ᄉᆈ귀ᄂᆞᄆᆞᆯ 불휘)라는 이름이 올라 있다. 『본초강목』은 택사의 기운과 맛을 ‘甘, 寒, 無毒’이라 적고, 8월에 뿌리를 캐어 그늘에 말린다는 옛 기록을 함께 옮겨 놓았다."
   },
-  "updatedAt": 1795899094844
+  "updatedAt": 1797367924581
 }

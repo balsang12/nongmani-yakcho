@@ -137,6 +137,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Journal of the Chilean Chemical Society",
+        "note": "자귀나무 등 두 나무의 잎 추출물을 비교한 실험실 연구로, 자귀나무 잎 추출물의 항산화 활성을 시험관과 배양 세포에서 살폈다.",
+        "title": "Exploring alien plants as a source of bioactive molecules",
+        "type": "세포 실험",
+        "url": "https://www.jcchems.com/index.php/JCCHEMS/article/download/3119/734/",
+        "year": "2026"
+      },
+      {
         "journal": "Complementary Medicine Research",
         "note": "자귀나무 껍질과 조구등 물 추출물을 섞어 파킨슨병 모델 세포와 생쥐에서 신경세포 보호 지표를 살핀 전임상 연구다.",
         "title": "Synergistic Neuroprotective Effects of Cortex of Albizia julibrissin Durazzini and Stems and Branches of Uncariae rhynchophylla (Miq.) Miq. in Models of 6-Hydroxydopamine-Induced Parkinson's Disease",
@@ -177,5 +185,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1795942204354
+  "updatedAt": 1797410998650
 }

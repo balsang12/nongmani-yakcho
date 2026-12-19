@@ -161,20 +161,20 @@
         "year": "2025"
       },
       {
+        "journal": "Frontiers in Neurology",
+        "note": "천마와 가스트로딘 등 주요 성분이 신경계에 미치는 작용을 다룬 연구들을 모아 정리한 리뷰다.",
+        "title": "Neuropharmacological effects of Gastrodia elata Blume and its active ingredients",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3389/fneur.2025.1574277",
+        "year": "2025"
+      },
+      {
         "journal": "Frontiers in Chemistry",
         "note": "천마 다당류의 화학 구조와 항산화·면역 조절 등 활성을 다룬 세포·동물 연구를 정리했다.",
         "title": "Research progress of Gastrodia elata Blume polysaccharides: a review of chemical structures and biological activities",
         "type": "리뷰",
         "url": "https://doi.org/10.3389/fchem.2024.1395222",
         "year": "2024"
-      },
-      {
-        "journal": "Food Science (Shipin Kexue)",
-        "note": "천마에 든 생리활성 성분과 그 활성에 관한 연구 동향을 정리했다.",
-        "title": "Research Progress on Bioactive Components in Gastrodia elata Bl. and Their Biological Activity",
-        "type": "리뷰",
-        "url": "https://doi.org/10.7506/spkx1002-6630-20220914-130",
-        "year": "2023"
       }
     ],
     "summary": "최근 천마 연구는 가스트로딘 같은 성분과 다당류의 작용을 정리한 리뷰가 많고, 그 근거는 대부분 세포·동물 실험이다. 사람 대상으로는 2025·2026년에 12주 무작위 위약 대조 시험 두 편이 나와 인지 검사 점수가 위약보다 조금 더 좋아졌다고 보고했으나, 모두 단일 기관의 소규모·단기 연구라 근거 수준은 아직 제한적이다."
@@ -185,5 +185,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1796288025321
+  "updatedAt": 1797713478773
 }

@@ -37,7 +37,7 @@
       "q": "배초향(방아잎)과는 어떻게 구별하나요?"
     },
     {
-      "a": "습기와 빛을 피해 밀폐 용기에 담아 서늘한 곳에 둡니다. 향 성분이 날아가기 쉬우므로 너무 오래 두지 않는 것이 좋습니다. 생잎은 젖은 키친타월에 싸서 냉장하고 며칠 안에 씁니다.",
+      "a": "습기와 빛을 피해 밀폐 용기에 담아 서늘한 곳에 둡니다. 살 때는 뿌리나 흙이 섞이지 않고 입에 넣으면 시원한 느낌이 남는 것을 고르세요. 생잎은 젖은 키친타월에 싸서 냉장하고 며칠 안에 씁니다.",
       "q": "말린 박하는 어떻게 보관하나요?"
     },
     {
@@ -49,7 +49,7 @@
     "eat": "잎을 말려 차로 우려 마시며, 예전에는 어린잎을 나물로 무쳐 먹기도 했다.",
     "eng": "Japanese mint (corn mint)",
     "family": "꿀풀과",
-    "grade": "",
+    "grade": "약재용 박하는 정유가 50g에 0.4mL 이상이고, 뿌리 같은 이물이 2% 이상 섞이지 않아야 한다는 식약처 기준이 있다. 눈으로는 네모진 줄기에 잎이 넉넉히 붙어 있고 뿌리·흙이 없는 것을 고른다. 입에 넣었을 때 시원한 느낌이 남는 것이 박하의 특징이다.",
     "habitat": "전국의 들, 냇가·도랑가, 습지 가장자리, 밭 주변처럼 축축하고 볕이 드는 낮은 곳에 자라며 북부 지방에 더 흔하다. 땅속줄기로 퍼져 무리를 이루고, 뿌리가 얕아 가뭄에 약하다. 정원에서도 많이 기른다.",
     "look": {
       "flower": "7~9월에 흰색 또는 연보라색 작은 꽃이 위쪽 잎겨드랑이마다 빙 둘러 층층이 달린다. 꽃부리는 4~5mm로 작고 수술 4개가 꽃 밖으로 나온다.",
@@ -91,6 +91,10 @@
       {
         "title": "위키백과 - 박하 (형태 보조 자료)",
         "url": "https://ko.wikipedia.org/wiki/%EB%B0%95%ED%95%98"
+      },
+      {
+        "title": "식품의약품안전처 - 박하 성상과 시험 기준(KP 52)",
+        "url": "https://www.mfds.go.kr/files/upload/herbmed/photo_data/KP_52.pdf"
       }
     ],
     "store": "생잎은 젖은 키친타월에 싸서 밀폐해 냉장하고 며칠 안에 쓴다. 말린 것은 습기와 빛을 피해 밀폐 용기에 둔다.",
@@ -143,6 +147,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Journal of Oleo Science",
+        "note": "꿀풀과 6종의 정유를 면역세포에서 비교했더니 박하(Mentha haplocalyx) 정유가 염증 관련 물질을 가장 많이 줄였다고 보고한 실험실 연구다.",
+        "title": "Comparative Anti-Inflammatory Evaluation of Lamiaceae Essential Oils and Mechanistic Insights into Mentha haplocalyx Essential Oil via Network Pharmacology and Molecular Dynamics",
+        "type": "세포 실험",
+        "url": "https://doi.org/10.5650/jos.ess25271",
+        "year": "2026"
+      },
+      {
         "journal": "Food Science & Nutrition",
         "note": "박하 잎 추출물을 먹인 생쥐에서 해열진통제(파라세타몰)로 생긴 간 손상 지표가 덜 올라갔다는 동물 실험으로, 사람에게 적용할 수 있는지는 확인되지 않았다.",
         "title": "Antioxidant and Hepatotoxicity Ameliorative Potential of Mentha canadensis Leaves Against Paracetamol-Induced Hepatic Damage in Mice",
@@ -165,6 +177,14 @@
         "type": "리뷰",
         "url": "https://pubmed.ncbi.nlm.nih.gov/40430512/",
         "year": "2025"
+      },
+      {
+        "journal": "Chinese Medicine",
+        "note": "중국에서 쓰는 박하(Mentha haplocalyx)의 식물 특징, 전통 쓰임, 영양과 성분, 활용을 폭넓게 정리한 리뷰다.",
+        "title": "Mentha haplocalyx Briq. (Mint): a comprehensive review on the botany, traditional uses, nutritional value, phytochemistry, health benefits, and applications",
+        "type": "리뷰",
+        "url": "https://doi.org/10.1186/s13020-024-01037-2",
+        "year": "2024"
       }
     ],
     "summary": "박하(Mentha canadensis)의 주성분은 멘톨·멘톤 등 정유이며, 최근 연구는 대부분 세포·동물 실험 수준이다. 2025년 박하속 정유 리뷰도 건강 효과의 근거가 주로 실험실·동물 연구에서 나왔고 사람 대상 임상 근거는 부족하다고 정리했다. 2025년 체계적 문헌고찰은 박하속 정유(주로 페퍼민트 계열)를 쓴 임상시험 16편에서 복통이 줄었다는 결과가 많았지만 차이가 없던 시험도 있어 더 많은 연구가 필요하다고 보았다. 이는 박하 잎을 먹는 것과는 다른 정유 제품 연구다."
@@ -184,5 +204,5 @@
     ],
     "text": "한국민족문화대백과사전은 박하를 고려 때 이두로 '방하(芳荷)', 조선 시대에는 '영생'이라 불렀고, 고려의 『향약구급방』에 약으로 쓴 기록이 있다고 소개한다. 성질은 서늘하고 맛은 매운 약재로, 전통적으로 소화를 돕고 감기·두통·치통·목 아픔 등에 썼다고 적고 있다. 한약재로는 지상부를 말린 것을 '박하(薄荷)'라 하며, 풍열을 흩고 머리와 눈을 맑게 하는 데 쓴다고 정리되어 있다."
   },
-  "updatedAt": 1795985383217
+  "updatedAt": 1797454224681
 }

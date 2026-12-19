@@ -2,29 +2,30 @@
   "by": "auto",
   "classic": {
     "book": "동의보감 탕액편",
-    "bu": "풀(草部)",
-    "easy": [],
+    "bu": "풀(草部) 하",
+    "easy": [
+      "뭉친 피(어혈)와 피가 막혀 추웠다 더웠다 하는 증상을 없애는 데 쓴다고 적었다.",
+      "소변을 잘 나오게 하고 여러 가지 임증(소변이 시원치 않은 병)에 쓴다고 했다.",
+      "몸에 들어온 열을 내리고, 심한 갈증과 피를 토하거나 코피가 나는 것을 멎게 하는 데 쓴다고 적었다.",
+      "같은 항목 아래에 띠의 꽃(花)과 어린 싹(茅鍼)도 따로 실려 있다."
+    ],
     "han": "茅根",
     "has": true,
-    "ki": "",
-    "kiKo": "",
+    "ki": "性寒一云凉, 味甘, 無毒.",
+    "kiKo": "성질은 차고(서늘하다고도 한다) 맛은 달며 독이 없다.",
     "old": "ᄠᅱᆺ불휘",
-    "orig": "",
+    "orig": "性寒一云凉, 味甘, 無毒. 除瘀血血閉寒熱, 利小便, 下五淋, 除客熱, 止消渴及吐衄血.",
     "sources": [
+      {
+        "title": "한국한의학연구원 내손안에 동의보감 - 탕액편 권3 草部 1.23 茅根",
+        "url": "https://app.mediclassics.kr/books/%EB%8F%99%EC%9D%98%EB%B3%B4%EA%B0%90/pages/2531"
+      },
       {
         "title": "어듸메, 동의보감 탕액편 향명 전사본 (권3 草部)",
         "url": "https://akorn.bab2min.pe.kr/doc/270?p=6"
-      },
-      {
-        "title": "한국민족문화대백과사전, 띠",
-        "url": "https://encykorea.aks.ac.kr/Article/E0017226"
-      },
-      {
-        "title": "한의학고전DB (동의보감 원문, 해당 항목 페이지는 열리지 않음)",
-        "url": "https://mediclassics.kr/books/8"
       }
     ],
-    "verified": false,
+    "verified": true,
     "warn": ""
   },
   "faq": [
@@ -152,6 +153,14 @@
         "year": "2026"
       },
       {
+        "journal": "Chemistry & Biodiversity",
+        "note": "띠 뿌리줄기에서 얻은 다당류 한 분획이 대식세포의 증식과 면역 관련 물질 분비를 늘렸다고 보고한 세포 실험이다.",
+        "title": "Structural Analysis and Immunoenhancing Activity of Polysaccharides Derived From Imperatae rhizoma",
+        "type": "세포 실험",
+        "url": "https://doi.org/10.1002/cbdv.202503698",
+        "year": "2026"
+      },
+      {
         "journal": "Food Science and Human Wellness",
         "note": "띠 뿌리줄기 추출물이 아토피 피부염 생쥐 모델과 피부 세포 실험에서 염증 지표와 피부 증상을 줄였다고 보고한 전임상 연구다.",
         "title": "Imperatae Rhizoma extract alleviates atopic dermatitis through regulating PI3K/AKT/NF-κB signaling pathway and Staphylococcus aureus",
@@ -193,5 +202,5 @@
     ],
     "text": "한국민족문화대백과사전은 띠 뿌리를 열을 내리고 소변을 잘 나오게 하며 피를 멎게 하는 약으로 쓰고, 열로 인한 갈증·코피 같은 출혈·소변이 잘 나오지 않는 데 썼다고 적었다. 잎은 지붕을 이거나 도롱이를 만드는 데 썼다. 동의보감 탕액편 풀(草部)에 茅根이 띠뿌리를 뜻하는 옛 한글 이름과 함께 올라 있다."
   },
-  "updatedAt": 1795899094844
+  "updatedAt": 1797367924581
 }

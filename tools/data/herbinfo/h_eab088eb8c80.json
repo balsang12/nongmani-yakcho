@@ -3,25 +3,29 @@
   "classic": {
     "book": "동의보감 탕액편",
     "bu": "풀(草部)",
-    "easy": [],
+    "easy": [
+      "몹시 목이 마른 증상과 열을 다스리고 입맛을 돋우며, 목이 메거나 딸꾹질하는 데 쓴다고 적었다.",
+      "임신부의 가슴에 열이 있는 데와 이질로 목이 마른 데에도 쓴다고 했다.",
+      "물살을 거슬러 자란 뿌리를 쓰고, 물 위로 떠서 드러난 것은 쓰지 않는다고 했다."
+    ],
     "han": "蘆根",
     "has": true,
-    "ki": "",
-    "kiKo": "",
+    "ki": "性寒, 味甘, 無毒",
+    "kiKo": "성질은 차고 맛은 달며 독이 없다고 했다.",
     "old": "ᄀᆞᆯ불휘",
-    "orig": "",
+    "orig": "性寒, 味甘, 無毒. 主消渴客熱. 開胃, 治噎噦, 療孕婦心熱及痢渴. (항목 첫머리만 옮김)",
     "sources": [
+      {
+        "title": "한국한의학연구원 내손안에 동의보감 - 탕액편 권3 草部 1.111 蘆根",
+        "url": "https://app.mediclassics.kr/books/%EB%8F%99%EC%9D%98%EB%B3%B4%EA%B0%90/pages/2619"
+      },
       {
         "title": "어듸메, 동의보감 탕액편 향명 전사본 (권3 草部)",
         "url": "https://akorn.bab2min.pe.kr/doc/270?p=6"
-      },
-      {
-        "title": "한의학고전DB (동의보감 원문, 해당 항목 페이지는 열리지 않음)",
-        "url": "https://mediclassics.kr/books/8"
       }
     ],
-    "verified": false,
-    "warn": ""
+    "verified": true,
+    "warn": "옛 기록의 쓰임을 소개한 것이며, 오늘날 효능이 확인되었다는 뜻은 아니다."
   },
   "faq": [
     {
@@ -157,6 +161,14 @@
         "year": "2025"
       },
       {
+        "journal": "Communications Biology",
+        "note": "갈대의 유전체를 염색체 수준으로 해독해 진화 과정과 다당류가 만들어지는 과정을 살핀 기초 연구로, 건강 효과를 본 것은 아니다.",
+        "title": "Telomere-to-telomere Phragmites australis reference genome assembly with a B chromosome provides insights into its evolution and polysaccharide biosynthesis",
+        "type": "기타",
+        "url": "https://doi.org/10.1038/s42003-025-07532-y",
+        "year": "2025"
+      },
+      {
         "journal": "Frontiers in Pharmacology",
         "note": "노근이 든 복합 한약 처방의 급성 호흡기 감염 임상시험을 메타분석했으며, 근거 확실성이 낮아 결론을 내리기 어렵다고 했다.",
         "title": "Chinese medicine Phragmites communis (Lu Gen) for acute respiratory tract infections: a systematic review and meta-analysis of randomized controlled trials",
@@ -186,5 +198,5 @@
     ],
     "text": "한국민족문화대백과사전은 갈대 땅속줄기를 한방에서 구역질을 멎게 하는 약(진토제)으로 쓴다고 적었다. 위키백과는 땅속줄기를 노근(蘆根), 줄기를 노경, 잎을 노엽, 꽃을 노화라 부르며 열을 내리고 소변을 잘 나오게 하는 데 썼다고 정리했다. 동의보감 탕액편 풀(草部)에도 蘆根(ᄀᆞᆯ불휘)이라는 이름이 올라 있다."
   },
-  "updatedAt": 1795899094844
+  "updatedAt": 1797324714758
 }

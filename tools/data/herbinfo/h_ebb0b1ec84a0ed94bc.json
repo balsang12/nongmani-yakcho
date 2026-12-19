@@ -8,12 +8,16 @@
     "has": true,
     "ki": "",
     "kiKo": "",
-    "old": "",
+    "old": "검홧불휘",
     "orig": "",
     "sources": [
       {
         "title": "한국한의학연구원 한의고전명저총서 - 동의보감 탕액편 권3 (해당 항목 원문은 확인 못 함)",
         "url": "https://mediclassics.kr/books/8/volume/22"
+      },
+      {
+        "title": "어듸메 - 동의보감 탕액편 향명 전사본 (白鮮 검홧 불휘)",
+        "url": "https://akorn.bab2min.pe.kr/doc/270?p=6"
       }
     ],
     "verified": false,
@@ -55,7 +59,7 @@
       "smell": "잎·꽃차례·꽃자루에 기름샘이 많아 약간 역겨운 독특한 냄새가 난다. 말린 뿌리껍질에서도 양 누린내 같은 냄새가 난다."
     },
     "parts": "약재로 쓰는 부위: 백선의 뿌리껍질(식품 원료로는 쓸 수 없음)",
-    "prep": "식품으로 먹거나 팔 수 없고, 한약재로만 쓴다. 백선 뿌리 달인 물을 마시고 독성 간염이 생긴 사례가 국내에서 여러 건 보고되었고, 간부전으로 사망한 증례도 있다. 산에서 캔 뿌리를 '봉삼'이라며 달여 먹지 않는다.",
+    "prep": "식품으로 먹거나 팔 수 없고, 한약재로만 쓴다. 백선 뿌리 달인 물을 마시고 독성 간염이 생긴 사례가 국내에서 여러 건 보고되었고, 간부전으로 사망한 증례도 있다. 산에서 캔 뿌리를 '봉삼'이라며 달여 먹지 않는다. 식약처도 백선피를 주요 식용불가 농·임산물로 꼽았고, 이런 원료를 식품으로 팔면 식품위생법 위반이 된다.",
     "sci": "Dictamnus dasycarpus Turcz.",
     "season": {
       "collect": [
@@ -89,6 +93,10 @@
       {
         "title": "코메디닷컴 - 산삼보다 좋은 '백선'?...잘못하면 '간' 망친다 (2023, 식약처 안내·대한내과학회지 증례 인용)",
         "url": "https://kormedi.com/1629672/"
+      },
+      {
+        "title": "대한민국 정책브리핑·식약처(2021) 식용불가 농·임산물 확인법",
+        "url": "https://www.korea.kr/briefing/policyBriefingView.do?newsId=148889541"
       }
     ],
     "store": "충분히 말린 뒤 습기와 벌레를 피해 서늘하고 건조한 곳에 밀폐해 보관한다.",
@@ -136,6 +144,14 @@
         "year": "2025"
       },
       {
+        "journal": "Journal of Ethnopharmacology",
+        "note": "안전성을 높이려고 백선피에서 딕탐닌류 성분을 뺀 추출물을 만들어 염증 관련 작용과 광독성을 살핀 기초 연구다.",
+        "title": "Immunomodulatory and anti-inflammatory properties of dictamnine-free phytopharmaceuticals from Dictamni Cortex with phototoxicity evaluation",
+        "type": "기타",
+        "url": "https://doi.org/10.1016/j.jep.2025.120268",
+        "year": "2025"
+      },
+      {
         "journal": "International Journal of Molecular Sciences",
         "note": "생쥐 아토피피부염 모델에서 백선피 추출물이 피부 장벽 지표와 증상에 미치는 영향을 살폈다.",
         "title": "Dictamnus dasycarpus Turcz. Root Bark Improves Skin Barrier Function and Symptoms of Atopic Dermatitis in Mice",
@@ -169,5 +185,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1796071814711
+  "updatedAt": 1797540697141
 }

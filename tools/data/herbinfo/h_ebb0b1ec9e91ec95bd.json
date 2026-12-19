@@ -52,7 +52,7 @@
     "eng": "",
     "family": "작약과",
     "grade": "생약 기준으로 작약 약재는 작약(Paeonia lactiflora) 또는 근연식물의 뿌리이며, 말린 것은 지표 성분(알비플로린+페오니플로린) 합이 2.3% 이상이어야 한다. 약재로 사는 백작약은 재배품인지, 이 기준을 확인한 제품인지 살핀다. 자생 백작약은 희귀식물이므로 산에서 캔 것을 내세운 물건은 피한다.",
-    "habitat": "전국의 높은 산 깊은 숲속, 흙이 기름지고 물 빠짐이 좋은 반그늘에서 자라는 여러해살이풀이다. 산림청 희귀식물 목록에 올라 있으며(약관심 LC), 약재를 노린 채취로 자생지에서 보기 어려워졌다고 하므로 자생 개체는 캐지 않는다.",
+    "habitat": "전국의 높은 산 깊은 숲속, 흙이 기름지고 물 빠짐이 좋은 반그늘에서 자라는 여러해살이풀이다. 산림청 희귀식물 목록에 올라 있으며(약관심 LC), 약재를 노린 채취로 자생지에서 보기 어려워졌다고 하므로 자생 개체는 캐지 않는다. 미국 농무부 표본 자료와 영국왕립원예협회(RHS)처럼 백작약(P. japonica)을 산작약(P. obovata)에 합쳐 이명으로 처리하는 국외 자료도 있어, 학명 표기가 자료마다 다를 수 있다.",
     "look": {
       "flower": "줄기 끝에 지름 4~5cm 안팎의 흰 꽃이 한 송이씩 달린다. 꽃잎은 5~7장, 꽃받침조각은 3장이며 꽃이 활짝 벌어지지 않고 반쯤만 열린다.",
       "fruit": "여름(8월 무렵)에 길이 2~3cm의 긴 타원형 열매가 달리고 검은 씨가 든다.",
@@ -93,6 +93,14 @@
       {
         "title": "푸드투데이 - 제대로 알고 먹는 약재 상식: 백작약",
         "url": "https://foodtoday.or.kr/news/article.html?no=105882"
+      },
+      {
+        "title": "RHS Plant Profile - Paeonia obovata (synonym Paeonia japonica)",
+        "url": "https://www.rhs.org.uk/plants/12164/paeonia-obovata/details"
+      },
+      {
+        "title": "USDA ARS Biocollections - Paeonia obovata (Paeonia japonica 재지정)",
+        "url": "https://biocollections.ars.usda.gov/taxa/index.php?tid=60762"
       }
     ],
     "store": "",
@@ -191,5 +199,5 @@
     ],
     "text": "백작약 뿌리는 예로부터 약재로 쓰여 왔고, 산작약이나 재배 작약의 뿌리도 같은 약재로 함께 썼다고 소개된다. 옛 의서에서 작약을 배가 아프고 당기는 데 쓴다고 적은 기록이 2차 자료에 인용되어 있다."
   },
-  "updatedAt": 1795769384360
+  "updatedAt": 1797238118916
 }

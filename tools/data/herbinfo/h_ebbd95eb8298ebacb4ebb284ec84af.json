@@ -100,6 +100,10 @@
     {
       "title": "Fungi on Wood (MushroomExpert) - Armillaria mellea",
       "url": "https://mushroomexpert.com/fungionwood/gilled%20fungi/species%20pages/Armillaria%20mellea.htm"
+    },
+    {
+      "title": "독버섯 판별상식 OX퀴즈 - 식품의약품안전처·농촌진흥청 카드뉴스(2024)",
+      "url": "https://mfds.go.kr/webzine/202406/sub03.html"
     }
   ],
   "lookalikes": [
@@ -147,15 +151,39 @@
         "year": "2026"
       },
       {
+        "journal": "International Journal of Biological Macromolecules",
+        "note": "뽕나무버섯에서 분리한 다당류 40여 종의 추출법·구조와 보고된 작용을 모으고, 구조와 작용의 관계나 독성은 아직 잘 모른다고 정리했다.",
+        "title": "Extraction, purification, structural characteristics and biological properties of the polysaccharides from Armillaria mellea (Vahl) P. Kumm.: A review",
+        "type": "리뷰",
+        "url": "https://pesquisa.bvsalud.org/portal/resource/pt/mdl-38181916",
+        "year": "2024"
+      },
+      {
         "journal": "Molecules",
         "note": "뽕나무버섯 산성 다당류가 면역 기능을 떨어뜨린 생쥐와 대식세포에서 면역 지표를 높였다고 보고한 전임상 연구다.",
         "title": "UHPLC-MS-Based Metabolomics Reveal the Potential Mechanism of Armillaria mellea Acid Polysaccharide in and Its Effects on Cyclophosphamide-Induced Immunosuppressed Mice",
         "type": "동물 실험",
         "url": "https://doi.org/10.3390/molecules28247944",
         "year": "2023"
+      },
+      {
+        "journal": "Food & Function",
+        "note": "뽕나무버섯의 탄수화물·스테롤·세스퀴테르펜 등 성분과 시험관 연구 결과를 정리한 리뷰다.",
+        "title": "Critical review of the phytochemical profiles and health-promoting effects of the edible mushroom Armillaria mellea",
+        "type": "리뷰",
+        "url": "https://pubs.rsc.org/en/content/articlehtml/2023/fo/d3fo02334f",
+        "year": "2023"
+      },
+      {
+        "journal": "Applied Sciences",
+        "note": "폴란드 야생 뽕나무버섯에서 얻은 다당류의 구성과 활성을 실험실에서 잰 연구로, 베타글루칸이 들어 있음을 확인했다.",
+        "title": "Crude Polysaccharides from Wild-Growing Armillaria mellea—Chemical Composition and Antidiabetic, Anti-Inflammatory, Antioxidant, and Antiproliferative Potential",
+        "type": "기타",
+        "url": "https://doi.org/10.3390/app13063853",
+        "year": "2023"
       }
     ],
-    "summary": "뽕나무버섯 무리의 다당류와 세스퀴테르펜(멜레올라이드 등) 성분에 관한 연구가 많으며, 면역·항산화 관련 결과는 주로 세포·동물 실험 수준이다. 사람 대상 효과 연구는 이번 조사에서 찾지 못했다. 한편 북미 중독 사례 집계에서는 익혀 먹었는데도 위장 증상이 난 사례가 보고되어, 식용 버섯이라도 사람에 따라 탈이 날 수 있다."
+    "summary": "뽕나무버섯 무리의 다당류와 세스퀴테르펜 성분에 관한 리뷰가 2023~2026년에 잇따라 나왔다. 면역·항산화 관련 결과는 주로 세포·동물 실험 수준이고, 2024년 리뷰는 다당류의 구조와 작용의 관계, 독성에 대한 이해가 아직 부족하다고 짚었다. 사람 대상 효과 연구는 이번 조사에서 찾지 못했고, 북미 중독 사례 집계에는 익혀 먹고도 위장 증상이 난 사례가 있다."
   },
   "name": "뽕나무버섯",
   "st": "caution",
@@ -173,5 +201,5 @@
     ],
     "text": "뽕나무버섯은 예부터 식용 야생버섯으로 채취되어 왔고, 균사가 천마·저령 같은 약용 식물·버섯과 함께 살아가 천마 재배에 이용된다. 2026년 리뷰는 이 무리 버섯이 식재료이자 약용 자원으로 쓰여 왔다고 정리했다. 본초강목 지(芝)류 원문을 확인한 범위에서는 뽕나무버섯에 해당하는 항목을 찾지 못했다."
   },
-  "updatedAt": 1796028545989
+  "updatedAt": 1797497503986
 }

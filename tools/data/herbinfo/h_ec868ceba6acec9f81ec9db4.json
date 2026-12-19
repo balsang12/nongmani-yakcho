@@ -14,7 +14,7 @@
     "ki": "性寒, 味苦辛, 無毒一云有小毒",
     "kiKo": "성질은 차고 맛은 쓰고 매우며 독이 없다고 했으나, 약간 독이 있다는 설도 함께 실었다.",
     "old": "솔옷불휘",
-    "orig": "性寒, 味苦辛, 無毒一云有小毒. … / 實: 性平, 味苦澁, 無毒. … / 葉: 治小兒疳蟲, 可作菜食之.",
+    "orig": "性寒, 味苦辛, 無毒一云有小毒. … / 實: 性平, 味苦澀, 無毒. … / 葉: 治小兒疳蟲, 可作菜食之.",
     "sources": [
       {
         "title": "한국한의학연구원 내손안에 동의보감 - 탕액편 권3 草部 1.101 羊蹄根",
@@ -30,11 +30,15 @@
   },
   "faq": [
     {
-      "a": "봄에 올라오는 어린잎만 먹습니다. 데쳐서 찬물에 헹군 뒤 나물이나 된장국에 쓰고, 뿌리에는 옥살산 성분이 있어 함부로 먹지 않습니다.",
+      "a": "봄에 갓 올라온 연한 어린잎만 먹습니다. 다 자란 잎과 씨는 옥살산(수산)이 많아지고, 뿌리는 약재로 따로 다뤄지므로 나물로 쓰지 않습니다.",
       "q": "소리쟁이는 어느 부위를 먹나요?"
     },
     {
-      "a": "나물로는 잎이 연한 봄(3~5월)이 제철입니다. 6~7월에 연녹색 꽃이 피면서 잎과 줄기가 억세집니다.",
+      "a": "끓는 물에 데친 뒤 그 물은 버리고, 물을 한두 번 갈아 가며 헹군 다음 나물이나 국에 씁니다. 날것으로 많이 먹지 말고 한 번에 먹는 양을 적게 하며, 신장결석을 앓은 적이 있다면 더 조심하는 것이 좋습니다.",
+      "q": "소리쟁이는 어떻게 먹어야 안전한가요?"
+    },
+    {
+      "a": "나물로는 잎이 연한 봄(3~5월)이 제철입니다. 6~7월에 연녹색 꽃이 피면서 잎과 줄기가 억세지고 신맛도 강해집니다.",
       "q": "소리쟁이 제철은 언제인가요?"
     },
     {
@@ -47,7 +51,7 @@
     }
   ],
   "id": {
-    "eat": "봄 어린잎을 데쳐 나물로 무치거나 된장국에 넣어 먹는다.",
+    "eat": "봄 어린잎을 데쳐 물을 버리고 헹군 뒤 나물로 무치거나 된장국에 넣어 먹는다. 한 번에 많이 먹지 않는다.",
     "eng": "Curly dock",
     "family": "마디풀과(Polygonaceae)",
     "grade": "",
@@ -60,7 +64,7 @@
       "stem": "줄기는 곧게 서서 30~80cm(크면 1m 넘게)까지 자라며, 녹색 바탕에 자줏빛이 돈다."
     },
     "parts": "봄에 올라오는 어린잎(뿌리는 약재로 따로 쓰임)",
-    "prep": "어린잎만 골라 쓴다. 끓는 물에 데친 뒤 찬물에 헹궈 나물이나 국에 쓰고, 날것으로 많이 먹지 않는다. 뿌리에는 옥살산(수산) 성분이 있어 많이 먹으면 중독될 수 있다고 소개된다.",
+    "prep": "날로 먹지 말고 데쳐 먹는다. 봄에 갓 올라온 연한 어린잎만 골라 끓는 물에 데친 뒤, 데친 물은 버리고 물을 한두 번 갈아 가며 찬물에 헹궈 나물이나 국에 쓴다. 신맛을 내는 옥살산(수산)은 잎이 자랄수록 많아지고, 많이 먹으면 요로를 자극하거나 신장결석 위험을 높일 수 있다고 알려져 있어 한 번에 많이 먹지 않으며, 결석을 앓은 적이 있는 사람은 특히 조심한다. 뿌리와 씨는 나물로 쓰지 않는다.",
     "sci": "Rumex crispus L.",
     "season": {
       "collect": [
@@ -87,11 +91,19 @@
         "url": "https://www.nibr.go.kr/aiibook/access/ecatalogt.jsp?callmode=admin&eclang=ko&Dir=1316&um=s&start=146"
       },
       {
+        "title": "Missouri Department of Conservation — Curly Dock (Rumex crispus)",
+        "url": "https://mdc.mo.gov/discover-nature/field-guide/curly-dock"
+      },
+      {
+        "title": "NC State Extension Gardener Plant Toolbox — Rumex (독성 정보)",
+        "url": "https://plants.ces.ncsu.edu/plants/rumex/"
+      },
+      {
         "title": "충북일보(2019.4.29) — 소리 내는 풀 '소리쟁이'",
         "url": "https://www.inews365.com/news/article.html?no=577389"
       }
     ],
-    "store": "예로부터 잎을 쪄서 말려 묵나물로 두고 먹었다.",
+    "store": "예로부터 잎을 첄서 말려 묵나물로 두고 먹었다.",
     "taste": "어린잎을 된장국에 넣으면 시원한 맛이 난다고 전해진다."
   },
   "lookSources": [
@@ -143,12 +155,28 @@
   "modern": {
     "papers": [
       {
+        "journal": "Ankara Universitesi Eczacilik Fakultesi Dergisi (J. Fac. Pharm. Ankara)",
+        "note": "소리쟁이의 전통적 쓰임, 들어 있는 성분, 보고된 생물 활성을 문헌으로 정리한 개관 논문이다.",
+        "title": "Rumex crispus L.: An overview",
+        "type": "리뷰",
+        "url": "https://doi.org/10.33483/jfpau.1671174",
+        "year": "2026"
+      },
+      {
         "journal": "Natural Product Research",
         "note": "소리쟁이에서 새 성분을 분리해, 지방을 쌓이게 한 사람 간암 유래 세포에서 지방 축적이 어떻게 달라지는지 살폈다.",
         "title": "A new diphenylmethanone from Rumex crispus L. ameliorates sodium palmitate-oleate induced steatosis in HepG2 cells.",
         "type": "세포 실험",
         "url": "https://doi.org/10.1080/14786419.2025.2493180",
         "year": "2026"
+      },
+      {
+        "journal": "Food Science & Nutrition",
+        "note": "소리쟁이속 식물의 성분·약리·식품 가치를 정리하며 소리쟁이를 비중 있게 다룬 리뷰로, 대부분 실험실·동물 연구를 근거로 한다.",
+        "title": "Rumex Species: Phytochemistry, Pharmacology and Nutritional Potential for Food and Health Applications",
+        "type": "리뷰",
+        "url": "https://doi.org/10.1002/fsn3.71300",
+        "year": "2025"
       },
       {
         "journal": "Plants (Basel)",
@@ -165,25 +193,9 @@
         "type": "리뷰",
         "url": "https://doi.org/10.1016/j.intimp.2024.113569",
         "year": "2024"
-      },
-      {
-        "journal": "Molecules",
-        "note": "잎과 꽃 추출물이 탄수화물 분해 효소를 억제하는지 보고, 당뇨를 일으킨 쥐에서 30일간 혈당 변화를 살폈다.",
-        "title": "Evaluation of α-Glucosidase Inhibition and Antihyperglycemic Activity of Extracts Obtained from Leaves and Flowers of Rumex crispus L.",
-        "type": "동물 실험",
-        "url": "https://doi.org/10.3390/molecules28155760",
-        "year": "2023"
-      },
-      {
-        "journal": "Life (Basel)",
-        "note": "소리쟁이 추출물이 배양한 세포의 증식과 세포 사멸에 어떤 영향을 주는지 실험했다.",
-        "title": "Anti-Proliferative and Apoptotic Activities of Rumex crispus.",
-        "type": "세포 실험",
-        "url": "https://doi.org/10.3390/life14010008",
-        "year": "2023"
       }
     ],
-    "summary": "최근 3년 사이 소리쟁이(Rumex crispus) 연구로는 식물학·전통 쓰임·성분·약리·안전성을 정리한 2024년 리뷰가 있고, 그 밖에는 간세포·암세포를 이용한 세포 실험과 당뇨 쥐 실험이 중심이다. 한국 자생 소리쟁이의 유전적 다양성을 분석한 연구도 나왔다. 사람 대상 연구는 확인하지 못해 근거는 실험실·동물 단계다."
+    "summary": "최근 3년 사이 소리쟁이(Rumex crispus) 연구로는 전통적 쓰임·성분·약리·안전성을 정리한 리뷰(2024, 2026)와 소리쟁이속 전체를 다룬 2025년 리뷰가 있고, 그 밖에는 간세포를 이용한 세포 실험과 한국 자생 집단의 유전적 다양성 분석이 있다. 사람 대상 연구는 확인하지 못해 효능 근거는 실험실·동물 단계에 머문다."
   },
   "name": "소리쟁이",
   "st": "caution",
@@ -204,5 +216,5 @@
     ],
     "text": "한국민족문화대백과사전은 소리쟁이 뿌리를 약재로 써 왔고, 성질은 차고 맛은 쓰며 변을 잘 통하게 하거나 출혈·부기를 다스리는 데 썼다고 적는다. 농촌진흥청 농사로는 뿌리를 우이대황(牛耳大黃)이라는 이름의 약재로 소개한다. 한약재 양제근(羊蹄根)은 같은 속의 참소리쟁이 뿌리를 주로 쓴다."
   },
-  "updatedAt": 1795700000000
+  "updatedAt": 1797152257260
 }

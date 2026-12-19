@@ -4,27 +4,28 @@
     "book": "동의보감 탕액편",
     "bu": "과일(果部)",
     "easy": [
-      "동의보감 탕액편 과부에 '櫻桃(이ᄉᆞ랏)'라는 이름으로 실려 있다.",
-      "한국민족문화대백과사전은 한방에서 앵두를 독이 없고 비기(脾氣)를 돕고 얼굴빛을 곱게 한다고 보았다고 정리했다."
+      "속을 고르게 하고 비(脾)의 기운을 도우며 얼굴빛을 좋게 하고 설사를 멎게 하는 데 쓴다고 적었다.",
+      "온갖 과일보다 먼저 익어 옛사람들이 귀하게 여겼고 사당에 올렸다고 했다.",
+      "꾀꼬리가 입에 머금는 열매이고 모양이 복숭아를 닮아 '앵도(櫻桃)'라 부른다고 풀이했다."
     ],
     "han": "櫻桃",
     "has": true,
-    "ki": "",
-    "kiKo": "",
+    "ki": "性熱(一云溫), 味甘, 無毒(一云微毒)",
+    "kiKo": "성질은 뜨겁고(따뜻하다고도 한다) 맛은 달며 독이 없다고 했고, 조금 독이 있다는 설도 함께 적었다.",
     "old": "이ᄉᆞ랏",
-    "orig": "",
+    "orig": "性熱一云溫, 味甘, 無毒一云微毒. 主調中益脾氣, 令人好顔色, 美志, 止水穀痢. … 先百果而熟, 故古人多貴之, 以薦寢廟. 一名含桃. … 雖多食無損, 但發虛熱耳. 《本草》 爲鸎鳥所含, 且形似桃, 故曰櫻桃. 《入門》 (일부만 옮김)",
     "sources": [
+      {
+        "title": "한국한의학연구원 내손안에 동의보감 - 탕액편 권2 果部 3.12 櫻桃",
+        "url": "https://app.mediclassics.kr/books/%EB%8F%99%EC%9D%98%EB%B3%B4%EA%B0%90/pages/2372"
+      },
       {
         "title": "어듸메 - 동의보감 탕액편 한글 물명(디지털한글박물관 자료 기반)",
         "url": "https://akorn.bab2min.pe.kr/doc/270?p=4"
-      },
-      {
-        "title": "한국민족문화대백과사전 - 앵두",
-        "url": "https://encykorea.aks.ac.kr/Article/E0035241"
       }
     ],
-    "verified": false,
-    "warn": "성질이 뜨거운 편(火性)이라 많이 먹는 것은 좋지 않다고 보았다(한국민족문화대백과사전)."
+    "verified": true,
+    "warn": "많이 먹어도 해롭지는 않으나 헛열이 날 수 있다고 적었다. 옛 기록을 소개한 것이며 오늘날 효능이 확인되었다는 뜻은 아니다."
   },
   "faq": [
     {
@@ -49,7 +50,7 @@
     }
   ],
   "id": {
-    "eat": "생으로 먹거나 화채, 과편(앵두편)으로 만들어 먹는다.",
+    "eat": "생으로 먹거나 화채, 과편(앵두편)으로 만들어 먹는다. 당도가 높지 않아 잼·주스·과실주로 가공하기에도 알맞다고 본 일본 연구가 있다.",
     "eng": "Nanking cherry",
     "family": "장미과",
     "grade": "",
@@ -60,8 +61,8 @@
       "leaf": "거꿀달걀꼴 또는 타원형 잎으로 가장자리에 톱니가 있고, 잎 뒷면과 잎자루에 솜털이 빽빽하다.",
       "stem": "높이 2~3m의 떨기나무로, 나무 밑에서 어린 줄기가 많이 올라온다."
     },
-    "parts": "열매",
-    "prep": "씨는 먹지 않고 뱉는다. 앵두 등 중국 벚나무류 2종의 씨 속 알맹이에서 아미그달린 등 시안배당체가 확인됐다는 연구가 있다.",
+    "parts": "열매(씨 제외). 식약처 식품원료 목록에 '앵도나무(Prunus tomentosa)'가 사용부위 '열매(씨앗 제외)'로 올라 있다.",
+    "prep": "씨는 먹지 않는다. 식약처 식품원료 목록의 사용부위도 씨앗을 뺀 열매이고, 씨 속 알맹이에서 아미그달린 등 시안배당체가 확인됐다는 연구가 있다. 청이나 잼을 만들 때는 씨를 빼고 쓴다.",
     "sci": "Prunus tomentosa Thunb.",
     "season": {
       "collect": [
@@ -72,6 +73,10 @@
       ]
     },
     "sources": [
+      {
+        "title": "식품안전나라 식품원료 목록 - 앵도나무(Prunus tomentosa) 열매(씨앗 제외) '가능'",
+        "url": "https://www.foodsafetykorea.go.kr/portal/safefoodlife/foodMeterial/foodMeterialDB.do?menu_no=2966&menu_grp=MENU_NEW04&page=424"
+      },
       {
         "title": "한국민족문화대백과사전 - 앵두나무",
         "url": "https://encykorea.aks.ac.kr/Article/E0035242"
@@ -87,10 +92,14 @@
       {
         "title": "Combined metabolomics and bioactivity assays kernel by-products of two native Chinese cherry species (Food Chemistry: X, 2024)",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11296007"
+      },
+      {
+        "title": "The potential of downy cherry (Prunus tomentosa) as an edible fruit (Trace Nutrients Research 39)",
+        "url": "https://www.jstage.jst.go.jp/article/jtnrs/39/0/39_32/_article/-char/en"
       }
     ],
     "store": "",
-    "taste": "달면서 새콤하다."
+    "taste": "달면서 새콤하다. 일본 분석에서는 당도가 체리의 절반 정도로 낮아 맛이 담백하다고 했다."
   },
   "lookSources": [
     {
@@ -178,5 +187,5 @@
   },
   "name": "앵두",
   "st": "ok",
-  "updatedAt": 1795855772988
+  "updatedAt": 1797324714758
 }

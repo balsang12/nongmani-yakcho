@@ -6,7 +6,7 @@
     "easy": [
       "갈증이 심한 증상(消渴)을 멎게 하고 답답한 열을 없애는 데 쓴다고 적었다.",
       "마음을 진정시키고, 오래 먹으면 얼굴빛이 좋아지고 몸이 가벼워진다고 적었다.",
-      "동의보감 탕액편 과부에는 '小柿(고욤)'이라는 이름으로 따로 실려 있다."
+      "『동의보감』 탕액편 과부에는 감(紅柿) 항목 아래 '小柿(고욤)'로 실려 있다. 우내시(牛嬭柿)라고도 하며 감과 비슷하지만 훨씬 작다고 했고, 꼭지는 딸꾹질을 멎게 하는 데 쓴다고 적었다."
     ],
     "han": "君遷子",
     "has": true,
@@ -20,6 +20,10 @@
         "url": "https://zh.wikisource.org/wiki/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE/%E6%9E%9C%E4%B9%8B%E4%BA%8C"
       },
       {
+        "title": "한국한의학연구원 내손안에 동의보감 - 탕액편 권2 果部 3.16.3 小柿",
+        "url": "https://app.mediclassics.kr/books/%EB%8F%99%EC%9D%98%EB%B3%B4%EA%B0%90/pages/2376"
+      },
+      {
         "title": "어듸메 - 동의보감 탕액편 한글 물명(디지털한글박물관 자료 기반)",
         "url": "https://akorn.bab2min.pe.kr/doc/270?p=4"
       },
@@ -29,7 +33,7 @@
       }
     ],
     "verified": true,
-    "warn": ""
+    "warn": "『동의보감』은 고욤의 성질이 매우 차니 많이 먹지 말라고 적었다(性至冷, 不可多食). 옛 기록의 쓰임을 소개한 것이며, 오늘날 효능이 확인되었다는 뜻은 아니다."
   },
   "faq": [
     {
@@ -43,6 +47,10 @@
     {
       "a": "서리를 맞아 검게 무르익은 뒤에 먹습니다. 예로부터 서리 맞은 열매를 항아리에 담아 삭혀 두고 먹었습니다.",
       "q": "고욤이 떫은데 어떻게 먹나요?"
+    },
+    {
+      "a": "네, 식약처 식품원료 목록에 고욤나무의 열매와 잎이 사용 가능한 원료로 올라 있습니다. 판매 전 최신 기준을 다시 확인하세요.",
+      "q": "고욤은 식품으로 팔 수 있나요?"
     },
     {
       "a": "주로 경기도 이남의 해발 500m 이하 낮은 지대에서 자랍니다. 볕이 잘 들고 물기가 넉넉한 완만한 비탈을 좋아하고, 감나무보다 추위에 강합니다.",
@@ -61,7 +69,7 @@
       "leaf": "어긋나게 달리는 타원형 잎으로 길이 6~12cm, 가장자리에 톱니가 없다. 잎 앞면은 녹색, 뒷면은 회녹색이다.",
       "stem": "높이 10m 넘게 자라는 큰키나무다. 겨울눈 비늘조각이 2개이고, 어린 가지의 털은 짧거나 거의 없다."
     },
-    "parts": "열매",
+    "parts": "열매, 잎. 식약처 식품원료 목록에 고욤나무(Diospyros lotus)가 사용부위 '잎, 열매'로 올라 있다.",
     "prep": "서리가 내린 뒤 검게 익은 열매를 딴다. 덜 익은 열매는 떫어서 그대로 먹기 어렵다.",
     "sci": "Diospyros lotus L.",
     "season": {
@@ -74,6 +82,10 @@
       ]
     },
     "sources": [
+      {
+        "title": "식품안전나라 식품원료 목록 - 고욤나무(Diospyros lotus) 잎·열매 '가능'",
+        "url": "https://www.foodsafetykorea.go.kr/portal/safefoodlife/foodMeterial/foodMeterialDB.do?menu_no=2966&menu_grp=MENU_NEW04&page=253"
+      },
       {
         "title": "한국의 수목(Flora of Korea) - 고욤나무 Diospyros lotus",
         "url": "https://florakorea.myspecies.info/ko/taxonomy/term/5194"
@@ -150,11 +162,19 @@
         "type": "기타",
         "url": "https://www.sciopen.com/article/10.15905/j.zgcyjg.2095-0306.2025.03.04",
         "year": "2025"
+      },
+      {
+        "journal": "Food Science & Nutrition",
+        "note": "감나무속 식물 연구를 모은 리뷰로, 고욤은 주로 뿌리 추출물을 쓴 시험관 실험이 소개되며 임상시험으로 더 확인되어야 한다고 했다.",
+        "title": "Anticancer therapeutic potential of genus Diospyros: From phytochemistry to clinical applications—A review",
+        "type": "리뷰",
+        "url": "https://doi.org/10.1002/fsn3.4375",
+        "year": "2024"
       }
     ],
     "summary": "최근 연구는 주로 고욤나무 잎 추출물을 대상으로 한 실험실·동물 연구이며, 열매 자체를 다룬 사람 연구는 찾지 못했다. 홍오크라와 고욤나무 배합 원료로 지방 배출을 본 짧은 기간의 사람 대상 시험이 1건 있으나, 고욤 열매를 먹는 효과로 볼 수는 없다."
   },
   "name": "고욤",
   "st": "ok",
-  "updatedAt": 1795855772988
+  "updatedAt": 1797324714758
 }
