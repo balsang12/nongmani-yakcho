@@ -12,7 +12,7 @@
     "orig": "",
     "sources": [],
     "verified": false,
-    "warn": "동의보감 등 우리 고서에서 동충하초 항목은 이번 조사에서 확인하지 못했다. 중국 청대 본초서에 실렸다는 설명은 있으나 원문이나 공공·학술 자료로 확인하지 못해 싣지 않았다."
+    "warn": "동의보감 등 우리 고서에서 동충하초 항목은 확인하지 못했다. 청나라 『본초강목습유』에 夏草冬蟲 기록이 있으나 이는 다른 종인 중국동충하초에 관한 것이라, 이 품목(번데기동충하초)의 고서 기록으로 싣지 않고 전통적 쓰임 칸에 따로 소개했다."
   },
   "faq": [
     {
@@ -131,6 +131,22 @@
   "modern": {
     "papers": [
       {
+        "journal": "PLoS One",
+        "note": "운동을 즐기는 젊은 남성 12명에게 한 번 먹게 한 교차시험으로, 운동 뒤 반응 시간 등 일부만 달라졌고 운동에 따른 몸의 변화 폭은 차이가 없었다.",
+        "title": "Acute Cordyceps militaris supplementation and elevated resting oxygen uptake with faster reaction times: A randomized crossover trial",
+        "type": "사람 대상",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42455764/",
+        "year": "2026"
+      },
+      {
+        "journal": "Frontiers in Pharmacology",
+        "note": "만성폐쇄성폐질환 환자 160명을 대상으로 할 위약 대조 시험의 계획서로, 아직 결과가 나온 연구가 아니다.",
+        "title": "Evaluating Cordyceps militaris capsules on post-bronchodilator FEV1 decline in patients with COPD: a study protocol for double-blind, randomized, placebo-controlled trial",
+        "type": "기타",
+        "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1775068/full",
+        "year": "2026"
+      },
+      {
         "journal": "Nutrients",
         "note": "건강한 젊은 성인을 대상으로 번데기동충하초 보충제가 운동 능력과 회복에 미치는 영향을 본 사람 대상 시험 5건(321명)을 정리했으며, 결과가 엇갈리고 연구 규모·설계에 한계가 있다고 평가했다.",
         "title": "Current Evidence of Ergogenic and Post-Exercise Recovery Effects of Dietary Supplementation with Cordyceps militaris in Humans—A Narrative Review",
@@ -153,25 +169,9 @@
         "type": "사람 대상",
         "url": "https://www.nature.com/articles/s41598-024-58742-z",
         "year": "2024"
-      },
-      {
-        "journal": "Applied Sciences",
-        "note": "번데기동충하초의 코디세핀 등 대사물질과 그 생산(발효) 방법을 정리한 리뷰다.",
-        "title": "Current Progress Regarding Cordyceps militaris, Its Metabolite Function, and Its Production",
-        "type": "리뷰",
-        "url": "https://doi.org/10.3390/app14114610",
-        "year": "2024"
-      },
-      {
-        "journal": "Agrarian Science of Euro-North-East",
-        "note": "러시아 키로프 지역의 야생 번데기동충하초 발견 기록과 균주 분리를 다룬 연구로, 건강 효과를 확인한 연구는 아니다.",
-        "title": "Records of pharmacologically valuable ascomycete fungus Cordyceps militaris (L) Fr. in the Kirov region",
-        "type": "기타",
-        "url": "https://doi.org/10.30766/2072-9081.2023.24.6.999-1006",
-        "year": "2023"
       }
     ],
-    "summary": "번데기동충하초 연구는 대부분 세포·동물 실험 단계이며, 사람 대상 연구는 건강한 성인 40명이 8주간 균사체 음료를 마신 소규모 무작위 시험 등이 확인됐다. 2026년 리뷰는 운동 능력·회복에 관한 사람 대상 시험 5건을 모았는데 결과가 엇갈리고 참가자 수가 적어 근거가 약하다고 평가했다. 국내 유통품의 유해물질 안전성 조사도 있다."
+    "summary": "번데기동충하초는 세포·동물 실험이 대부분이지만 2024~2026년에 사람 대상 연구가 조금씩 늘고 있다. 건강한 성인 40명이 8주간 균사체 음료를 마신 시험과 젊은 남성 12명의 1회 섭취 시험은 모두 규모가 작고, 운동 능력에 관한 2026년 리뷰도 결과가 엇갈려 근거가 약하다고 평가했다. 환자 160명 규모의 위약 대조 시험은 계획서만 나온 상태다."
   },
   "name": "동충하초",
   "st": "ok",
@@ -180,9 +180,13 @@
       {
         "title": "약학정보원 한약정보 - 동충하초(冬蟲夏草)",
         "url": "https://health.kr/researchInfo/herbalMedicine1_detail.asp?idx=402"
+      },
+      {
+        "title": "위키문헌 - 본초강목습유 (夏草冬蟲)",
+        "url": "https://zh.wikisource.org/zh-hant/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE%E6%8B%BE%E9%81%BA"
       }
     ],
-    "text": "약재 동충하초(冬蟲夏草)는 『본초강목』에는 실리지 않았고 그 뒤에 나온 본초서에 처음 기록됐다고 정리돼 있다. 한약 정보에는 성질이 달고 따뜻하며 폐·신 경락에 들어가, 오래 허약한 몸을 보하고 기침·가래에 썼다고 적혀 있다. 다만 이 전통 약재의 기원은 박쥐나방 애벌레에 나는 중국동충하초(Cordyceps sinensis)이고, 국내에서 식품으로 흔히 파는 번데기동충하초(Cordyceps militaris)와는 다른 종이다."
+    "text": "약재 동충하초(冬蟲夏草)는 『본초강목』에는 실리지 않았고 그 뒤에 나온 본초서에 처음 기록됐다고 정리돼 있다. 청나라 때 책 『본초강목습유』 원문에는 '夏草冬蟲'이라는 이름으로 나오며, 맛이 달고 성질이 평하고 폐를 지키고 신을 돕는다(甘平 保肺益腎)는 구절과 함께 성질이 따뜻하다는 다른 책의 말도 실려 있다. 다만 이 전통 약재의 기원은 박쥐나방 애벌레에 나는 중국동충하초이고, 국내에서 식품으로 흔히 파는 번데기동충하초(Cordyceps militaris)와는 다른 종이므로 옛 기록을 그대로 옮겨 적용할 수 없다."
   },
-  "updatedAt": 1796374184923
+  "updatedAt": 1797843104012
 }

@@ -55,7 +55,7 @@
     "eng": "Solomon's seal",
     "family": "백합과(최근 분류 체계로는 비짜루과)",
     "grade": "대한민국약전의 황정 기준으로 좋은 약재는 겉이 황갈색~흑갈색으로 반투명하고, 단단하면서 끈적하며, 단내가 나고 맛이 달며 씹으면 끈적거린다. 회분 5.0% 이하, 산불용성회분 1.0% 이하여야 하므로 흙·모래가 많이 묻은 것은 피한다.",
-    "habitat": "우리나라와 일본·중국에 분포하며, 산과 들의 햇볕이 잘 드는 곳이나 반그늘의 모래 섞인 흙(사질양토)에서 잘 자란다. 우리나라 둥굴레속 가운데 가장 널리 퍼져 있다. 비슷한 층층둥굴레는 멸종위기 야생생물로 지정된 종이라 캐면 안 된다.",
+    "habitat": "우리나라와 일본·중국에 분포하며, 산과 들의 햇볕이 잘 드는 곳이나 반그늘의 모래 섞인 흙(사질양토)에서 잘 자란다. 우리나라 둥굴레속 가운데 가장 널리 퍼져 있다. 비슷한 층층둥굴레는 한때 멸종위기 야생생물이었으나, 개체 수가 넉넉한 것으로 조사되어 2017년 12월 목록에서 해제되었다. 다만 산림 소유자 허락 없이 산나물·약초를 캐는 것은 불법이다.",
     "look": {
       "flower": "잎겨드랑이마다 길이 2cm 안팎의 통 모양 흰 꽃이 1~2개씩 아래로 매달리고, 끝이 6갈래로 갈라지며 갈래 끝은 녹색이다. 재배지 관찰에서는 4월 하순부터, 일반적으로는 6~7월까지 핀다.",
       "fruit": "둥근 장과(물열매)가 달리고 검게 익는다.",
@@ -104,6 +104,14 @@
       {
         "title": "식품의약품안전처 대한민국약전 - 황정(黃精) 생약 규격",
         "url": "https://www.mfds.go.kr/files/upload/herbmed/photo_data/KP_180.pdf"
+      },
+      {
+        "title": "서울신문 - 국내 멸종위기 267종으로 (2018, 환경부 발표·층층둥굴레 해제)",
+        "url": "https://m.go.seoul.co.kr/news/2018/01/11/20180111014010"
+      },
+      {
+        "title": "YTN - 야생 독버섯 주의 (2020, 소유주 허락 없는 임산물 채취는 불법 안내)",
+        "url": "https://www.ytn.co.kr/_ln/0105_202009250700077954"
       }
     ],
     "store": "말린 뿌리줄기는 습기를 먹으면 끈적해지고 곰팡이가 슬기 쉬우므로 밀폐 용기에 담아 서늘하고 건조한 곳에 둔다. 생뿌리줄기와 새순은 냉장 보관하고 빨리 쓴다.",
@@ -133,6 +141,10 @@
     {
       "title": "시대 - 멸종위기 층층둥굴레, 중부 이남서 최초 발견 (2014)",
       "url": "https://www.sidae.com/article/2014092510298011375"
+    },
+    {
+      "title": "서울신문 - 국내 멸종위기 267종으로 (2018, 환경부 발표·층층둥굴레 해제)",
+      "url": "https://m.go.seoul.co.kr/news/2018/01/11/20180111014010"
     }
   ],
   "lookalikes": [
@@ -158,8 +170,8 @@
       ]
     },
     {
-      "danger": "주의",
-      "how": "멸종위기 야생생물로 지정된 둥굴레속 식물로, 잎이 층층이 돌려나 층층갈고리둥굴레·둥굴레와 헷갈릴 수 있다. 독초는 아니지만 캐거나 사고팔면 안 된다.",
+      "danger": "무해",
+      "how": "잎이 마디마다 층층이 돌려나는 둥굴레속 식물로, 층층갈고리둥굴레·둥굴레와 헷갈릴 수 있다. 독초는 아니다. 층층둥굴레는 한때 멸종위기 야생생물이었으나, 개체 수가 넉넉한 것으로 조사되어 2017년 12월 목록에서 해제되었다.",
       "name": "층층둥굴레",
       "points": [
         "층층둥굴레는 줄기 마디마다 잎이 3~5장씩 돌려난다. 둥굴레는 잎이 한 장씩 어긋난다.",
@@ -171,12 +183,36 @@
   "modern": {
     "papers": [
       {
-        "journal": "Metabolites",
-        "note": "황정으로 쓰이는 둥굴레속 네 종의 뿌리줄기 대사물질을 비교한 성분 분석 연구로, 기원 종에 따라 성분 구성이 다를 수 있음을 보여 주는 자료다.",
-        "title": "Metabolic Signatures of Four Polygonatum Rhizoma Species Mapped Using Untargeted Metabolomics.",
+        "journal": "Drug Design, Development and Therapy",
+        "note": "둥굴레에서 보고된 작은 분자 성분 174가지와 다당류 18가지를 정리하고, 품질을 가늠할 지표 성분 후보를 제안한 리뷰다.",
+        "title": "Polygonatum odoratum (Mill.) Druce: A Review of Traditional Uses, Phytochemistry, Mass Spectrometric Fragmentation, Pharmacology, Toxicology, and Q-Marker Prediction",
+        "type": "리뷰",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42774396/",
+        "year": "2026"
+      },
+      {
+        "journal": "Molecules",
+        "note": "둥굴레속의 플라보노이드 성분 연구를 1997년부터 2026년 3월까지 모은 리뷰로, 활성 근거는 주로 실험실 연구다.",
+        "title": "Phytochemistry, Biological Synthesis, and Pharmacology of Flavonoids from Genus Polygonatum",
+        "type": "리뷰",
+        "url": "https://www.mdpi.com/1420-3049/31/10/1558",
+        "year": "2026"
+      },
+      {
+        "journal": "Frontiers in Nutrition",
+        "note": "둥굴레 가루를 만드는 건조·압출 방법이 색과 단맛, 시험관 항산화 활성에 미치는 영향을 본 가공 연구다.",
+        "title": "Mechanism of physicochemical quality formation in Polygonatum odoratum powder prepared by vacuum microwave drying combined with extrusion-cooking: a metabolomics-based analysis",
         "type": "기타",
-        "url": "https://europepmc.org/article/MED/41295268",
-        "year": "2025"
+        "url": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1950920/full",
+        "year": "2026"
+      },
+      {
+        "journal": "Frontiers in Pharmacology",
+        "note": "약물로 간을 상하게 한 생쥐에서 추출물의 영향을 살핀 연구로, 사람에게서 확인된 결과가 아니다.",
+        "title": "Polygonatum odoratum extract ameliorates acetaminophen-induced acute liver injury by modulating the gut-liver axis and remodeling microbial and ceramide metabolism to suppress hepatic ferroptosis: insights from multi-omics",
+        "type": "동물 실험",
+        "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1907173/full",
+        "year": "2026"
       },
       {
         "journal": "Naunyn Schmiedebergs Arch Pharmacol",
@@ -185,35 +221,11 @@
         "type": "리뷰",
         "url": "https://europepmc.org/article/MED/40335673",
         "year": "2025"
-      },
-      {
-        "journal": "Frontiers in Nutrition",
-        "note": "둥굴레를 포함한 둥굴레속 식물의 플라보노이드 성분과 생합성, 실험 활성을 정리한 리뷰로, 저자들도 연구가 아직 세포·동물 단계에 머물러 있다고 밝혔다.",
-        "title": "Flavonoids from the genus Polygonatum: biological activities and biosynthesis mechanism",
-        "type": "리뷰",
-        "url": "https://doi.org/10.3389/fnut.2025.1574182",
-        "year": "2025"
-      },
-      {
-        "journal": "Genes",
-        "note": "한국 고유종으로 기재된 둥굴레속 식물이 엽록체 유전체로 보면 둥굴레(P. odoratum) 무리에 속한다는 분류 연구로, 효능이 아니라 종 구분에 관한 자료다.",
-        "title": "Plastome Sequences Uncover the Korean Endemic Species Polygonatum grandicaule (Asparagaceae) as Part of the P. odoratum Complex",
-        "type": "기타",
-        "url": "https://doi.org/10.3390/genes16040398",
-        "year": "2025"
-      },
-      {
-        "journal": "Saudi J Biol Sci",
-        "note": "설치류에서 둥굴레 추출물이 위 손상 관련 지표를 바꾸었다고 보고한 동물 실험으로, 사람에게 같은 효과가 있는지는 확인되지 않았다.",
-        "title": "Gastroprotective effects of Polygonatum odoratum in rodents by regulation of apoptotic proteins and inflammatory cytokines.",
-        "type": "동물 실험",
-        "url": "https://europepmc.org/article/MED/37266408",
-        "year": "2023"
       }
     ],
-    "summary": "2023~2026년 둥굴레(Polygonatum odoratum)와 둥굴레속에 관한 리뷰가 여러 편 나왔고, 다당류·사포닌·플라보노이드 등 성분과 실험실 활성을 정리했다. 대부분 성분 분석이나 세포·동물 실험 단계이며, 사람에게서 효과가 확인되었다고 볼 근거는 아직 부족하다. Europe PMC 검색은 접속 제한(429)으로 막혀 PubMed 검색 목록과 학술지 페이지에서 확인한 논문만 실었다."
+    "summary": "2025~2026년에 둥굴레(Polygonatum odoratum)의 성분과 품질 지표를 정리한 리뷰가 잇따라 나왔고, 가루 가공법 연구와 동물 실험도 발표되었다. 대부분 성분 분석이나 세포·동물 실험 단계이며, 사람을 대상으로 효과를 확인한 연구는 이번 조사에서도 찾지 못했다."
   },
   "name": "둥굴레",
   "st": "ok",
-  "updatedAt": 1796374184923
+  "updatedAt": 1797843104012
 }

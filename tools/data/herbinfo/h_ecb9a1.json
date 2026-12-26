@@ -63,7 +63,7 @@
       "root": "땅속에 녹말을 저장하는 굵은 뿌리가 깊이 뻗는다. 말린 약재(갈근)는 겉이 회백색~연한 갈색에 세로 주름이 있고, 자른 면이 섬유질이며 동심원 무늬가 보인다.",
       "stem": "다른 물체를 감고 길게 뻗는 덩굴로, 줄기에 갈색 또는 흰색의 퍼진 털이 많다. 겨울에는 줄기 끝과 겨울눈이 말라 죽는다."
     },
-    "parts": "뿌리(갈근), 꽃",
+    "parts": "뿌리(갈근), 꽃(식약처 구분으로 식품에는 꽃봉오리만)",
     "prep": "캐낸 뿌리는 흙을 씻어 내고 그대로 또는 겉껍질을 벗긴 뒤 두껍게 썰거나 잘게 쪼개어 말린다. 녹말(칡가루)을 내릴 때는 녹말이 많은 뿌리를 쓴다.",
     "sci": "Pueraria montana var. lobata (Willd.) Maesen & S.M.Almeida ex Sanjappa & Predeep",
     "season": {
@@ -142,6 +142,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Drug Design, Development and Therapy",
+        "note": "갈근과 뼈 대사에 관한 문헌 127편을 정리한 리뷰로, 실험 모델의 결과를 사람에게 옮기는 데는 아직 간격이 있다고 다루었다.",
+        "title": "Molecular Mechanisms and Therapeutic Potential of Puerariae Lobatae Radix in Bone Metabolism: A Comprehensive Review",
+        "type": "리뷰",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42582789/",
+        "year": "2026"
+      },
+      {
         "journal": "Frontiers in Pharmacology",
         "note": "칡 뿌리 성분 푸에라린에 대한 동물 실험 20편을 묶은 메타분석으로, 저자들도 근거 확실성이 낮고 사람 임상 근거가 없다고 밝혔다.",
         "title": "Preclinical evaluation of puerarin for the treatment of non-alcoholic fatty liver disease: a systematic review and meta-analysis",
@@ -172,19 +180,11 @@
         "type": "기타",
         "url": "https://doi.org/10.1136/bmjopen-2024-092050",
         "year": "2025"
-      },
-      {
-        "journal": "Fitoterapia",
-        "note": "칡 성분을 뽑아내고 함량을 재는 방법과 보고된 건강 영향을 정리한 리뷰로, 효과를 단정하기보다 연구 현황을 살펴보는 자료다.",
-        "title": "Exploring kudzu: Extraction, quantification, and health impacts of bioactive compounds.",
-        "type": "리뷰",
-        "url": "https://doi.org/10.1016/j.fitote.2025.106453",
-        "year": "2025"
       }
     ],
-    "summary": "최근 연구는 칡 뿌리의 이소플라본(푸에라린 등)을 중심으로 한 리뷰, 동물·세포 실험이 대부분이다. 칡 뿌리 단독으로 사람에게 효과를 확인하려는 무작위 임상시험은 계획서 단계로 발표되었고, 결과는 아직 확인하지 못했다. 근거 수준은 대체로 전임상(동물·세포) 단계로 보는 것이 맞다."
+    "summary": "최근 연구는 칡 뿌리의 이소플라본(푸에라린 등)을 중심으로 한 리뷰와 동물·세포 실험이 대부분이며, 2026년에는 뼈 대사와 지방간 관련 전임상 연구를 모은 리뷰가 나왔다. 당뇨병 환자 200명을 대상으로 칡 뿌리를 위약과 비교하는 시험은 계획서까지만 확인되었다. 근거 수준은 대체로 전임상(동물·세포) 단계로 보는 것이 맞다."
   },
   "name": "칡",
   "st": "ok",
-  "updatedAt": 1796374184923
+  "updatedAt": 1797843104012
 }

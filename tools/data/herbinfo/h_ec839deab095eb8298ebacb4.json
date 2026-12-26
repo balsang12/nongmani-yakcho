@@ -124,6 +124,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Scientific Reports",
+        "note": "생강나무 추출 분획이 피부세포와 아토피 유사 생쥐 모델에서 염증 지표를 낮췄다는 실험 결과다.",
+        "title": "Lindera obtusiloba extract attenuates cytokine-mediated epidermal inflammation in keratinocytes and an MC903-induced AD-like mouse model",
+        "type": "동물 실험",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42249058/",
+        "year": "2026"
+      },
+      {
         "journal": "International Journal of Molecular Sciences",
         "note": "잎 추출물을 쥐 연골세포와 수술로 관절염을 만든 쥐에 주어 염증·연골 분해 지표의 변화를 살폈다.",
         "title": "Protective Effects of Lindera obtusiloba Leaf Extract on Osteoarthritis in Mouse Primary Chondrocytes and a Medial Meniscus Destabilization Model",
@@ -154,14 +162,6 @@
         "type": "동물 실험",
         "url": "https://doi.org/10.3390/nu16142330",
         "year": "2024"
-      },
-      {
-        "journal": "Journal of Applied Biological Chemistry",
-        "note": "생강나무 꽃차의 항산화 활성과 염증을 일으킨 대식세포에서의 반응을 시험했다.",
-        "title": "Anti-oxidant activity and protective effects of Lindera obtusiloba flower teas on inflammatory response in Raw 264.7 macrophages induced by lipopolysaccharide",
-        "type": "세포 실험",
-        "url": "https://doi.org/10.3839/jabc.2024.010",
-        "year": "2024"
       }
     ],
     "summary": "최근 3년 연구는 생강나무 잎·줄기·꽃 추출물이나 분리 성분을 세포와 쥐에 시험한 실험실 연구가 대부분이다. 염증, 지방간, 관절 연골 손상 모델에서 변화를 보고했지만 사람 대상 연구는 확인하지 못해 효과를 말하기에는 근거가 이르다."
@@ -181,5 +181,5 @@
     ],
     "text": "말린 가지를 황매목(黃梅木)이라 하여 오한과 발열, 신경통, 어혈로 인한 통증, 타박상 등에 써 왔다고 한국민족문화대백과사전에 적혀 있다. 열매로 짠 기름은 머리를 희게 세는 것을 늦춘다고 여겨 머릿기름으로 썼고, 어린잎은 부각으로 만들어 먹었다."
   },
-  "updatedAt": 1796806267147
+  "updatedAt": 1798274985942
 }

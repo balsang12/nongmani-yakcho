@@ -1,27 +1,35 @@
 {
   "by": "auto",
   "classic": {
-    "book": "동의보감 탕액편",
-    "bu": "풀(草部)",
-    "easy": [],
+    "book": "본초강목",
+    "bu": "나물(菜部) 유활류",
+    "easy": [
+      "몸이 허약하고 여윈 것을 보하고 기운을 돋우며 살이 오르게 하는 데 쓴다고 적었다.",
+      "머리가 어지럽거나 허리가 아픈 데에도 쓴다고 적었다.",
+      "캔 뒤 구리칼로 붉은 껍질을 긁어내고 미끈한 진을 씻어 낸 다음 쪄서 말려 쓰는 손질법을 소개했다."
+    ],
     "han": "薯蕷",
     "has": true,
-    "ki": "",
-    "kiKo": "",
-    "old": "마",
-    "orig": "",
+    "ki": "甘 溫·平 無毒",
+    "kiKo": "맛은 달고 성질은 따뜻하거나 평(平)하며 독이 없다고 적었다.",
+    "old": "",
+    "orig": "薯蕷 根 【氣味】甘, 溫、平, 無毒. 傷中, 補虛羸, 除寒熱、邪氣, 補中, 益氣力, 長肌肉, 強陰. … 主頭面游風, 頭風, 眼眩, 下氣, 止腰痛, 治虛勞、羸瘦, 充五臟, 除煩熱.",
     "sources": [
       {
-        "title": "한국한의학연구원 한의고전명저총서 - 동의보감 목차",
-        "url": "https://mediclassics.kr/books/8"
+        "title": "위키문헌 - 본초강목 菜之二 薯蕷",
+        "url": "https://zh.wikisource.org/wiki/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE/%E8%8F%9C%E4%B9%8B%E4%BA%8C"
       },
       {
-        "title": "헬스경향 - [한동하의 식의보감] 마 (2021, 생마 섭취·손질 시 주의 포함)",
-        "url": "https://www.k-health.com/news/articleView.html?idxno=55133"
+        "title": "위키문헌 - 본초숭원 薯蕷 (같은 구절 대조)",
+        "url": "https://zh.wikisource.org/zh-hant/%E6%9C%AC%E8%8D%89%E5%B4%87%E5%8E%9F"
+      },
+      {
+        "title": "한국한의학연구원 내손안에 동의보감 - 탕액편 목차",
+        "url": "https://app.mediclassics.kr/"
       }
     ],
-    "verified": false,
-    "warn": "동의보감 탕액편 풀(草部)에 薯蕷 항목이 실려 있다고 알려져 있으나, 이번 조사에서는 원문(한문)과 신뢰할 만한 번역본을 직접 읽지 못해 원문·성미·풀이 칸은 비워 두었다. 원문 대조 후 보완할 예정이다. 오늘날 대한민국약전의 산약은 마 또는 참마의 뿌리줄기를 말린 것이다."
+    "verified": true,
+    "warn": "동의보감에도 탕액편 권2 초부(草部)에 薯蕷 항목이 있고 우리말 이름을 '마'로 적었음은 목차로 확인했으나, 본문은 열리지 않아 직접 대조한 본초강목 원문을 실었다. 오늘날 대한민국약전의 산약은 마 또는 참마의 뿌리줄기를 말린 것이다. 옛 기록이며 오늘날의 효능 안내가 아니다."
   },
   "faq": [
     {
@@ -160,11 +168,11 @@
   "modern": {
     "papers": [
       {
-        "journal": "Foods",
-        "note": "초분광 영상으로 말린 마 절편용 원료의 품질을 빠르게 평가하려는 기술 연구로, 효능 연구가 아니라 품질 선별 방법에 관한 것이다.",
-        "title": "Hyperspectral Imaging-Based Rapid Assessment of Chinese Yam Quality for Dried Slice Processing.",
-        "type": "기타",
-        "url": "https://europepmc.org/article/MED/42737377",
+        "journal": "Frontiers in Immunology",
+        "note": "마 다당류의 구조와 면역 관련 작용 연구를 정리한 리뷰로, 실제 활용까지는 풀어야 할 과제가 남아 있다고 보았다.",
+        "title": "From structural code to immunomodulation: the structure-activity relationship, molecular mechanisms, and translational medicine challenges of yam (Dioscorea opposita Thunb) polysaccharides",
+        "type": "리뷰",
+        "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2026.1821913/pdf",
         "year": "2026"
       },
       {
@@ -176,12 +184,20 @@
         "year": "2026"
       },
       {
-        "journal": "Molecules",
-        "note": "식용 마가 아니라 부채마(D. nipponica)의 성분과 활성 연구를 정리한 리뷰로, 마와 다른 식물이라는 점을 확인하는 데 참고가 된다.",
-        "title": "Advances in Research on Dioscorea nipponica Makino: Chemical Constituents, Biological Activities and Developmental Prospects.",
-        "type": "리뷰",
-        "url": "https://europepmc.org/article/MED/42513142",
+        "journal": "Foods",
+        "note": "초분광 영상으로 말린 마 절편용 원료의 품질을 빠르게 평가하려는 기술 연구로, 효능 연구가 아니라 품질 선별 방법에 관한 것이다.",
+        "title": "Hyperspectral Imaging-Based Rapid Assessment of Chinese Yam Quality for Dried Slice Processing.",
+        "type": "기타",
+        "url": "https://europepmc.org/article/MED/42737377",
         "year": "2026"
+      },
+      {
+        "journal": "Nutrients",
+        "note": "산약과 소화기능에 관한 연구 27편을 모은 체계적 문헌고찰로, 사람 대상은 소규모 2편뿐이고 나머지 25편은 동물 실험이라 질 높은 임상시험이 부족하다고 밝혔다.",
+        "title": "The Effect of Dioscoreae Rhizoma on Gastrointestinal Function: A Systematic Review",
+        "type": "리뷰",
+        "url": "https://www.mdpi.com/2072-6643/17/18/2943",
+        "year": "2025"
       },
       {
         "journal": "Foods",
@@ -190,19 +206,11 @@
         "type": "리뷰",
         "url": "https://doi.org/10.3390/foods13101426",
         "year": "2024"
-      },
-      {
-        "journal": "Journal of Life Science",
-        "note": "열대마 주아 추출물과 국내 단마 추출물을 시험관에서 비교한 실험으로, 혈액 응고 관련 지표가 달라졌다고 보고했지만 동물·사람 실험은 아니다.",
-        "title": "Anti-coagulation and Platelet Aggregation Inhibitory Activities of the Ethanol Extract of Aerial Bulbils of Dioscorea alata L.",
-        "type": "기타",
-        "url": "https://www.koreascience.or.kr/article/JAKO202410280863073.pdf",
-        "year": "2024"
       }
     ],
-    "summary": "2023~2026년에 나온 마(Chinese yam) 관련 리뷰가 여러 편 있으며, 영양·기능 성분, 수확 뒤 갈변 문제 등을 정리했다. 다만 이번 조사에서 확인한 효능 관련 연구는 대부분 세포·동물 실험이나 성분 분석 수준이고, 사람을 대상으로 효과를 확인한 연구는 찾지 못했다. Europe PMC 검색은 접속 제한(429)으로 막혀 PubMed 검색 목록과 KoreaScience에서 확인한 논문만 실었다."
+    "summary": "마의 성분과 가공, 수확 뒤 갈변을 다룬 리뷰가 2024~2026년에 여러 편 나왔다. 소화기능에 관한 2025년 체계적 문헌고찰은 27편을 모았지만 사람 대상은 소규모 2편뿐이었고 나머지는 동물 실험이었다. 따라서 사람에게서의 효과는 아직 확인되었다고 보기 어려운 근거 수준이다."
   },
   "name": "마",
   "st": "ok",
-  "updatedAt": 1796374184923
+  "updatedAt": 1797843104012
 }

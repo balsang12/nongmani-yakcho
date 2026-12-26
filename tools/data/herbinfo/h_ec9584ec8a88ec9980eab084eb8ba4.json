@@ -103,6 +103,22 @@
   "modern": {
     "papers": [
       {
+        "journal": "Planta Medica 92(8)",
+        "note": "성인 대상 무작위 위약대조 임상 23건을 모아 아슈와간다 경구 섭취 후 혈중 호르몬 수치 변화를 분석한 메타분석이다.",
+        "title": "Hormonal Modulation with Withania somnifera: Systematic Review and Meta-Analysis of Randomized-controlled Trials",
+        "type": "리뷰",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41740946/",
+        "year": "2026"
+      },
+      {
+        "journal": "Pharmaceuticals 19(5)",
+        "note": "건강한 성인에게 표준화 뿌리 추출물을 쓴 연구의 안전성을 정리한 체계적 문헌고찰로, 우려 사례 보고가 주로 비표준·복합 제품과 관련됐다는 점을 배경으로 들었다.",
+        "title": "Back to the Roots: Safety and Tolerability of Standardised Ashwagandha (Withania somnifera) Root Extract in Healthy Adults",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3390/ph19050725",
+        "year": "2026"
+      },
+      {
         "journal": "Frontiers in Pharmacology 17",
         "note": "무작위 임상 20건(1,249명)을 묶어 인지·근력 지표의 변화를 보고했고, 근거 확실성은 중간~매우 낮음이었다.",
         "title": "Effects of Withania somnifera (L.) Dunal (Ashwagandha) on cognitive and physical function in adults: a systematic review and meta-analysis",
@@ -125,17 +141,9 @@
         "type": "리뷰",
         "url": "https://pubmed.ncbi.nlm.nih.gov/39348746/",
         "year": "2024"
-      },
-      {
-        "journal": "PLoS ONE 16(9)",
-        "note": "무작위 임상 5건을 모은 메타분석. 효과 크기는 작고 근거 수준은 중간~낮음이며, 장기 안전성 자료가 부족하다고 정리했다.",
-        "title": "Effect of Ashwagandha (Withania somnifera) extract on sleep: A systematic review and meta-analysis",
-        "type": "리뷰",
-        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8462692",
-        "year": "2021"
       }
     ],
-    "summary": "사람 대상 무작위 임상이 여러 건 있고 대부분 뿌리 추출물 제품 연구다. 2024년 메타분석(9건·558명)은 스트레스·불안 점수가 위약보다 낮았다고 보고했고, 2026년 메타분석(20건·1,249명)은 일부 인지·근력 지표 변화를 보고했지만 근거 확실성은 중간~매우 낮음이었다. 반면 2026년 사례 조사는 드물지만 심각한 간 손상을 정리했다. 국내에서 인정된 기능성은 특정 추출물(제2022-27호)의 '수면건강에 도움을 줄 수 있음' 하나뿐이며, 그 원료로 만든 인정 건강기능식품에만 쓸 수 있다."
+    "summary": "사람 대상 무작위 임상이 여러 건 있고 대부분 뿌리 추출물 제품 연구다. 2024년 메타분석(9건·558명)은 스트레스·불안 점수가 위약보다 낮았다고 보고했고, 2026년 메타분석(20건·1,249명)은 일부 인지·근력 지표 변화를 보고했지만 근거 확실성은 중간~매우 낮음이었다. 반면 2026년 사례 조사는 드물지만 심각한 간 손상을 정리했다. 국내에서 인정된 기능성은 특정 추출물(제2022-27호)의 '수면건강에 도움을 줄 수 있음' 하나뿐이며, 그 원료로 만든 인정 건강기능식품에만 쓸 수 있다. 2026년에는 호르몬 수치에 관한 메타분석(23건)과, 표준화 뿌리 추출물의 안전성을 따로 정리한 체계적 문헌고찰도 나왔다."
   },
   "name": "아슈와간다",
   "st": "check",
@@ -174,5 +182,5 @@
     ],
     "text": "인도 전통의학 아유르베다에서 오랫동안 약초로 써 온 식물이다. 다만 이는 전통적 쓰임을 소개한 것이고, 국내에서 뿌리·가루·차를 식품으로 팔 수 있다는 뜻은 아니다."
   },
-  "updatedAt": 1796676960000
+  "updatedAt": 1798145408962
 }

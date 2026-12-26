@@ -170,6 +170,14 @@
         "year": "2024"
       },
       {
+        "journal": "Antioxidants",
+        "note": "보리수나무 열매 추출물을 털 없는 생쥐에게 먹인 뒤 자외선에 의한 피부 손상 지표가 줄어드는지를 살핀 실험이다.",
+        "title": "Elaeagnus umbellata Fruit Extract Protects Skin from Ultraviolet-Mediated Photoaging in Hairless Mice",
+        "type": "동물 실험",
+        "url": "https://www.mdpi.com/2076-3921/13/2/195",
+        "year": "2024"
+      },
+      {
         "journal": "Saudi Journal of Biological Sciences",
         "note": "보리수나무 열매의 영양 성분과 폴리페놀, 실험에서 보고된 항산화·항염 작용 등을 정리한 문헌 리뷰다.",
         "title": "Elaeagnus umbellata: A miraculous shrub with potent health-promoting benefits from Northwest Himalaya",
@@ -186,7 +194,7 @@
         "year": "2023"
       }
     ],
-    "summary": "보리수나무 열매에는 안토시아닌 등 폴리페놀과 비타민 C가 들어 있고, 라이코펜 원료로도 연구된다. 다만 건강 관련 내용은 세포·동물 실험과 이를 정리한 리뷰, 2024년 선충 실험 수준이며, 사람 대상 연구는 확인하지 못했다. 뜰보리수는 열매 크기·당도 같은 품종 특성 연구가 주를 이룬다."
+    "summary": "보리수나무 열매에는 안토시아닌 등 폴리페놀과 비타민 C가 들어 있고, 라이코펜 원료로도 연구된다. 건강 관련 내용은 세포·동물 실험(2024년 생쥐 피부 실험, 선충 실험 등)과 이를 정리한 리뷰 수준이며, 사람 대상 연구는 확인하지 못했다. 뜰보리수는 열매 크기·당도 같은 품종 특성 연구가 주를 이룬다."
   },
   "name": "보리수",
   "st": "ok",
@@ -207,5 +215,5 @@
     ],
     "text": "보리수나무는 우리나라 민간에서 소화불량과 기침에 써 온 민간약으로 알려져 있다. 생약학 연구에서는 이 민간약의 기원이 보리수나무(Elaeagnus umbellata)의 가지라고 밝혔으며, 열매가 아니라 가지를 쓴 것이라는 점에 주의해야 한다. 한국민족문화대백과사전은 열매를 기침·설사 등에 써 왔다고 소개하며, 뜰보리수도 중국·한국·일본에서 오래 재배되며 전통 의약에 쓰였다고 보고된다."
   },
-  "updatedAt": 1796849962246
+  "updatedAt": 1798318120299
 }

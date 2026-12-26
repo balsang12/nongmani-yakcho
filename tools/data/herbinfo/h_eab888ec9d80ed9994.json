@@ -5,7 +5,9 @@
     "bu": "풀(草部)",
     "easy": [
       "(원문 미대조) 『동의보감』에 '겨ᄋᆞ사리너출'이라는 한글 이름으로 실려 있다고 한국민족문화대백과사전은 적었다.",
-      "(원문 미대조) 같은 백과사전은 열을 내리고 독을 풀며 땀을 내는 약으로 알려져, 감기·몸살로 열이 나고 온몸이 아플 때 줄기를 달여 먹었다고 적었다."
+      "(원문 미대조) 같은 백과사전은 열을 내리고 독을 풀며 땀을 내는 약으로 알려져, 감기·몸살로 열이 나고 온몸이 아플 때 줄기를 달여 먹었다고 적었다.",
+      "(원문 대조) 『동의보감』 내경편 진액(津液) 문의 단방에는 인동덩굴 줄기(忍冬藤)가 오래 맺힌 기운을 흩어 땀을 내게 하니 달여 마시면 좋다고 『단계심법』을 인용해 적었다.",
+      "(원문 대조) 잡병편 옹저(癰疽) 문에는 뿌리·줄기·꽃·잎을 가리지 않고 술에 담갔다가 말려 가루 내어 환으로 빚는 '인동환(忍冬丸)'을 여러 종기와 헌데에 두루 쓴다고 적었다."
     ],
     "han": "忍冬",
     "has": true,
@@ -17,10 +19,18 @@
       {
         "title": "한국민족문화대백과사전 - 인동",
         "url": "https://encykorea.aks.ac.kr/Article/E0046860"
+      },
+      {
+        "title": "위키문헌 - 동의보감/내경편 (원문)",
+        "url": "https://ko.wikisource.org/wiki/%EB%8F%99%EC%9D%98%EB%B3%B4%EA%B0%90/%EB%82%B4%EA%B2%BD%ED%8E%B8"
+      },
+      {
+        "title": "위키문헌 - 동의보감/잡병편 (원문)",
+        "url": "https://ko.wikisource.org/wiki/%EB%8F%99%EC%9D%98%EB%B3%B4%EA%B0%90/%EC%9E%A1%EB%B3%91%ED%8E%B8"
       }
     ],
     "verified": false,
-    "warn": "한국한의학연구원 내손안에 동의보감에서 탕액편 草部 5.47 旋花(pages/2501), 5.48 蘭草(pages/2502)까지는 확인했고 忍冬은 그다음 항목(pages/2503, 5.49로 추정)이지만 이 페이지가 열리지 않아 원문과 대조하지 못했다. 성미·원문 구절은 비워 두었다."
+    "warn": "탕액편 草部 忍冬 항목(내손안에 동의보감 pages/2503 추정)은 이번에도 열리지 않아 성미·원문 칸은 비워 두었다. 대신 위키문헌에 실린 동의보감 내경편·잡병편 원문에서 인동 관련 단방·처방 구절을 확인해 풀이에 더했다."
   },
   "faq": [
     {
@@ -169,6 +179,14 @@
         "year": "2025"
       },
       {
+        "journal": "Frontiers in Plant Science",
+        "note": "인동덩굴 조직배양과 유도 처리로 클로로겐산 같은 주요 성분을 더 많이 만들어 내는 방법을 정리한 재배·생산 기술 리뷰다.",
+        "title": "Regulatory mechanisms and biosynthesis of chlorogenic acid in Lonicera japonica: insights from tissue culture and inducer treatments",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3389/fpls.2025.1567140",
+        "year": "2025"
+      },
+      {
         "journal": "Frontiers in Oncology",
         "note": "금은화에서 밝혀진 화합물 507종을 정리하고 항암 기전 연구, 체내 동태, 품질 관리, 독성 자료를 모은 문헌 리뷰다.",
         "title": "Lonicerae Japonicae Flos with the homology of medicine and food: a review of active ingredients, anticancer mechanisms, pharmacokinetics, quality control, toxicity and applications",
@@ -206,5 +224,5 @@
     ],
     "text": "한방에서는 인동덩굴의 꽃봉오리를 '금은화', 잎과 줄기를 '인동'이라는 서로 다른 약재로 구분한다. 민간에서는 열이 심한 감기·몸살이나 종기에 줄기를 달여 썼다고 전한다."
   },
-  "updatedAt": 1796763487307
+  "updatedAt": 1798231791966
 }

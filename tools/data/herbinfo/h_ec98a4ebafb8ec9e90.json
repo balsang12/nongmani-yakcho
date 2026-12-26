@@ -31,32 +31,37 @@
       "q": "오미자 제철은 언제인가요?"
     },
     {
-      "a": "붉은빛이 선명하게 남아 있는 것을 고르세요. 색이 갈색이거나 옅은 알이 많으면 너무 일찍 땄거나 보관이 좋지 않았을 수 있고, 곰팡이 흔적이 있는 것은 피해야 합니다.",
+      "a": "알이 크고 과육이 두꺼우며 붉은빛이 선명한 것을 고르세요. 색이 갈색이거나 옅은 알이 많으면 너무 일찍 땄거나 오래된 것일 수 있고, 곰팡이 흔적이 있는 것은 피해야 합니다.",
       "q": "말린 오미자는 어떤 것을 골라야 하나요?"
     },
     {
-      "a": "밀봉해서 서늘한 곳(냉장 등 저온)에 보관하는 것이 좋습니다. 저온에 둔 오미자가 실온·창고에 둔 것보다 붉은 색소가 덜 줄고 곰팡이 피해도 관리하기 쉬웠다는 연구가 있습니다.",
+      "a": "밀봉해서 냉장 보관하세요. 산림청 자료는 냉장하면 약 10개월까지 색이 잘 유지된다고 설명합니다. 실내에서는 갈색으로 빨리 변하고, 8개월 넘게 두면 곰팡이가 생기기 쉽습니다.",
       "q": "말린 오미자는 어떻게 보관하나요?"
     },
     {
       "a": "아니요, 국내에서 한약재 오미자로 쓰는 것은 붉은 열매가 길게 늘어져 달리는 오미자뿐입니다. 흑오미자는 열매가 검고, 남오미자는 늘푸른 덩굴에 열매가 공처럼 뭉쳐 달려 겉모습으로 구별됩니다.",
       "q": "흑오미자나 남오미자도 오미자인가요?"
+    },
+    {
+      "a": "4℃ 냉장에서 9일 정도까지입니다(산림청 자료). 쉽게 무르므로 받는 대로 청을 담그거나 말리는 것이 좋습니다.",
+      "q": "생오미자는 며칠이나 두고 먹을 수 있나요?"
     }
   ],
   "id": {
     "eat": "말린 열매를 찬물에 하룻밤 우려낸 물로 오미자차나 화채를 만들어 마신다.",
     "eng": "Chinese magnolia vine",
     "family": "오미자과",
-    "grade": "말린 오미자는 붉은빛이 선명하게 남아 있는 것이 좋다. 덜 익은 생과용 시기에 따서 말리면 씨껍질이 갈색이거나 색이 옅은 상품성 낮은 알이 많아지고, 저장 조건이 나쁘면 붉은빛이 바래고 곰팡이 피해가 생길 수 있다.",
+    "grade": "알이 크고 과육이 두꺼우며 붉은빛이 선명하게 남은 것이 좋다. 덜 익었을 때 따서 말리면 색이 옅거나 갈색인 알이 많아진다. 품질 규격은 열매꼭지 같은 이물질을 1% 미만으로 본다.",
     "habitat": "잎이 지는 덩굴나무로, 국내에서는 함경북도 백두대간에서 경상북도·전라남도에 걸쳐 산에서 자라며, 중국 동북부·북부와 일본 홋카이도~혼슈 중부에도 분포한다.",
     "look": {
       "flower": "4월 말~6월 말에 지름 1.5cm 정도의 연한 노란빛이 도는 흰 꽃이 핀다. 꽃잎은 6~9장이다.",
       "fruit": "8월 말~10월 중순에 지름 6~12mm 안팎의 붉은 둥근 열매가 이삭처럼 길게 늘어져 달린다. 열매 하나에 표면이 매끈한 씨가 1~2개 들어 있다.",
       "leaf": "어긋나게 달리는 넓은 타원형~달걀형 잎으로 길이 7~10cm 안팎이며 가장자리에 잔톱니가 있다. 잎 윗면 가운데 맥 부분이 움푹 들어가 보인다.",
+      "smell": "말린 열매는 특유의 냄새가 약하게 난다.",
       "stem": "다른 물체를 감고 오르는 낙엽성 덩굴줄기이며, 겨울눈은 길쭉한 달걀 모양(3~6mm)이다."
     },
     "parts": "열매(생과·건과)",
-    "prep": "",
+    "prep": "생과는 금방 무르므로 4℃ 냉장에서도 9일 안팎까지만 둘 수 있다. 바로 쓰지 않을 것은 말리거나 청으로 담근다. 말린 것은 열매꼭지와 부스러기, 곰팡이 핀 알을 골라낸 뒤 쓴다.",
     "sci": "Schisandra chinensis (Turcz.) Baill.",
     "season": {
       "collect": [
@@ -86,10 +91,18 @@
       {
         "title": "건조 오미자의 저장중 품질변화 (Changes of Quality in Dried Omija During Storage, 2001)",
         "url": "https://koreascience.kr/article/JAKO200111920918953.pub?lang=en"
+      },
+      {
+        "title": "식품의약품안전청 식·약 공용 한약재 관능검사지침 Ⅰ (2009)",
+        "url": "https://m.korea.kr/expertWeb/resources/files/data/document_file/2009/%EC%8B%9D%EC%95%BD%EA%B3%B5%EC%9A%A9%ED%95%9C%EC%95%BD%EC%9E%AC%EA%B4%80%EB%8A%A5%EA%B2%80%EC%82%AC%EC%A7%80%EC%B9%A8%EB%82%B4%EC%A7%80%5B1%5D.pdf"
+      },
+      {
+        "title": "서울신문 - 농촌진흥청, 추석 선물용 약용작물 5종 소개",
+        "url": "https://go.seoul.co.kr/news/prnewsView.php?id=449558"
       }
     ],
-    "store": "말린 오미자는 습기와 곰팡이를 막도록 밀봉 포장해 서늘한 곳(저온)에 두는 것이 좋다. 실온·창고보다 저온에 둔 쪽이 붉은빛과 색소(안토시아닌)가 더 오래 유지되었다는 연구가 있다.",
-    "taste": "신맛이 뚜렷하다(같은 속의 흑오미자는 이보다 신맛이 적다)."
+    "store": "말린 오미자는 습기를 막아 냉장하는 것이 가장 좋다. 산림청 자료에 따르면 냉장하면 약 10개월까지 색이 잘 유지되고, 실내에 두면 갈색으로 빨리 변하며, 8개월 넘게 오래 두면 곰팡이가 생겨 상품성이 떨어진다.",
+    "taste": "처음에는 시고 나중에 떫고 쓴맛이 난다(같은 속의 흑오미자는 이보다 신맛이 적다)."
   },
   "lookSources": [
     {
@@ -137,6 +150,22 @@
     "papers": [
       {
         "journal": "Frontiers in Pharmacology",
+        "note": "오미자와 장내 미생물의 관계를 다룬 연구를 정리했으며, 사람에게서 효과를 확인할 질 높은 임상시험이 부족하다고 밝혔다.",
+        "title": "Modulation of disease-associated gut microbiota by Schisandra chinensis: a literature review",
+        "type": "리뷰",
+        "url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1721950/full",
+        "year": "2026"
+      },
+      {
+        "journal": "Frontiers in Pharmacology",
+        "note": "근육이 줄어든 동물 실험 11편을 모아 분석했더니 근육 무게는 늘었으나 쥐는 힘에는 차이가 없었고, 연구마다 결과 차이가 컸다.",
+        "title": "Effects of schisandra extract on muscle atrophy: a systematic review and meta-analysis of preclinical studies",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.3389/fphar.2026.1766559",
+        "year": "2026"
+      },
+      {
+        "journal": "Frontiers in Pharmacology",
         "note": "고지방 먹이를 준 생쥐와 간세포 실험에서 오미자 추출물과 분획이 간 지방·혈중 지질 지표에 미친 영향을 살폈으며, 저자들도 사람 대상 확인이 필요하다고 밝혔다.",
         "title": "Schisandra chinensis alleviates Hypertriglyceridemia in nonalcoholic fatty liver disease by modulating the gut microbiota and hepatic lipid metabolism: identification of its active fractions",
         "type": "동물 실험",
@@ -158,17 +187,9 @@
         "type": "리뷰",
         "url": "https://doi.org/10.1186/s13020-025-01096-z",
         "year": "2025"
-      },
-      {
-        "journal": "Nutrients",
-        "note": "리그난·플라보노이드·페놀산·유기산 등 오미자 주요 성분과 그 생물학적 활성에 관한 연구를 묶어 살펴본 리뷰이다.",
-        "title": "A Review of the Biological Activity and Structure–Property Relationships of the Main Compounds from Schisandra chinensis",
-        "type": "리뷰",
-        "url": "https://doi.org/10.3390/nu17030436",
-        "year": "2025"
       }
     ],
-    "summary": "최근 연구는 대부분 세포·동물 실험이며, 열매에 든 리그난(쉬산드린류 등)을 중심으로 간 보호·항산화·지질 대사 관련 작용을 살핀 것이 많다. 2025년 체계적 문헌고찰과 2026년 지방간 연구도 동물·세포 수준이라, 사람에게 같은 효과가 있는지는 아직 확인되지 않았다."
+    "summary": "최근 연구는 대부분 세포·동물 실험이며, 열매에 든 리그난(쉬산드린류 등)을 중심으로 간 보호·지질 대사·근육·장내 미생물과의 관계를 살핀 것이 많다. 2026년에 나온 동물 실험 종합 분석에서는 근육 무게는 늘었지만 힘의 차이는 확인되지 않았다. 2026년 문헌 고찰도 사람 대상의 질 높은 임상시험이 부족하다고 지적해, 사람에게 같은 효과가 있는지는 아직 확인되지 않았다."
   },
   "name": "오미자",
   "st": "ok",
@@ -176,5 +197,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1796288025321
+  "updatedAt": 1797756705938
 }

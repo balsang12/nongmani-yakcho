@@ -140,6 +140,30 @@
   "modern": {
     "papers": [
       {
+        "journal": "Molecules",
+        "note": "지황 뿌리의 식물 특성·가공(숙지황 만들기)·성분·약리 연구를 폭넓게 모아 정리한 종설이다.",
+        "title": "A Comprehensive Review of Radix Rehmanniae (Rehmannia glutinosa): Botany, Traditional Uses, Processing Technology, Phytochemistry, Pharmacology, and Metabolomics",
+        "type": "리뷰",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43176926",
+        "year": "2026"
+      },
+      {
+        "journal": "Molecules",
+        "note": "지황에서 확인된 이리도이드·페닐에타노이드 등 성분군과 보고된 생리활성을 분류해 정리했다.",
+        "title": "Phytochemistry and Pharmacological Activities of Rehmannia glutinosa: A Comprehensive Review",
+        "type": "리뷰",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42883202/",
+        "year": "2026"
+      },
+      {
+        "journal": "Frontiers in Nutrition",
+        "note": "지황 다당류의 구조와 실험 연구 결과를 정리하면서, 몸에 잘 흡수되지 않는 점 등 실제 활용의 걸림돌도 짚었다.",
+        "title": "Rehmannia glutinosa polysaccharides: a review on structural features, pharmacological potential, and advanced delivery systems",
+        "type": "리뷰",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41929773/",
+        "year": "2026"
+      },
+      {
         "journal": "Frontiers in Molecular Biosciences",
         "note": "지황 뿌리의 주요 성분 카탈폴의 여러 약리 작용과 안전성을 정리하며, 근거 대부분이 동물·세포 실험이라 임상시험이 더 필요하다고 밝혔다.",
         "title": "Catalpol: an natural multifunctional iridoid glycoside with promising therapeutic properties",
@@ -154,27 +178,11 @@
         "type": "리뷰",
         "url": "https://doi.org/10.15537/smj.2025.46.7.20240572",
         "year": "2025"
-      },
-      {
-        "journal": "Current Issues in Molecular Biology",
-        "note": "지황 성분과 질환 관련 단백질의 연결을 컴퓨터 분석(네트워크 약리학·분자 도킹)으로 추정한 연구로, 실험 검증은 앞으로의 과제로 남겼다.",
-        "title": "Exploring the Therapeutic Potential of Rehmannia glutinosa: A Network Pharmacology and Molecular Docking Analysis Across Multiple Diseases",
-        "type": "기타",
-        "url": "https://doi.org/10.3390/cimb47050329",
-        "year": "2025"
-      },
-      {
-        "journal": "Frontiers in Pharmacology",
-        "note": "지황을 숙지황으로 가공할 때 성분이 어떻게 바뀌는지와, 난소 기능 저하와 관련해 제시된 작용 가능성을 정리했다.",
-        "title": "Changes in Rehmanniae Radix processing and their impact on ovarian hypofunction: potential mechanisms of action",
-        "type": "리뷰",
-        "url": "https://doi.org/10.3389/fphar.2024.1426972",
-        "year": "2024"
       }
     ],
-    "summary": "최근 지황 연구는 카탈폴 같은 이리도이드 성분과 숙지황 가공에 따른 성분 변화를 정리한 리뷰가 중심이며, 근거 대부분은 세포·동물 실험이나 컴퓨터 분석이다. 사람 대상으로는 지황이 든 복합 처방의 메타분석이 있으나 연구의 질이 낮고 지황 단독의 효과를 보여 주는 것은 아니다."
+    "summary": "2026년에 지황 뿌리의 성분·가공·약리 연구를 정리한 종설이 여럿 나왔다. 다만 대부분 실험실·동물 연구를 모은 것이고, 사람 대상 근거는 일부 처방 연구에 한정돼 근거 수준은 아직 제한적이다. 숙지황 등은 약재로 주로 쓰이므로 식품 섭취와 연구 결과를 같은 것으로 보면 안 된다."
   },
   "name": "지황",
   "st": "limit",
-  "updatedAt": 1796806267147
+  "updatedAt": 1798274985942
 }

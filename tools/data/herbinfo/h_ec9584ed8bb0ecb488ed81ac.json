@@ -94,6 +94,7 @@
     {
       "danger": "무해",
       "how": "엉겅퀴(Cirsium japonicum var. maackii)는 같은 국화과로, 깃처럼 깊게 갈라진 잎과 자주색 머리 모양 꽃이 아티초크와 비슷하다. 들에서 저절로 자라는 풀이고 아티초크와는 다른 상품이다.",
+      "name": "엉겅퀴",
       "points": [
         "엉겅퀴는 키 50~100cm로, 잎 가장자리에 톱니와 가시가 있고 온몸에 흰 털이 있다. 아티초크는 키가 1.4~2m까지 크고 잎이 은빛 도는 회녹색이다.",
         "엉겅퀴는 6~8월에 가지와 줄기 끝마다 자주색 꽃송이가 여럿 달린다. 아티초크는 지름 8~15cm의 주먹만 한 봉오리가 두꺼운 꽃턱잎에 싸여 달린다.",
@@ -103,6 +104,7 @@
     {
       "danger": "무해",
       "how": "카르둔은 아티초크와 같은 종(Cynara cardunculus)의 다른 재배형으로 겉모습이 매우 비슷하다.",
+      "name": "카르둔",
       "points": [
         "카르둔은 꽃봉오리가 작고 가시가 많으며, 주로 잎자루를 먹는다.",
         "아티초크는 크고 둥근 꽃봉오리를 먹는다."
@@ -118,6 +120,14 @@
         "type": "사람 대상",
         "url": "https://scidok.sulb.uni-saarland.de/bitstream/20.500.11880/41417/1/1-s2.0-S1933287425004842-main.pdf",
         "year": "2026"
+      },
+      {
+        "journal": "Diabetes & Metabolic Syndrome: Clinical Research & Reviews",
+        "note": "아티초크 섭취·보충이 혈중 지질·혈당 같은 심혈관 대사 지표와 어떤 관련이 있는지 여러 임상시험을 모아 분석한 체계적 문헌고찰이다.",
+        "title": "Artichoke and cardiometabolic health: A systematic and meta-analytic synthesis of current evidence",
+        "type": "리뷰",
+        "url": "https://doi.org/10.1016/j.dsx.2025.103328",
+        "year": "2025"
       },
       {
         "journal": "Biology 14(4)",
@@ -136,20 +146,12 @@
         "year": "2024"
       },
       {
-        "journal": "Critical Reviews in Food Science and Nutrition 58(15)",
-        "note": "아티초크 추출물 무작위 시험 9건(702명)을 메타분석했다. 추출물 제품 연구다.",
-        "title": "Lipid-lowering activity of artichoke extracts: A systematic review and meta-analysis",
+        "journal": "Foods",
+        "note": "손질하고 남는 겉꽃턱잎·줄기·잎 같은 부산물의 성분과 식품 소재로서의 쓰임을 정리한 리뷰다.",
+        "title": "Globe Artichoke (Cynara scolymus L.) By-Products in Food Applications: Functional and Biological Properties",
         "type": "리뷰",
-        "url": "https://cris.unibo.it/handle/11585/722274",
-        "year": "2018"
-      },
-      {
-        "journal": "생물환경조절학회지 19(1)",
-        "note": "제주 무가온 하우스에서 정식 시기별 아티초크 생육과 수량을 비교한 국내 재배 연구다.",
-        "title": "제주지역에서 무가온 하우스재배시 아티초크 정식시기가 생육 및 수량에 미치는 영향",
-        "type": "기타",
-        "url": "https://db.koreascholar.com/Article/Detail/252538",
-        "year": "2010"
+        "url": "https://doi.org/10.3390/foods13101427",
+        "year": "2024"
       }
     ],
     "summary": "연구는 주로 잎·봉오리 추출물을 쓴 것이다. 2018년 메타분석(무작위 시험 9건·702명)은 혈중 지질 수치 변화를 보고했고, 2025년 리뷰는 혈압 변화가 1~4mmHg 정도로 작으며 근거가 들쭉날쭉하다고 정리했다. 2026년 소규모 예비 임상(40명)은 잎 추출물과 간 지방 지표 변화를 보고했지만 규모가 작아 확정적이지 않다. 2024년 리뷰도 세포·동물 연구가 중심이어서 임상이 더 필요하다고 밝혔다. 식약처는 '아티초크추출물'을 개별인정형 건강기능식품 원료(제2010-8호)로 인정했고, 이 기능성은 인정받은 원료로 만든 건강기능식품 제품에만 표시할 수 있으며 생 아티초크에는 쓸 수 없다."
@@ -165,5 +167,5 @@
     ],
     "text": "유럽의약품청(EMA) 약초의약품위원회는 잎 제품이 소화불량·더부룩함에 오래 쓰여 온 것을 전통적 사용으로 인정했으나, 임상 근거는 부족하다고 밝혔다. 간·담도 질환이 있거나 국화과 알레르기가 있는 사람은 쓰면 안 되는 제품으로 적었다. 이는 잎 의약품 평가이고 먹는 꽃봉오리 이야기가 아니다."
   },
-  "updatedAt": 1796720030245
+  "updatedAt": 1798188581107
 }

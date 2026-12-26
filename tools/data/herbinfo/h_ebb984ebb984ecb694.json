@@ -133,6 +133,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Frontiers in Plant Science",
+        "note": "국립수목원 연구진이 참여해 일월비비추(H. capitata) 무리의 종 경계를 유전자와 형태로 다시 정리하고 한국·일본에서 새 분류군 2가지를 기재했다(비비추 자체가 아닌 가까운 무리).",
+        "title": "Delimiting species boundaries in Hosta section Capitatae (Asparagaceae) using MIG-seq and morphological analyses: taxonomic revision with new taxa from Korea and Japan",
+        "type": "기타",
+        "url": "https://doi.org/10.3389/fpls.2025.1668561",
+        "year": "2025"
+      },
+      {
         "journal": "PhytoKeys",
         "note": "일본 시코쿠의 비비추속 시료를 유전자 분석해, 비비추(H. longipes)의 여러 변종이 서로 다른 계통으로 나뉜다고 보고한 분류학 연구다.",
         "title": "Molecular phylogeny and taxonomy of Hosta (Asparagaceae) on Shikoku Island, Japan, including five new species, one new subspecies, and two new status assignments",
@@ -154,5 +162,5 @@
     ],
     "text": "한국민족문화대백과사전은 비비추의 어린 잎을 나물로 먹고, 관상용으로도 기른다고 소개한다. 약으로 쓴 구체적인 부위나 효능 기록은 이 항목에 나와 있지 않다."
   },
-  "updatedAt": 1796547041251
+  "updatedAt": 1798015789909
 }

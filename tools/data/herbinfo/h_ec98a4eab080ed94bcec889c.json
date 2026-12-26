@@ -90,10 +90,14 @@
       {
         "title": "산림청 임산물 재배기술 — 오갈피나무(약용류)",
         "url": "https://forest.go.kr/kfs/images/data/down/imsan/imsan_05_03.pdf"
+      },
+      {
+        "title": "봄의 전령, 산채 — 맛과 향기를 넘어 이용으로 (농촌진흥청 RDA인테러뱅, 2012)",
+        "url": "https://www.nongsaro.go.kr/portal/ps/psv/psvr/psvrc/rdaInterDtl.ps?menuId=PS00063&cntntsNo=34272"
       }
     ],
     "store": "",
-    "taste": ""
+    "taste": "쓴맛이 있어 데쳐 헹구거나 장아찌로 담가 쓴맛을 줄여 먹는다."
   },
   "lookSources": [
     {
@@ -211,5 +215,5 @@
     "sources": [],
     "text": ""
   },
-  "updatedAt": 1796547041251
+  "updatedAt": 1798015789909
 }

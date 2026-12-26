@@ -27,6 +27,7 @@
   ],
   "id": {
     "eat": "말린 잎을 차로 우리거나 가루로 만들어 음료·반죽에 조금씩 넣는다. 생잎은 국이나 볶음에 시금치처럼 쓴다. 원산지에서는 길쭉한 어린 꼬투리를 카레·국에 넣어 먹는다.",
+    "eng": "Moringa, Drumstick tree",
     "family": "모링가과 모링가속",
     "grade": "",
     "habitat": "인도 북부 원산의 열대 나무로, 원산지에서는 10~12m까지 빨리 자란다. 서리와 얼음을 견디지 못한다. 국내에서는 전남(순천·완도·장흥·강진)과 제주 등 남부 지역 하우스에서 주로 키우고, 강원 철원처럼 한해살이로 심어 잎을 거두는 곳도 있다.",
@@ -87,22 +88,13 @@
   ],
   "lookalikes": [
     {
-      "danger": "주의",
-      "how": "같은 나무지만 뿌리와 나무껍질은 국내 식품원료 목록의 사용 부위(줄기·잎·열매·씨앗)에 없다. 뿌리 맛이 고추냉이와 비슷해 '고추냉이나무(horseradish tree)'라는 별명이 있다.",
-      "name": "모링가 뿌리",
-      "points": [
-        "뿌리·껍질을 캐서 식품으로 팔지 않는다.",
-        "임신 중에는 뿌리·껍질·꽃을 피하라는 안내가 있다.",
-        "판매 부위를 '잎', '씨앗'처럼 정확히 적는다."
-      ]
-    },
-    {
       "danger": "무해",
       "how": "모링가 뿌리 맛이 고추냉이처럼 매워 영어 별명이 비슷하지만, 고추냉이는 전혀 다른 식물(배추과 풀)이다.",
       "name": "고추냉이",
       "points": [
         "고추냉이는 물가에서 자라는 풀이고, 모링가는 깃꼴 겹잎이 달린 나무다.",
-        "'와사비나무'라는 이름으로 모링가를 팔면 혼동을 준다."
+        "'와사비나무'라는 이름으로 모링가를 팔면 혼동을 준다.",
+        "모링가 뿌리·나무껍질은 국내 식품원료 목록의 사용 부위가 아니므로, 뿌리를 '와사비 대용'처럼 파는 것은 피한다."
       ]
     }
   ],
@@ -133,6 +125,14 @@
         "year": "2025"
       },
       {
+        "journal": "Nutrients",
+        "note": "잎·씨·꼬투리 등 부위별 성분과 영양, 실험 연구 결과를 폭넓게 정리한 리뷰다.",
+        "title": "Exploring the Phytochemical, Pharmacological and Nutritional Properties of Moringa oleifera: A Comprehensive Review",
+        "type": "리뷰",
+        "url": "https://www.mdpi.com/2072-6643/16/19/3423",
+        "year": "2024"
+      },
+      {
         "journal": "Anais da Academia Brasileira de Ciências 93(suppl 4)",
         "note": "모링가를 식품 소재로 쓴 연구를 정리했다. 사람 연구는 소규모 1건 수준이고, 동물 독성 결과가 엇갈려 안전한 양이 정해지지 않았다고 지적했다.",
         "title": "Moringa oleifera potential as a functional food and a natural food additive: a biochemical approach",
@@ -146,8 +146,21 @@
   "name": "모링가",
   "st": "ok",
   "traditional": {
-    "sources": [],
-    "text": ""
+    "sources": [
+      {
+        "title": "Nutrients 2024 — Exploring the Phytochemical, Pharmacological and Nutritional Properties of Moringa oleifera: A Comprehensive Review",
+        "url": "https://www.mdpi.com/2072-6643/16/19/3423"
+      },
+      {
+        "title": "Front Pharmacol 2024 — Moringa oleifera (drumstick tree)—nutraceutical, cosmetological and medicinal importance: a review",
+        "url": "https://doi.org/10.3389/fphar.2024.1288382"
+      },
+      {
+        "title": "Moringa oleifera: An Updated Comprehensive Review of Its Pharmacological Activities, Ethnomedicinal, Phytopharmaceutical Formulation, Clinical, Phytochemical, and Toxicological Aspects (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9916933"
+      }
+    ],
+    "text": "모링가는 인도 아대륙이 원산지로, 그 지역에서 오랫동안 전통 의학에 써 왔다고 최근 리뷰들이 정리한다. 원산지와 열대 지역에서는 어린 꼬투리와 생잎을 채소처럼 먹어 왔고, 씨에서 짠 기름('벤 오일')도 써 왔다. 다만 리뷰들은 전해 오는 쓰임 가운데 상당수가 아직 과학적으로 확인되지 않았다고 덧붙인다."
   },
-  "updatedAt": 1796503826514
+  "updatedAt": 1797972609771
 }

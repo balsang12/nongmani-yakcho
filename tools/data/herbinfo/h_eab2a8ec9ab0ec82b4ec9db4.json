@@ -44,18 +44,23 @@
     {
       "a": "열매가 붉은빛·주황빛인 것은 붉은겨우살이라는 품종입니다. 일반 겨우살이 열매는 반투명한 연노란색입니다.",
       "q": "열매가 붉은 것도 겨우살이인가요?"
+    },
+    {
+      "a": "원산지와 회수 공지를 먼저 확인하세요. 2026년 7월 식약처는 중국산 수입 '곡기생'(말린 겨우살이, 600g, 소비기한 2029년 3월 30일)에서 카드뮴이 기준(0.3ppm)을 넘는 0.4ppm 나와 회수했습니다. 해당 제품을 가지고 있다면 먹지 말고 구입처에 반품하세요.",
+      "q": "수입 겨우살이는 괜찮은가요?"
     }
   ],
   "id": {
     "eat": "말린 줄기·잎을 달여 차처럼 마신다.",
     "eng": "Korean mistletoe",
     "family": "단향과(Santalaceae) — 예전 분류로는 겨우살이과로 따로 두었다",
-    "grade": "",
+    "grade": "식약처(당시 식약청) 관능검사지침은 잎이 달린 어린 가지와 잎이 많은 것을 좋은 물건으로 본다. 줄기는 황록색~황갈색이며, 적갈색~회갈색이면 다른 약재인 상기생일 수 있다. 수입품은 2026년 7월 카드뮴 기준 초과로 회수된 사례가 있으니 원산지와 수입업체 표시를 확인한다.",
     "habitat": "다른 나무 가지에 붙어 사는 상록성 반기생 식물. 신갈나무·굴참나무 등 참나무류에 가장 많고 밤나무·돌배나무·팽나무·물오리나무·자작나무·느릅나무 등에도 붙는다. 햇빛이 잘 드는 높은 산 능선의 신갈나무 숲에 많고, 기주목의 7~10m 이상 높은 곳에 주로 달린다. 국립공원 안에서 겨우살이 같은 임산물을 캐는 것은 불법이며, 상록이라 겨울에 눈에 잘 띄어 해마다 겨울철 불법 채취 단속이 이루어진다(환경부 보도자료, 2017).",
     "look": {
       "flower": "암수딴그루이며 이른 봄 가지 끝에 자루 없는 작은 노란 꽃이 핀다.",
       "fruit": "둥근 장과로 지름 6~9mm 정도이며, 가을에 반투명한 연노란색으로 익는다. 과육은 끈적한 점액질이다.",
       "leaf": "잎은 마주나고 자루가 없는 피침형으로 길이 3~6cm, 너비 0.6~1.2cm다. 두껍고 짙은 녹색이며 끝이 뭉툭하고 털이 없다.",
+      "smell": "말린 것은 냄새가 거의 없다.",
       "stem": "가지는 둥글고 황록색이며 두 갈래씩 계속 갈라져 지름 1m 안팎의 새 둥지 같은 덩어리를 이룬다. 마디 사이는 3~6cm다."
     },
     "parts": "잎이 붙은 줄기와 가지(말려서 씀)",
@@ -92,10 +97,22 @@
       {
         "title": "인천광역시 게시 환경부 보도자료 - 국립공원 겨우살이 등 임산물 불법 채취 집중 단속(2017)",
         "url": "https://www.incheon.go.kr/IC010101/view?nttNo=9586"
+      },
+      {
+        "title": "식품의약품안전청 식·약 공용 한약재 관능검사지침 Ⅰ (2009)",
+        "url": "https://m.korea.kr/expertWeb/resources/files/data/document_file/2009/%EC%8B%9D%EC%95%BD%EA%B3%B5%EC%9A%A9%ED%95%9C%EC%95%BD%EC%9E%AC%EA%B4%80%EB%8A%A5%EA%B2%80%EC%82%AC%EC%A7%80%EC%B9%A8%EB%82%B4%EC%A7%80%5B1%5D.pdf"
+      },
+      {
+        "title": "푸드투데이 - 중국산 수입 곡기생 카드뮴 초과 검출, 식약처 회수 (2026.7.16)",
+        "url": "https://foodtoday.or.kr/news/article.html?no=206462"
+      },
+      {
+        "title": "식품의약품안전처 보도참고 - 수입 겨우살이(곡기생) 회수 조치 (2026.7.16)",
+        "url": "https://www.mfds.go.kr/brd/m_99/view.do?seq=50208"
       }
     ],
     "store": "충분히 말린 뒤 습기를 피해 밀봉해 서늘한 곳에 둔다.",
-    "taste": ""
+    "taste": "말린 것은 냄새가 거의 없고 맛이 약간 쓰며, 씹으면 끈적인다."
   },
   "lookSources": [
     {
@@ -109,6 +126,10 @@
     {
       "title": "Flora of Korea - Viscum coloratum (Kom.) Nakai",
       "url": "https://florakorea.myspecies.info/en/taxonomy/term/5777"
+    },
+    {
+      "title": "식품의약품안전청 식·약 공용 한약재 관능검사지침 Ⅰ (2009)",
+      "url": "https://m.korea.kr/expertWeb/resources/files/data/document_file/2009/%EC%8B%9D%EC%95%BD%EA%B3%B5%EC%9A%A9%ED%95%9C%EC%95%BD%EC%9E%AC%EA%B4%80%EB%8A%A5%EA%B2%80%EC%82%AC%EC%A7%80%EC%B9%A8%EB%82%B4%EC%A7%80%5B1%5D.pdf"
     }
   ],
   "lookalikes": [
@@ -144,6 +165,14 @@
         "year": "2025"
       },
       {
+        "journal": "Antioxidants",
+        "note": "겨우살이 추출물이 장 세포와 대장염을 일으킨 생쥐에서 장벽 기능과 염증 지표에 미치는 영향을 살폈다.",
+        "title": "Korean Mistletoe (Viscum album var. coloratum) Ethanol Extracts Enhance Intestinal Barrier Function and Alleviate Inflammation",
+        "type": "동물 실험",
+        "url": "https://doi.org/10.3390/antiox14030370",
+        "year": "2025"
+      },
+      {
         "journal": "International Journal of Molecular Sciences",
         "note": "한국산 겨우살이 렉틴(VCA)이 유방암 세포와 대식세포 공동배양 모델에서 보인 반응을 살펴본 실험실 연구다.",
         "title": "Modulation of Breast Cancer Cell Apoptosis and Macrophage Polarization by Mistletoe Lectin in 2D and 3D Models",
@@ -160,14 +189,6 @@
         "year": "2024"
       },
       {
-        "journal": "Scientia Pharmaceutica",
-        "note": "강원도 참나무에서 채취한 겨우살이 물 추출물을 유방암 세포·대식세포 공동배양에 처리해 면역 관련 반응을 살펴본 연구다.",
-        "title": "Immuno-Modulatory Effects of Korean Mistletoe in MDA-MB-231 Breast Cancer Cells and THP-1 Macrophages",
-        "type": "세포 실험",
-        "url": "https://doi.org/10.3390/scipharm91040048",
-        "year": "2023"
-      },
-      {
         "journal": "Plants",
         "note": "겨우살이속 14종의 알코올 추출물 연구 124편을 모아 범위를 정리한 문헌 검토다.",
         "title": "A Scoping Review of Genus Viscum: Biological and Chemical Aspects of Alcoholic Extracts",
@@ -176,7 +197,7 @@
         "year": "2023"
       }
     ],
-    "summary": "겨우살이에서는 플라보노이드·트리테르페노이드·다당류·렉틴 등 100가지가 넘는 성분이 분리되었고, 항염·항산화·항암 관련 활성이 주로 세포 실험과 동물 실험에서 보고되었다. 국내 연구도 유방암 세포와 대식세포를 이용한 세포 실험, 아토피 피부염 생쥐 실험 수준이며 사람 대상 근거는 부족하다. 렉틴·알칼로이드에 의한 독성 가능성이 지적되지만 독성 연구는 아직 적다."
+    "summary": "겨우살이에서는 플라보노이드·트리테르페노이드·다당류·렉틴 등 100가지가 넘는 성분이 분리되었고, 항염·항산화·항암 관련 활성이 주로 세포 실험과 동물 실험에서 보고되었다. 국내 연구도 유방암 세포와 대식세포를 이용한 세포 실험, 아토피 피부염·대장염 생쥐 실험 수준이며 사람 대상 근거는 부족하다. 렉틴·알칼로이드에 의한 독성 가능성이 지적되지만 독성 연구는 아직 적다."
   },
   "name": "겨우살이",
   "st": "limit",
@@ -197,5 +218,5 @@
     ],
     "text": "겨우살이의 가지와 잎을 말려 강장·진통 목적으로 쓰고, 고혈압·신경통·관절통이나 임신 중 태동 불안 등에 탕·가루·환으로 써 왔다고 백과사전에 정리되어 있다. 중국에서는 겨우살이(V. coloratum)를 곡기생(槲寄生)이라는 약재로 쓰고, 옛 문헌에서 뽕나무에 붙은 것을 뜻하는 상기생이라는 이름으로도 불렀다는 기록이 소개되어 있다. 다만 현재 약재로서 상기생은 Taxillus 속 식물을 기원으로 하는 별개 약재다."
   },
-  "updatedAt": 1796288025321
+  "updatedAt": 1797756705938
 }

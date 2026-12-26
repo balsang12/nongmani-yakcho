@@ -1,31 +1,36 @@
 {
   "by": "auto",
   "classic": {
-    "book": "동의보감 탕액편",
-    "bu": "과일(果部)",
-    "easy": [],
+    "book": "본초강목",
+    "bu": "과일(果部) 오과류",
+    "easy": [
+      "속을 편안하게 하고 비(脾)의 기운을 기르며 위의 기운을 고르게 하는 데 쓴다고 적었다.",
+      "기운과 진액이 모자란 것을 채우고, 여러 약을 어우러지게 한다(和百藥)고 적었다.",
+      "음력 8월에 따서 볕에 말린 것을 약으로 쓴다고 했고, 살지고 단 대추를 좋은 것으로 쳤다.",
+      "생대추는 많이 먹으면 추웠다 더웠다 하게 되므로 몸이 여윈 사람은 먹지 않는 것이 좋다고 구분해 적었다."
+    ],
     "han": "大棗",
     "has": true,
-    "ki": "",
-    "kiKo": "",
+    "ki": "甘 平 無毒",
+    "kiKo": "맛은 달고 성질은 평(平)하며 독이 없다고 적었다.",
     "old": "",
-    "orig": "",
+    "orig": "大棗 【釋名】乾棗, 美棗, 良棗. 《別錄》曰: 八月採, 曝乾. 【氣味】甘, 平, 無毒. … 心腹邪氣, 安中, 養脾氣, 平胃氣, 通九竅, 助十二經, 補少氣、少津液、身中不足, 大驚, 四肢重, 和百藥. … 生棗 【氣味】甘、辛, 熱, 無毒. 多食令人寒熱.",
     "sources": [
       {
-        "title": "한국한의학연구원 한의고전명저총서 - 동의보감 목차 (탕액편 권2 果部)",
-        "url": "https://mediclassics.kr/books/8"
+        "title": "위키문헌 - 본초강목 果之一 大棗",
+        "url": "https://zh.wikisource.org/zh-hant/%E6%9C%AC%E8%8D%89%E7%B6%B1%E7%9B%AE/%E6%9E%9C%E4%B9%8B%E4%B8%80"
       },
       {
-        "title": "푸드투데이 - [양향자 칼럼] 자손 번창 기원하는 '대추' (2022, 동의보감 번역 인용)",
-        "url": "https://www.foodtoday.or.kr/news/article.html?no=172169"
+        "title": "위키문헌 - 증류본초 권23 大棗 (같은 구절 대조)",
+        "url": "https://zh.wikisource.org/zh-hant/%E8%AD%89%E9%A1%9E%E6%9C%AC%E8%8D%89/23"
       },
       {
-        "title": "경향신문 - [한동하 원장의 웰빙의 역설] 삼계탕 속 대추에 대한 오해와 진실 (2016)",
-        "url": "https://www.khan.co.kr/article/201608031144452/amp"
+        "title": "한국한의학연구원 내손안에 동의보감 - 탕액편 목차",
+        "url": "https://app.mediclassics.kr/"
       }
     ],
-    "verified": false,
-    "warn": "동의보감 탕액편 권2 과부(果部)에 大棗 항목이 있으나, 2026년 10월 재조사 때까지도 한의고전명저총서·위키문헌 본문 페이지가 열리지 않아 원문 한문을 직접 대조하지 못해 원문·성미·풀이 칸은 비워 두었다. 2차 자료(푸드투데이 칼럼의 번역 인용)에 따르면 성질이 평하고 맛이 달며 독이 없고, 속을 편안하게 하고 비(脾)를 기르며 오장을 보하고 여러 약을 조화시킨다고 적었다고 하나, 원문 대조 후 보완해야 한다. 오늘날 대한민국약전의 대조는 대추나무의 잘 익은 열매이고, 묏대추나무의 씨는 산조인으로 따로 구분한다."
+    "verified": true,
+    "warn": "본초강목은 이가 아프거나 속이 그득한 사람, 어린아이는 대추를 많이 먹지 않는 것이 좋다고 하고, 까닭 없이 자주 먹으면 이를 상하게 한다고도 적었다. 동의보감에도 탕액편 권2 과부(果部)에 大棗(대츄) 항목이 있음은 목차로 확인했으나 본문은 열리지 않아, 직접 대조한 본초강목 원문을 실었다. 옛 기록이며 오늘날의 효능 안내가 아니다."
   },
   "faq": [
     {
@@ -156,19 +161,35 @@
   "modern": {
     "papers": [
       {
-        "journal": "Frontiers in Food Science and Technology",
-        "note": "묏대추 씨(산조인) 혼합물을 생쥐와 성인 24명에게 시험한 소규모 예비 연구로, 대추 열매가 아니라 씨에 관한 연구이며 위약군과의 차이는 뚜렷하지 않았다.",
-        "title": "Effects of Ziziphus jujuba Mill. var. spinosa (Bunge) Hu ex H. F. Chou Seed mixture on sleep quality in pre-clinical and clinical studies",
+        "journal": "Galen Medical Journal",
+        "note": "변비가 있는 60세 이상 60명에게 4주 동안 대추 페이스트나 변비약(PEG)을 먹게 한 시험이다. 두 군 모두 증상이 나아졌지만 배변 횟수는 약을 먹은 쪽이 더 늘었고, 규모가 작고 눈가림이 불완전했다.",
+        "title": "Comparing the Efficacy of Ziziphus jujuba L. Product and Polyethylene Glycol in Elderly People with Functional Constipation: A Single-Blind Randomized Clinical Trial",
         "type": "사람 대상",
-        "url": "https://doi.org/10.3389/frfst.2026.1678594",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13740450",
         "year": "2026"
       },
       {
-        "journal": "Frontiers in Chemistry",
-        "note": "대추 열매 다당류의 추출·구조·활성 연구를 정리한 리뷰로, 저자들은 이 분야 연구가 아직 초기 단계라고 밝혔다.",
-        "title": "Research progress on extraction, separation, structure, and biological activities of polysaccharides from jujube fruit (Ziziphus jujuba Mill.): a review",
+        "journal": "Food Science & Nutrition",
+        "note": "지방간 환자 88명이 저열량 식사에 대추 가루 하루 30g을 12주 더한 시험으로, 주된 지표인 공복 혈당은 식사만 한 군과 차이가 없었고 간 효소·지질 등 일부 지표만 나아졌다고 보고했다.",
+        "title": "Ziziphus jujube Fruit Supplementation Improves Liver Enzymes, Lipid Profile, and Hepatic Steatosis but Not Fasting Blood Glucose in Patients With NAFLD: A Randomized Controlled Trial",
+        "type": "사람 대상",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42577773/",
+        "year": "2026"
+      },
+      {
+        "journal": "Journal of Ovarian Research",
+        "note": "다낭성난소증후군이 있는 여성 196명을 네 군으로 나눠 12주간 비교한 시험이다. 먹는 대추가 아니라 고용량 추출물을 쓴 연구라 일상 섭취에 그대로 옮길 수 없다.",
+        "title": "Effects of Ziziphus jujuba, metformin, and myoinositol on pregnancy rates and metabolic parameters in infertile women with PCOS: a randomized controlled trial",
+        "type": "사람 대상",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12879483/",
+        "year": "2026"
+      },
+      {
+        "journal": "Nutrition & Diabetes",
+        "note": "대추 열매와 지질·혈당·간 지표에 관한 연구를 모은 메타분석으로, 좋은 방향의 결과가 있으나 전체 근거의 질은 제한적이라고 밝혔다.",
+        "title": "Impact of jujube fruit on serum lipid profile, glycemic index, and liver function: a systematic review and meta-analysis",
         "type": "리뷰",
-        "url": "https://doi.org/10.3389/fchem.2025.1581947",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40399274/",
         "year": "2025"
       },
       {
@@ -178,25 +199,9 @@
         "type": "사람 대상",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12440344",
         "year": "2025"
-      },
-      {
-        "journal": "Complementary Therapies in Medicine",
-        "note": "대사증후군 환자 60명에게 말린 대추 가루 30g을 8주간 먹게 한 시험으로 일부 지표만 개선됐으며, 눈가림 등 방법상 한계가 있다.",
-        "title": "The effects of jujube (Ziziphus jujube) on metabolic and mental health outcomes in patients with metabolic syndrome: A randomized controlled trial",
-        "type": "사람 대상",
-        "url": "https://doi.org/10.1016/j.ctim.2024.103041",
-        "year": "2024"
-      },
-      {
-        "journal": "Food Science & Nutrition",
-        "note": "쥐 실험 19편을 종합한 메타분석으로 항산화 지표 변화를 보고했지만, 포함된 연구의 질이 낮아 사람 연구가 더 필요하다고 했다.",
-        "title": "Effects of jujube (Ziziphus jujuba mill.) fruit extracts on oxidative stress: A systematic review and meta-analysis of rodent studies",
-        "type": "리뷰",
-        "url": "https://europepmc.org/article/MED/39139963",
-        "year": "2024"
       }
     ],
-    "summary": "대추는 사람 대상 무작위 대조시험이 일부 있는 편이다. 대사증후군 환자에게 말린 대추 가루를 8주간 먹게 한 소규모 시험에서는 허리둘레·중성지방 등 일부 지표만 개선됐고 방법상 한계도 지적되었으며, 2025년에는 과체중 당뇨병 환자 48명에게 12주간 말린 대추를 먹게 한 소규모 시험도 발표되었다. 두 시험 모두 규모가 작아 근거 수준은 제한적이며, 항산화 등 다른 효과는 대부분 동물·세포 실험이나 성분 연구 수준이다. 묏대추 씨(산조인)의 수면 관련 소규모 시험은 대추 열매와는 다른 재료에 관한 것이다."
+    "summary": "2025~2026년에 대추 열매를 사람에게 먹게 한 소규모 무작위 시험이 여러 편 나왔고, 이를 모은 메타분석도 있다. 지방간 환자 88명 시험에서는 일부 지표가 나아졌지만 주된 지표인 공복 혈당은 차이가 없었고, 노인 변비 시험에서는 배변 횟수 증가가 기존 약보다 작았다. 사람 연구가 비교적 있는 편이지만 규모가 작고 눈가림이 부족해 근거 수준은 아직 제한적이다."
   },
   "name": "대추",
   "st": "ok",
@@ -217,5 +222,5 @@
     ],
     "text": "말린 대추는 한약재 대조(大棗)로, 처방에서 여러 약의 성질을 누그러뜨려 조화시키는 용도로 흔히 함께 넣어 왔다(화백약, 和百藥). 동의보감 번역 인용에 따르면 속을 편안하게 하고 비위를 기르는 데 썼다고 전한다. 묏대추의 씨(산조인)는 『고려사』에 송나라에서 보내온 약재로 기록될 만큼 오래전부터 따로 약재로 쓰였다."
   },
-  "updatedAt": 1796374184923
+  "updatedAt": 1797843104012
 }

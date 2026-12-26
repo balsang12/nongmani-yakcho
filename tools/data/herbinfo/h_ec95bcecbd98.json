@@ -29,7 +29,7 @@
     "eat": "껍질을 벗겨 생으로 깎아 먹거나 샐러드·무침·장아찌·김치·즙으로 먹는다. 볶음·조림에 넣어도 아삭함이 남는다. 줄기는 말려 차로 쓰기도 한다.",
     "eng": "Yacon",
     "family": "국화과 스몰란투스속",
-    "grade": "",
+    "grade": "국내 공식 등급 기준은 확인하지 못했다. 농촌진흥청 자료에 따르면 갓 캔 덩이뿌리는 단맛이 거의 없는 대신 프락토올리고당이 가장 많고, 바람이 잘 통하는 곳에서 숙성시키면 당도가 올라간다(수확 직후 약 8%에서 30일 뒤 11.5%, 60일 뒤 14.9%로 오른 조사가 있다). 단맛을 원하면 숙성된 것, 올리고당을 원하면 갓 캔 것을 고르고, 썩거나 무른 데가 있는 것은 저장 중 다른 덩이뿌리까지 썩게 하므로 피한다.",
     "habitat": "남미 안데스 산맥 북부·중부(콜롬비아~아르헨티나 북부)의 중간 고도 산비탈이 원산지다. 국내에는 1980년대 후반 강원·충북·경북 농가에 보급됐고, 여름이 비교적 서늘한 강원·경상·충청의 중산간 밭에서 주로 키운다.",
     "look": {
       "flower": "생육 끝 무렵 줄기 끝에 노란색·주황색의 작은 해바라기 같은 꽃이 핀다. 국내에서는 서리 전에 꽃을 보기 어렵다.",
@@ -67,6 +67,10 @@
       {
         "title": "국제감자센터(CIP), yacon 소개",
         "url": "https://cipotato.org/?p=23704"
+      },
+      {
+        "title": "제주특별자치도 농업기술원 — 야콘 재배기술(PDF)",
+        "url": "https://agri.jeju.go.kr/files/board/%EC%95%BC%EC%BD%98-%EC%9E%AC%EB%B0%B0%EA%B8%B0%EC%88%A0.pdf"
       }
     ],
     "store": "저장 적온은 5~10℃다. 이보다 낮으면 냉해를 입으니 냉장고 채소칸보다는 서늘한 곳이나 땅속에 묻어 두고, 햇빛을 피한다. 껍질에 상처가 나면 쉽게 무르므로 조심해서 다룬다.",
@@ -106,6 +110,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Current Therapeutic Research",
+        "note": "야콘 섭취가 체중과 염증 지표(CRP)에 미치는 영향을 무작위 대조시험만 모아 분석한 메타분석이다.",
+        "title": "The Effects of Yacon Consumption on Body Weight and C-reactive Protein: A Systematic Review and Meta-analysis of Randomized Controlled Trials",
+        "type": "리뷰",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12890843/",
+        "year": "2025"
+      },
+      {
         "journal": "Frontiers in Nutrition 12",
         "note": "야콘 뿌리 임상 12건을 묶어 분석했으며, 체질량지수·배변 지표 변화를 보고했으나 연구 질이 제한적이라고 밝혔다.",
         "title": "Yacon root is a functional food beneficial for human health: a meta-analysis of clinical trials",
@@ -136,14 +148,6 @@
         "type": "리뷰",
         "url": "https://www.mdpi.com/1424-8247/17/5/658",
         "year": "2024"
-      },
-      {
-        "journal": "Clinical Nutrition 28(2)",
-        "note": "비만·경도 이상지질혈증 폐경 전 여성에게 야콘 시럽을 120일간 먹인 위약 대조 이중맹검 시험. 참여자 수가 적은 단일 연구다.",
-        "title": "Yacon syrup: Beneficial effects on obesity and insulin resistance in humans",
-        "type": "사람 대상",
-        "url": "https://ri.conicet.gov.ar/handle/11336/66057",
-        "year": "2009"
       }
     ],
     "summary": "야콘 덩이뿌리에는 프락토올리고당이 마른 무게의 40~70% 들어 있다. 2025년 말 나온 메타분석(임상 12건, 그중 위약 대조 8건)은 체질량지수와 배변 관련 지표에 변화가 있었다고 했지만 포함된 연구의 질이 낮아 더 큰 시험이 필요하다고 밝혔고, 같은 해 다른 메타분석(무작위 시험 7건·239명)은 혈당·지질 지표에 전반적으로 유의한 개선이 없었다고 했다. 시럽 연구 정리에서는 가스·복부팽만이 흔했고, 식약처가 인정한 건강기능식품 원료는 아니다."
@@ -159,5 +163,5 @@
     ],
     "text": "원산지 안데스에서는 뿌리를 갈아 천으로 짜낸 달고 시원한 음료를 마셨고, 스페인 식민지 시기에는 뱃사람의 식량으로도 썼다고 전한다."
   },
-  "updatedAt": 1796720063671
+  "updatedAt": 1798188581107
 }

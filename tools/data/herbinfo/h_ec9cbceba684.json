@@ -162,6 +162,14 @@
         "year": "2025"
       },
       {
+        "journal": "Food Chemistry: X",
+        "note": "으름을 포함한 으름속 세 종의 열매 과육 성분을 대사체 분석으로 비교해 종마다 성분 구성이 다름을 정리했다.",
+        "title": "Metabolomic profiling of Akebia species: Comparative analysis of bioactive compounds in the pulp of A. trifoliata, A. trifoliata ssp. australis, and A. quinata",
+        "type": "기타",
+        "url": "https://www.sciencedirect.com/science/article/pii/S2590157525003785",
+        "year": "2025"
+      },
+      {
         "journal": "eFood",
         "note": "으름속 열매의 추출법·성분·생리활성·식품 이용을 정리했고, 과육의 당·비타민 C와 씨 기름을 소개하면서 식품 작물로서의 기초 연구는 아직 적다고 했다.",
         "title": "Akebia fruit: A review on its extraction, phytochemicals, bioactivities and applications",
@@ -178,7 +186,7 @@
         "year": "2023"
       }
     ],
-    "summary": "최근 연구는 으름의 씨·열매·잎 추출물 성분을 분석하고 실험실에서 생리활성을 살핀 것이 대부분이며, 2026년 씨 추출물 연구도 세포·생쥐 단계다. 으름속 열매를 식품 관점에서 정리한 리뷰도 기초 연구가 아직 부족하다고 짚었다. 사람을 대상으로 효과를 확인한 연구는 찾지 못했다."
+    "summary": "최근 연구는 으름의 씨·열매 과육 성분을 분석하고 실험실에서 생리활성을 살핀 것이 대부분이며, 2025년에는 으름속 세 종의 과육 성분 차이를 비교한 분석도 나왔다. 2026년 씨 추출물 연구도 세포·생쥐 단계이고, 사람을 대상으로 효과를 확인한 연구는 찾지 못했다."
   },
   "name": "으름",
   "st": "ok",
@@ -199,5 +207,5 @@
     ],
     "text": "으름덩굴 줄기를 말린 목통은 대한민국약전에 실린 한약재이며, 동아시아 전통 의학에서는 소변이 잘 나오지 않는 증상 등 비뇨기 질환에 써 왔다. 열매는 예부터 산에서 따 먹는 과일이었고, 봄 새순은 나물로 먹었다."
   },
-  "updatedAt": 1796849962246
+  "updatedAt": 1798318120299
 }

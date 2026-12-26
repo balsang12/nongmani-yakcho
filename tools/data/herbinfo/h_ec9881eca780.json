@@ -151,12 +151,20 @@
   "modern": {
     "papers": [
       {
-        "journal": "Current Issues in Molecular Biology",
-        "note": "영지 다당류·트리테르페노이드가 면역세포와 장내 미생물에 미치는 영향을 주로 실험 연구 중심으로 정리했고, 분자 수준 연구가 더 필요하다고 보았다.",
-        "title": "Immunomodulatory Effects of Ganoderma lucidum Bioactive Compounds on Gut–Brain and Gut–Liver Axis Disorders",
+        "journal": "Nutrients",
+        "note": "여러 식용·약용 버섯 연구를 정리하면서, 대사증후군 환자 84명이 참여한 영지 임상시험에서는 효과가 확인되지 않았다고 소개했다.",
+        "title": "Edible and Medicinal Mushrooms in Metabolic Syndrome: From Mechanistic Plausibility to Clinical Evidence—A Narrative Review",
         "type": "리뷰",
-        "url": "https://doi.org/10.3390/cimb47100842",
-        "year": "2025"
+        "url": "https://www.mdpi.com/2072-6643/18/21/3646",
+        "year": "2026"
+      },
+      {
+        "journal": "Pharmaceuticals",
+        "note": "영지 트리테르펜의 염증 관련 작용을 다룬 전임상 연구를 모아 분석했으며, 세포 실험에서 염증 지표가 낮아졌다고 보고했다.",
+        "title": "Anti-Inflammatory Potential of Ganoderma lucidum Triterpenes: A Systematic Review and Meta-Analysis of Preclinical Evidence",
+        "type": "세포 실험",
+        "url": "https://doi.org/10.3390/ph19010188",
+        "year": "2026"
       },
       {
         "journal": "European Journal of Clinical and Experimental Medicine",
@@ -181,17 +189,9 @@
         "type": "리뷰",
         "url": "https://doi.org/10.3390/antiox14050513",
         "year": "2025"
-      },
-      {
-        "journal": "Traditional and Integrative Medicine",
-        "note": "임상시험 13건을 검토했으며 대사증후군 환자군에서는 대조군과 지질·혈당 차이가 없었고, 결론을 내리려면 더 큰 연구가 필요하다고 했다.",
-        "title": "Unveiling the Metabolic Effects of Ganoderma lucidum in Humans: A Systematic Review and Meta-Analysis",
-        "type": "리뷰",
-        "url": "https://doi.org/10.18502/tim.v9i3.16536",
-        "year": "2024"
       }
     ],
-    "summary": "영지의 다당류와 트리테르페노이드에 대해 세포·동물 실험에서 면역 조절, 항염, 항산화 작용이 많이 보고됐다. 사람 대상 임상시험을 모은 체계적 문헌고찰에서는 혈중 지질 등에 대한 효과가 일관되지 않거나 근거가 약해, 더 큰 규모의 연구가 필요하다는 결론이 많다. 대체로 안전하나 드물게 메스꺼움·입마름이 보고됐고, 임신·수유부와 면역억제 치료 중인 사람은 주의가 권고된다."
+    "summary": "영지의 다당류와 트리테르페노이드에 대해 세포·동물 실험에서 면역 조절, 항염, 항산화 작용이 많이 보고됐다. 그러나 사람 대상 임상시험을 모은 연구에서는 혈중 지질이나 혈당에 대한 효과가 일관되지 않았고, 2026년 리뷰도 대사증후군 환자 시험에서 효과가 확인되지 않았다고 정리했다. 대체로 안전하나 드물게 메스꺼움·입마름이 보고됐고, 임신·수유부와 면역억제 치료 중인 사람은 주의가 권고된다."
   },
   "name": "영지",
   "st": "ok",
@@ -204,5 +204,5 @@
     ],
     "text": "영지는 중국·한국·일본 등 동아시아에서 오래전부터 말린 자실체를 달여 마시는 전통 약재·식품으로 써 왔다. 옛 본초서에서는 색깔에 따라 여러 '지(芝)'로 나누어 기록했다."
   },
-  "updatedAt": 1796288025321
+  "updatedAt": 1797756705938
 }

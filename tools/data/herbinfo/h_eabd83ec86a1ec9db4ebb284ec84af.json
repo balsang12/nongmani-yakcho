@@ -64,10 +64,14 @@
       {
         "title": "Foods - A Comprehensive Review of ... Sparassis crispa Sensu Lato (2026, 리뷰)",
         "url": "https://doi.org/10.3390/foods15122152"
+      },
+      {
+        "title": "Foods - Extracts from the Edible Mushroom Sparassis crispa (2026, 생김새·향 성분 설명)",
+        "url": "https://www.mdpi.com/2304-8158/15/9/1559"
       }
     ],
     "store": "생버섯은 쉽게 물러지므로 냉장 보관해 빨리 쓴다. 국내 유통품은 대부분 말린 것으로, 산림청 선별 기준은 건조품 수분을 13% 이하로 두고 있다. 말린 것은 습기를 막아 밀봉해 서늘한 곳에 둔다. 열풍 건조는 40℃ 안팎에서 하며 온도가 너무 높으면 끝이 갈색으로 변한다.",
-    "taste": ""
+    "taste": "향이 순하고 은은한 버섯 향이 난다. 연구에서는 버섯 향 성분인 1-옥텐-3-올 등이 이 향을 이루는 것으로 보았고, 씹는 맛은 쫄깃하다."
   },
   "lookSources": [
     {
@@ -128,22 +132,6 @@
   "modern": {
     "papers": [
       {
-        "journal": "Exploration of Foods and Foodomics",
-        "note": "꽃송이버섯을 열수·고온고압수·에탄올로 추출해 성분과 항산화 활성을 비교하고, 생쥐 대식세포에서 염증 물질 변화를 본 실험실 연구다.",
-        "title": "Antioxidant and anti-inflammatory properties of Sparassis crispa extracts",
-        "type": "세포 실험",
-        "url": "https://journal.hep.com.cn/eff/EN/10.37349/eff.2026.1010122",
-        "year": "2026"
-      },
-      {
-        "journal": "Food Chemistry",
-        "note": "꽃송이버섯속 다당류의 추출법·구조·생리활성·활용을 정리한 리뷰로, 효과 근거는 주로 실험실 연구에서 나온 것으로 보아야 한다.",
-        "title": "Polysaccharides from the edible mushroom genus Sparassis: A review of extraction, structural characteristics, biological activities, and applications",
-        "type": "리뷰",
-        "url": "https://doi.org/10.1016/j.foodchem.2026.151203",
-        "year": "2026"
-      },
-      {
         "journal": "Horticulturae",
         "note": "꽃송이버섯의 분류(동아시아의 S. latifolia), 생태, 재배, 건조·저장 등 산업화 현황을 정리한 리뷰다.",
         "title": "Cauliflower Mushroom (Sparassis spp.): Basic Biology and Industrialization Progress in China",
@@ -160,11 +148,27 @@
         "year": "2026"
       },
       {
-        "journal": "Food Science & Nutrition",
-        "note": "시험관과 동물에서 추출물과 에르고스테롤의 신경 관련 효소 지표 변화를 본 연구로, 사람에게 같은 효과가 있다는 뜻은 아니다.",
-        "title": "Sparassis crispa and a Bioactive Compound Therein, Ergosterol, Were Effective in Preventing Acetylcholinesterase Inhibition In Vitro and In Vivo",
-        "type": "동물 실험",
-        "url": "https://doi.org/10.1002/fsn3.71653",
+        "journal": "Food Chemistry",
+        "note": "꽃송이버섯속 다당류의 추출법·구조·생리활성·활용을 정리한 리뷰로, 효과 근거는 주로 실험실 연구에서 나온 것으로 보아야 한다.",
+        "title": "Polysaccharides from the edible mushroom genus Sparassis: A review of extraction, structural characteristics, biological activities, and applications",
+        "type": "리뷰",
+        "url": "https://doi.org/10.1016/j.foodchem.2026.151203",
+        "year": "2026"
+      },
+      {
+        "journal": "Fermentation",
+        "note": "꽃송이버섯 가루를 유산균으로 발효할 때 향과 성분이 시간에 따라 어떻게 바뀌는지 살핀 가공 연구로, 72시간 무렵 향의 균형이 가장 좋았다고 보고했다.",
+        "title": "Defining the Fermentation Endpoint of Lactiplantibacillus plantarum-Fermented Sparassis latifolia Superfine Powder by an Integrated Multi-Analytical and Metabolomic Approach",
+        "type": "기타",
+        "url": "https://www.mdpi.com/2311-5637/12/11/533",
+        "year": "2026"
+      },
+      {
+        "journal": "Foods",
+        "note": "네 가지 용매로 뽑은 추출물의 성분과 항균 등 활성을 실험실에서 살핀 연구로, 사람에게 같은 작용이 있다는 뜻은 아니다.",
+        "title": "Extracts from the Edible Mushroom Sparassis crispa: Nematicidal, Antimicrobial, and Antiviral Properties Supporting Its Functional Food Potential",
+        "type": "세포 실험",
+        "url": "https://www.mdpi.com/2304-8158/15/9/1559",
         "year": "2026"
       }
     ],
@@ -185,5 +189,5 @@
     ],
     "text": "이번 조사에서는 동의보감 등 옛 의서에서 꽃송이버섯 항목을 확인하지 못했다. 국내에서는 인공 재배가 비교적 최근(약 30년 이내)에 자리 잡았으며, 산림청 자료는 베타글루칸 함량이 높은 버섯으로서 건강기능식품·화장품 소재와 임업인의 새 소득원으로 소개하고 있다. 북한에서는 '꽃잎버섯'이라고도 부른다."
   },
-  "updatedAt": 1796374184923
+  "updatedAt": 1797843104012
 }

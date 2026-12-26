@@ -150,6 +150,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Iranian Journal of Psychiatry and Behavioral Sciences",
+        "note": "성인을 대상으로 캐모마일과 위약·대조군을 비교한 임상시험을 모아 우울·불안·스트레스·수면과의 관련을 서술형으로 정리한 리뷰다.",
+        "title": "The Effect of Chamomile on Common Psychological Disorders Including Depression, Anxiety, Stress and Sleep Disorders: A Narrative Review",
+        "type": "리뷰",
+        "url": "https://doi.org/10.5812/ijpbs-157547",
+        "year": "2025"
+      },
+      {
         "journal": "Complementary Therapies in Medicine 91",
         "note": "임상 72건과 사례 보고 11건을 정리했다. 위장 증상·졸음은 대개 가벼웠고, 사례 보고에는 아나필락시스 3건이 있었으며 임신·수유 자료는 부족했다.",
         "title": "Chamomile: A systematic review of adverse events",
@@ -180,14 +188,6 @@
         "type": "리뷰",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11109927/",
         "year": "2024"
-      },
-      {
-        "journal": "Phytotherapy Research 33(6)",
-        "note": "캐모마일 무작위 임상시험 12편을 모아 분석했다. 불안·불면에 대한 연구는 1~3편뿐이라 근거가 적다고 했다.",
-        "title": "Therapeutic efficacy and safety of chamomile for state anxiety, generalized anxiety disorder, insomnia, and sleep quality: A systematic review and meta-analysis",
-        "type": "리뷰",
-        "url": "https://busqueda.bvsalud.org/portal/resource/es/mdl-31006899",
-        "year": "2019"
       }
     ],
     "summary": "사람 대상 임상시험이 있으나 대부분 캡슐 추출물 연구이고 규모가 작다. 2024년 수면 메타분석(10건·772명)은 밤중에 깨는 횟수 변화를 보고했지만 총 수면 시간에는 뚜렷한 차이가 없었고, 2024년 불안 체계적 고찰(10건)은 대상이 제각각이라 메타분석을 하지 못해 근거 수준이 낮다. 2025년 안전성 정리는 대체로 가벼운 이상 반응을 보고했으나 드문 알레르기 사례가 있고 임신·수유 자료는 부족하다고 했다. 캐모마일은 식약처 인정 건강기능식품 원료가 아니다."
@@ -203,5 +203,5 @@
     ],
     "text": "유럽의약품청(EMA) 약초의약품위원회는 꽃이 가벼운 위장 불편, 감기 증상, 입안 염증 등에 오래 쓰여 온 것을 전통적 사용으로 인정했다. 임상 근거는 부족하다고 밝혔고, 국화과 알레르기가 있는 사람은 쓰지 말라고 적었다."
   },
-  "updatedAt": 1796720096515
+  "updatedAt": 1798188581107
 }

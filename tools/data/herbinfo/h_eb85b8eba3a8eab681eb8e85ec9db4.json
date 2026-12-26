@@ -115,6 +115,14 @@
   "modern": {
     "papers": [
       {
+        "journal": "Nutrients",
+        "note": "노루궁뎅이를 포함한 약용버섯의 인지·기분 관련 무작위 대조시험 15편을 모은 체계적 문헌고찰로, 대부분 한 군 15~32명 정도의 소규모 시험이라 결과를 일반화하기 어렵다.",
+        "title": "Medicinal Mushrooms and Cognitive Function and Emotional Wellbeing: A Systematic Review of Randomized Controlled Trials",
+        "type": "리뷰",
+        "url": "https://doi.org/10.3390/nu18244233",
+        "year": "2026"
+      },
+      {
         "journal": "Frontiers in Nutrition",
         "note": "연구 26편(무작위 시험 5편 포함, 대부분 실험실 연구)을 모은 체계적 문헌고찰로, 위 불편·두통·알레르기 같은 부작용 가능성과 부작용 보고가 부족하다는 점을 함께 지적했다.",
         "title": "Benefits, side effects, and uses of Hericium erinaceus as a supplement: a systematic review",
@@ -145,17 +153,9 @@
         "type": "동물 실험",
         "url": "https://doi.org/10.3389/ftox.2025.1651442",
         "year": "2025"
-      },
-      {
-        "journal": "Debates em Psiquiatria",
-        "note": "일본의 소규모 이중맹검 시험 3편을 검토해 인지 저하에는 도움 가능성을 언급했지만 우울·불안에 대한 효과는 확인되지 않았다고 정리했다.",
-        "title": "Use of Hericium erinaceus as a potential therapeutic of mental disorders: a systematic review",
-        "type": "리뷰",
-        "url": "https://doi.org/10.25118/2763-9037.2023.v13.443",
-        "year": "2023"
       }
     ],
-    "summary": "최근 연구는 주로 기억력·인지 기능과 신경 보호 작용에 관심을 두지만, 근거의 대부분은 세포·동물 실험이고 사람 대상 시험은 수가 적고 규모가 작다. 건강한 젊은 성인 18명에게 한 번 먹인 무작위 시험에서는 전체 인지·기분 점수에 뚜렷한 차이가 없었다. 쥐 독성 시험에서는 분말이 독성을 보이지 않았다는 보고가 있지만, 사람에게서의 효과와 안전성은 더 확인이 필요하다."
+    "summary": "최근 연구는 주로 기억력·인지 기능과 신경 보호 작용에 관심을 두지만, 근거의 대부분은 세포·동물 실험이고 사람 대상 시험은 수가 적고 규모가 작다. 건강한 젊은 성인 18명에게 한 번 먹인 무작위 시험에서는 전체 인지·기분 점수에 뚜렷한 차이가 없었다. 쥐 독성 시험에서는 분말이 독성을 보이지 않았다는 보고가 있지만, 사람에게서의 효과와 안전성은 더 확인이 필요하다. 2026년에는 노루궁뎅이 등 약용버섯의 무작위 대조시험 15편을 모은 체계적 문헌고찰이 나왔으나, 시험 대부분이 소규모여서 근거 수준은 아직 낮다."
   },
   "name": "노루궁뎅이",
   "st": "ok",
@@ -172,5 +172,5 @@
     ],
     "text": "노루궁뎅이 자실체는 중국에서 오래전부터 음식과 전통 약재로 써 왔다고 전하며, 재배도 아시아에서 시작되었다고 소개된다. 우리나라 고서에 노루궁뎅이를 따로 적은 기록은 이번 조사에서 확인하지 못했다."
   },
-  "updatedAt": 1796330995692
+  "updatedAt": 1797799721610
 }

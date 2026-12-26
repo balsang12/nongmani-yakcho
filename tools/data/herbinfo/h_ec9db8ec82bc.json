@@ -31,11 +31,11 @@
       "q": "수삼, 백삼, 홍삼은 어떻게 다른가요?"
     },
     {
-      "a": "씻어서 물기를 말린 뒤 용기에 담아 냉장(약 0~2℃) 보관하면 한 달가량 신선하게 둘 수 있습니다. 얼 정도(-2℃ 이하)로 차갑게 두면 오히려 품질이 떨어지고, 오래 두려면 말려서 백삼·홍삼처럼 가공합니다.",
+      "a": "젖은 신문지에 싸서 냉장 보관하면 됩니다. 농촌진흥청은 보름 안에 먹을 것은 냉장고 과일 칸에, 한 달 이상 둘 것은 지퍼백에 넣어 김치냉장고에 두라고 안내합니다. 얼 정도(-2℃ 이하)로 차갑게 두면 오히려 품질이 떨어집니다.",
       "q": "수삼은 어떻게 보관하나요?"
     },
     {
-      "a": "재배 인삼은 보통 4~6년 길러 가을(9~10월 무렵)에 많이 캡니다. 봄에 캐는 경우도 있지만, 연구에서는 봄에 늦게 캘수록 저장 중 뇌두에서 싹이 트는 일이 늘었습니다.",
+      "a": "가을, 보통 9~11월에 캡니다. 재배 인삼은 대개 4~6년 기릅니다. 봄에 캐는 경우도 있지만, 연구에서는 봄에 늦게 캘수록 저장 중 뇌두에서 싹이 트는 일이 늘었습니다.",
       "q": "인삼은 언제 수확하나요?"
     },
     {
@@ -45,13 +45,17 @@
     {
       "a": "혈당을 낮추는 약이나 혈전 예방약, 심장 박동에 영향을 주는 약 등을 먹는 사람과 임신·수유부, 어린이는 먼저 의사나 약사와 상의하는 것이 좋습니다. 신경과민, 불면, 두통, 혈압 상승 같은 부작용이 보고되어 있습니다.",
       "q": "인삼을 먹으면 안 되는 사람이 있나요?"
+    },
+    {
+      "a": "머리(뇌두)가 온전하고 몸통을 눌렀을 때 단단한 것을 고르세요. 다리가 고르게 발달하고 잔뿌리가 많으며, 상처나 껍질이 벗겨진 곳이 없는 것이 좋습니다(농촌진흥청 안내).",
+      "q": "좋은 수삼은 어떻게 고르나요?"
     }
   ],
   "id": {
     "eat": "수삼은 날로 꿀에 찍어 먹거나 삼계탕·죽·차 등에 넣는다. 홍삼·백삼은 달이거나 농축액·분말·정과 등 가공품으로 먹는다. 혈당강하제·혈전 예방약 등을 먹는 사람, 임신·수유부, 어린이는 많이 먹기 전에 의사·약사와 상의하는 것이 좋다.",
     "eng": "Korean ginseng",
     "family": "두릅나무과(오갈피나무과, Araliaceae)",
-    "grade": "인삼산업법 검사 기준에서 홍삼·백삼 같은 본삼은 모양, 다리 발달, 겉껍질·속 조직 상태로 1등(천삼)·2등(지삼)·3등(양삼)을 나눈다. 연근은 홍삼 4~6년근, 백삼 2~6년근으로 판정하며 판별이 어려우면 가장 낮은 연근으로 본다. 수분 15% 이하 등 기준을 통과한 검사 합격품인지 확인한다.",
+    "grade": "농촌진흥청은 수삼을 고를 때 머리(뇌두)가 온전하고 줄기 자른 자국이 뚜렷한 것, 몸통이 단단하고 탄력 있는 것, 다리가 고르게 발달하고 잔뿌리가 많은 것, 상처나 벗겨진 곳이 없는 것을 권한다. 홍삼·백삼 같은 본삼은 인삼산업법 검사 기준에 따라 모양과 속 조직 상태로 1등(천삼)·2등(지삼)·3등(양삼)을 나누고, 연근은 홍삼 4~6년근, 백삼 2~6년근으로 판정한다. 수분 15% 이하 등 기준을 통과한 검사 합격품인지 확인한다.",
     "habitat": "직사광선을 싫어하는 반음지성 여러해살이풀로, 재배할 때는 해가림 시설 아래 바깥 빛의 1/8~1/13 정도 흩어진 빛에서 키운다. 연평균 기온 9~13.8℃, 연 강수량 1,100~1,300mm 정도의 서늘한 곳이 알맞고, 여름에 35℃를 넘으면 생리 장해가 생긴다. 물 빠짐이 좋고 약산성(pH 5.5~6.0)인 땅, 북향·북동향의 완만한 비탈이 좋다. 보통 4~6년 길러 캐며, 경기 지역은 6년근 재배가 대부분이다.",
     "look": {
       "flower": "봄(4~5월)에 줄기 끝 잎 사이에서 꽃대가 올라와 연한 녹색의 작은 꽃이 둥글게 모여 핀다.",
@@ -66,7 +70,8 @@
     "season": {
       "collect": [
         9,
-        10
+        10,
+        11
       ],
       "flower": [
         4,
@@ -109,9 +114,17 @@
       {
         "title": "인삼산업법 시행규칙 [별표 3의2] 검사의 기준·방법",
         "url": "https://www.law.go.kr/flDownload.do?gubun=&flSeq=126146527&bylClsCd=110201"
+      },
+      {
+        "title": "농촌진흥청 - 인삼 잘 고르는 방법 소개",
+        "url": "https://www.rda.go.kr/middlePopOpenPopNongsaroDBView.do?no=2109"
+      },
+      {
+        "title": "농촌진흥청 보도자료 - 인삼 수확·저장 관리 요령 제시",
+        "url": "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156788990"
       }
     ],
-    "store": "수삼은 냉장 보관한다. 씻어 말린 뒤 용기에 담아 2℃ 냉장고에 두면 약 한 달 신선하게 보관할 수 있다고 농촌진흥청이 안내했고, 국립원예특작과학원 연구에서는 0℃에서 3개월 저장해도 품질 변화가 적었으나 -2℃ 이하로 얼리듯 저장하면 품질이 떨어졌다. 오래 두려면 백삼·홍삼처럼 말린 형태로 가공한다.",
+    "store": "수삼은 물기가 많아 상하기 쉬우므로 되도록 빨리 먹는다. 농촌진흥청은 보름 안에 먹을 것은 3~5뿌리씩 신문지에 싸서 물을 뿌린 뒤 냉장고 과일 칸에, 한 달 이상 둘 것은 젖은 신문지에 싸서 지퍼백에 넣어 김치냉장고에 두라고 안내한다. 국립원예특작과학원 연구에서는 0℃에서 3개월 저장해도 품질 변화가 적었으나 -2℃ 이하로 얼리듯 저장하면 품질이 떨어졌다. 오래 두려면 백삼·홍삼처럼 말린 형태로 가공한다.",
     "taste": ""
   },
   "lookSources": [
@@ -134,6 +147,10 @@
     {
       "title": "Cytohistological study of the leaf structures of Panax ginseng and Panax quinquefolius, Journal of Ginseng Research 2016",
       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5628331/"
+    },
+    {
+      "title": "서울신문 - 봄철 독초 주의보 (식약처·국립수목원 발표, 2026.4.16)",
+      "url": "https://m.seoul.co.kr/news/2026/04/16/20260416500055"
     }
   ],
   "lookalikes": [
@@ -182,6 +199,30 @@
   "modern": {
     "papers": [
       {
+        "journal": "Medicine (Baltimore)",
+        "note": "자궁근종을 지켜보는 중인 여성 69명이 6개월간 홍삼 또는 위약을 먹은 시험으로, 근종 크기와 호르몬 수치에 두 군의 뚜렷한 차이가 없었다.",
+        "title": "Effects and safety of Korean red ginseng on the clinical course of uterine leiomyoma: A double-blind randomized placebo-controlled trial",
+        "type": "사람 대상",
+        "url": "https://doi.org/10.1097/MD.0000000000051173",
+        "year": "2026"
+      },
+      {
+        "journal": "Nutrients",
+        "note": "혈압이 조금 높은 성인 90명이 Rg3 성분을 늘린 가공 인삼을 12주간 먹었을 때 위약보다 혈압이 낮았다고 보고했다. 일반 인삼이 아닌 특수 가공품이고 저자 일부가 제조사 소속이다.",
+        "title": "Effects of Two Rg3-Enriched Korean Ginseng Preparations on Blood Pressure in Adults with Early-Stage Hypertension: A Randomized, Double-Blind, Placebo-Controlled Trial",
+        "type": "사람 대상",
+        "url": "https://doi.org/10.3390/nu18203448",
+        "year": "2026"
+      },
+      {
+        "journal": "Journal of Ginseng Research",
+        "note": "당뇨약을 먹는 성인 70명의 12주 시험으로, 공복혈당과 당화혈색소는 위약과 차이가 없었고 일부 인슐린·콜레스테롤 지표만 차이를 보였다.",
+        "title": "Efficacy and safety of Korean red ginseng as adjunctive therapy in type 2 diabetes mellitus: a 12-week randomized, double-blind, placebo-controlled trial",
+        "type": "사람 대상",
+        "url": "https://doi.org/10.1016/j.jgr.2026.101068",
+        "year": "2026"
+      },
+      {
         "journal": "Frontiers in Nutrition",
         "note": "건강한 중년 22명을 대상으로 한 교차 시험에서 식사 45~90분 전에 먹었을 때 식후 혈당 상승이 위약보다 작았고, 식사 직전 섭취는 차이가 없었다.",
         "title": "Preload time-dependent effects of Panax ginseng on postprandial glucose tolerance. A randomized controlled study in healthy middle-aged participants",
@@ -196,27 +237,11 @@
         "type": "리뷰",
         "url": "https://doi.org/10.3389/fnut.2026.1748861",
         "year": "2026"
-      },
-      {
-        "journal": "Frontiers in Pharmacology",
-        "note": "인삼과 장내 미생물의 관계를 다룬 연구 102편을 정리한 체계적 문헌고찰로, 근거 대부분이 설치류 실험이고 임상 연구는 무작위·이중맹검 설계가 부족하다고 한계를 밝혔다.",
-        "title": "The potential of medicinal food plant Panax ginseng C. A. Mey. in managing chronic diseases via gut microbiota regulation: a systematic review of mechanisms and evidence",
-        "type": "리뷰",
-        "url": "https://doi.org/10.3389/fphar.2025.1650565",
-        "year": "2025"
-      },
-      {
-        "journal": "Journal of Ginseng Research",
-        "note": "성인 119명에게 홍삼 캡슐 또는 위약을 180일간 먹게 하고 면역 관련 지표를 비교한 임상시험이다.",
-        "title": "Enhanced immunity effect of Korean Red Ginseng capsule: A randomized, double-blind and placebo-controlled clinical trial",
-        "type": "사람 대상",
-        "url": "https://doaj.org/article/d1f3d8c63c5e49a79bd9a7e30b3aa717",
-        "year": "2024"
       }
     ],
-    "summary": "인삼은 사람을 대상으로 한 임상시험이 비교적 많은 약초로, 2026년 소규모 교차 시험에서는 식사 전에 먹었을 때 식후 혈당 상승이 줄었다는 결과가 나왔다. 동물 실험을 모은 메타분석은 뼈 건강 지표 개선을 보고했지만 동물 근거라 사람에게 그대로 적용할 수는 없다. MSD 매뉴얼은 입증된 이점이 아직 부족하고 불면·혈압 상승 같은 부작용과 혈당강하제·항응고제 등과의 상호작용이 있을 수 있다고 정리한다. 2025년 체계적 문헌고찰은 인삼이 장내 미생물을 통해 작용할 가능성을 정리했지만, 근거 대부분이 동물 실험이라고 밝혔다. 2024년 홍삼 캡슐 180일 위약 대조 시험에서는 면역 관련 지표 차이가 보고되었으나 한 연구의 결과이므로 그대로 일반화하기는 어렵다."
+    "summary": "인삼은 사람을 대상으로 한 임상시험이 비교적 많지만 결과는 엇갈린다. 2026년 시험들을 보면 당뇨약을 먹는 사람에게 홍삼을 더했을 때 공복혈당과 당화혈색소는 위약과 차이가 없었고, 자궁근종 크기에도 차이가 없었다. Rg3 성분을 늘린 가공 인삼에서는 혈압이 낮아졌다는 보고가 있으나, 규모가 작고 제조사가 관여한 연구라 일반 인삼에 그대로 적용하기 어렵다. MSD 매뉴얼은 입증된 이점이 아직 부족하고 불면·혈압 상승 같은 부작용과 혈당강하제·항응고제 등과의 상호작용이 있을 수 있다고 정리한다."
   },
   "name": "인삼",
   "st": "ok",
-  "updatedAt": 1796288025321
+  "updatedAt": 1797756705938
 }
